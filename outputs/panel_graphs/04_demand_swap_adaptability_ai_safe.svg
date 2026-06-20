@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1800 1180">
+  <!-- Generator: Adobe Illustrator 29.3.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 151)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke-width: 1.5px;
+      }
+
+      .st0, .st1, .st2, .st3, .st4 {
+        fill: #fff;
+      }
+
+      .st0, .st5, .st6 {
+        stroke: #d7e0ea;
+      }
+
+      .st7 {
+        fill: #eef5ff;
+      }
+
+      .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st2, .st18, .st19, .st3, .st20, .st21, .st22, .st23, .st4, .st24 {
+        isolation: isolate;
+      }
+
+      .st7, .st19 {
+        opacity: .6;
+      }
+
+      .st25 {
+        stroke: #26313d;
+        stroke-width: 2.2px;
+      }
+
+      .st25, .st26, .st27, .st28, .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st6, .st40 {
+        fill: none;
+        stroke-linecap: round;
+      }
+
+      .st8 {
+        font-size: 14px;
+      }
+
+      .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st2, .st18, .st3, .st20, .st21, .st22, .st23, .st4, .st24 {
+        font-family: NanumSquareOTFR-KSCpc-EUC-H, NanumSquareOTF;
+      }
+
+      .st8, .st11, .st16, .st18 {
+        fill: #657282;
+      }
+
+      .st9 {
+        font-size: 24px;
+      }
+
+      .st9, .st41, .st10, .st14 {
+        fill: #1f2933;
+      }
+
+      .st41 {
+        stroke: #1f2933;
+      }
+
+      .st42 {
+        fill: #a74827;
+      }
+
+      .st42, .st35 {
+        stroke: #a74827;
+      }
+
+      .st26, .st30, .st31, .st38, .st6 {
+        stroke-width: 8px;
+      }
+
+      .st26, .st32, .st40 {
+        stroke: #d95f35;
+      }
+
+      .st27, .st29, .st31 {
+        stroke: #2f6fdb;
+      }
+
+      .st27, .st33, .st39, .st40 {
+        stroke-width: 5px;
+      }
+
+      .st10, .st11 {
+        font-size: 17px;
+      }
+
+      .st28 {
+        stroke: #dde5ee;
+        stroke-width: 1.3px;
+      }
+
+      .st12, .st20, .st43 {
+        fill: #26313d;
+      }
+
+      .st12, .st4 {
+        font-size: 18px;
+      }
+
+      .st44, .st15 {
+        fill: #d95f35;
+      }
+
+      .st44, .st45, .st46, .st47, .st48 {
+        stroke-width: 2px;
+      }
+
+      .st44, .st45, .st47, .st48 {
+        stroke: #fff;
+      }
+
+      .st13, .st15, .st17, .st3, .st21 {
+        font-size: 16px;
+      }
+
+      .st13, .st45 {
+        fill: #2f6fdb;
+      }
+
+      .st14 {
+        font-size: 42px;
+      }
+
+      .st5 {
+        fill: #f6f8fa;
+        stroke-width: 1.6px;
+      }
+
+      .st29, .st32, .st34, .st37 {
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .st16 {
+        font-size: 13px;
+      }
+
+      .st30, .st33, .st37 {
+        stroke: #6f7d8c;
+      }
+
+      .st17, .st47 {
+        fill: #159a74;
+      }
+
+      .st2, .st22 {
+        font-size: 22px;
+      }
+
+      .st18, .st23 {
+        font-size: 15px;
+      }
+
+      .st19 {
+        fill: #fff4ef;
+      }
+
+      .st20, .st24 {
+        font-size: 20px;
+      }
+
+      .st34, .st38, .st39 {
+        stroke: #159a74;
+      }
+
+      .st21, .st23, .st24 {
+        fill: #344250;
+      }
+
+      .st35 {
+        stroke-width: 3px;
+      }
+
+      .st22 {
+        fill: #5b6673;
+      }
+
+      .st36 {
+        stroke: #e3eaf2;
+        stroke-dasharray: 5 8;
+        stroke-width: 1.2px;
+      }
+
+      .st46 {
+        fill: #f8fafc;
+        stroke: #cfd8e3;
+      }
+
+      .st48 {
+        fill: #6f7d8c;
+      }
+    </style>
+  </defs>
+  <rect class="st1" width="1800" height="1180"/>
+  <text class="st14" transform="translate(72 72)"><tspan x="0" y="0">수요 변화 적응성 분석: Demand swap response</tspan></text>
+  <text class="st22" transform="translate(72 110)"><tspan x="0" y="0">S3 수요축 전환 시점(분석시간 1800s)을 기준으로 queue 변화와 회복시간을 비교</tspan></text>
+  <path class="st41" d="M1388,48h322c9.9,0,18,8.1,18,18h0c0,9.9-8.1,18-18,18h-322c-9.9,0-18-8.1-18-18h0c0-9.9,8.1-18,18-18Z"/>
+  <text class="st3" transform="translate(1467.3 73)"><tspan x="0" y="0">Scenario 3 time-series</tspan></text>
+  <rect class="st5" x="72" y="145" width="1656" height="68" rx="8" ry="8"/>
+  <text class="st20" transform="translate(104 187)"><tspan x="0" y="0">차트 구성</tspan></text>
+  <text class="st24" transform="translate(225 187)"><tspan x="0" y="0">좌측은 60초 bin 평균 total queue, 우측은 전환 후 회복시간과 queue 증가폭을 요약</tspan></text>
+  <rect class="st46" x="72" y="238" width="1108" height="742" rx="8" ry="8"/>
+  <rect class="st46" x="1216" y="238" width="512" height="742" rx="8" ry="8"/>
+  <text class="st9" transform="translate(106 283)"><tspan x="0" y="0">Swap-centered queue time series</tspan></text>
+  <text class="st11" transform="translate(106 312)"><tspan x="0" y="0">x축은 demand swap 기준 상대시간, y축은 정규화된 전체 queue</tspan></text>
+  <rect class="st7" x="150" y="340" width="480" height="470"/>
+  <rect class="st19" x="630" y="340" width="480" height="470"/>
+  <line class="st28" x1="150" y1="810" x2="1110" y2="810"/>
+  <text class="st18" transform="translate(110.3 816)"><tspan x="0" y="0">0.0</tspan></text>
+  <line class="st28" x1="150" y1="716" x2="1110" y2="716"/>
+  <text class="st18" transform="translate(110.3 722)"><tspan x="0" y="0">0.1</tspan></text>
+  <line class="st28" x1="150" y1="622" x2="1110" y2="622"/>
+  <text class="st18" transform="translate(110.3 628)"><tspan x="0" y="0">0.2</tspan></text>
+  <line class="st28" x1="150" y1="528" x2="1110" y2="528"/>
+  <text class="st18" transform="translate(110.3 534)"><tspan x="0" y="0">0.3</tspan></text>
+  <line class="st28" x1="150" y1="434" x2="1110" y2="434"/>
+  <text class="st18" transform="translate(110.3 440)"><tspan x="0" y="0">0.4</tspan></text>
+  <line class="st28" x1="150" y1="340" x2="1110" y2="340"/>
+  <text class="st18" transform="translate(110.3 346)"><tspan x="0" y="0">0.5</tspan></text>
+  <line class="st36" x1="150" y1="340" x2="150" y2="810"/>
+  <text class="st18" transform="translate(129 844)"><tspan x="0" y="0">-600s</tspan></text>
+  <line class="st36" x1="390" y1="340" x2="390" y2="810"/>
+  <text class="st18" transform="translate(369 844)"><tspan x="0" y="0">-300s</tspan></text>
+  <line class="st36" x1="630" y1="340" x2="630" y2="810"/>
+  <text class="st18" transform="translate(610.5 844)"><tspan x="0" y="0">Swap</tspan></text>
+  <line class="st36" x1="870" y1="340" x2="870" y2="810"/>
+  <text class="st18" transform="translate(847.7 844)"><tspan x="0" y="0">+300s</tspan></text>
+  <line class="st36" x1="1110" y1="340" x2="1110" y2="810"/>
+  <text class="st18" transform="translate(1087.7 844)"><tspan x="0" y="0">+600s</tspan></text>
+  <line class="st35" x1="630" y1="330" x2="630" y2="818"/>
+  <path class="st42" d="M566,292h128c9.9,0,18,8.1,18,18h0c0,9.9-8.1,18-18,18h-128c-9.9,0-18-8.1-18-18h0c0-9.9,8.1-18,18-18Z"/>
+  <text class="st3" transform="translate(575.2 317)"><tspan x="0" y="0">EW → NS swap</tspan></text>
+  <line class="st25" x1="150" y1="340" x2="150" y2="810"/>
+  <line class="st25" x1="150" y1="810" x2="1110" y2="810"/>
+  <text class="st21" transform="translate(90 358)"><tspan x="0" y="0">total queue norm</tspan></text>
+  <text class="st21" transform="translate(813.8 877)"><tspan x="0" y="0">relative analysis time from demand swap</tspan></text>
+  <polyline class="st37" points="174 628.2 222 653.8 270 622 318 655.5 366 617.3 414 646.2 462 610 510 642.8 558 607 606 636.6 654 602.9 702 603.7 750 601.9 798 579.6 846 575.5 894 563.1 942 548.4 990 552.7 1038 510.9 1086 568.3"/>
+  <polyline class="st34" points="174 585.2 222 606.7 270 612.9 318 597.6 366 623.3 414 601.9 462 619.7 510 623.7 558 614.5 606 630.8 654 615.5 702 612.4 750 603.6 798 613.1 846 585 894 597.3 942 594.8 990 587.8 1038 584.2 1086 578.2"/>
+  <polyline class="st32" points="174 522.5 222 504.9 270 513.5 318 500.2 366 499.3 414 480.5 462 487.1 510 481.5 558 470.4 606 481.6 654 451.6 702 457 750 424.4 798 445.1 846 430.6 894 436.6 942 431.7 990 411.5 1038 442.6 1086 405"/>
+  <polyline class="st29" points="174 586.6 222 583.9 270 587.1 318 590.9 366 589 414 579 462 590.4 510 568.6 558 576.7 606 578.1 654 569.1 702 572 750 570.8 798 563.3 846 558.7 894 560.7 942 554.7 990 550.2 1038 546.6 1086 530.4"/>
+  <line class="st33" x1="126" y1="886" x2="168" y2="886"/>
+  <circle class="st48" cx="147" cy="886" r="5"/>
+  <text class="st21" transform="translate(180 892)"><tspan x="0" y="0">Fixed-time</tspan></text>
+  <line class="st39" x1="371" y1="886" x2="413" y2="886"/>
+  <circle class="st47" cx="392" cy="886" r="5"/>
+  <text class="st21" transform="translate(425 892)"><tspan x="0" y="0">Full-actuated</tspan></text>
+  <line class="st40" x1="616" y1="886" x2="658" y2="886"/>
+  <circle class="st44" cx="637" cy="886" r="5"/>
+  <text class="st21" transform="translate(670 892)"><tspan x="0" y="0">Tabular Q</tspan></text>
+  <line class="st27" x1="861" y1="886" x2="903" y2="886"/>
+  <circle class="st45" cx="882" cy="886" r="5"/>
+  <text class="st21" transform="translate(915 892)"><tspan x="0" y="0">Tuned DQN</tspan></text>
+  <text class="st9" transform="translate(1250 283)"><tspan x="0" y="0">Recovery summary</tspan></text>
+  <text class="st11" transform="translate(1250 312)"><tspan x="0" y="0">post 600s window 기준 회복시간 및 증가폭</tspan></text>
+  <text class="st23" transform="translate(1384 351)"><tspan x="0" y="0">recovery time</tspan></text>
+  <text class="st23" transform="translate(1581.9 351)"><tspan x="0" y="0">Δqueue</tspan></text>
+  <text class="st10" transform="translate(1250 409)"><tspan x="0" y="0">Full-actuated</tspan></text>
+  <text class="st8" transform="translate(1250 434)"><tspan x="0" y="0">완전 감응식 제어</tspan></text>
+  <line class="st6" x1="1384" y1="405" x2="1649" y2="405"/>
+  <line class="st38" x1="1384" y1="405" x2="1389" y2="405"/>
+  <circle class="st47" cx="1389" cy="405" r="7"/>
+  <text class="st17" transform="translate(1401 410)"><tspan x="0" y="0">0s</tspan></text>
+  <text class="st21" transform="translate(1578.8 410)"><tspan x="0" y="0">+0.015</tspan></text>
+  <text class="st16" transform="translate(1563.4 436)"><tspan x="0" y="0">ΔNS +0.115</tspan></text>
+  <text class="st10" transform="translate(1250 527)"><tspan x="0" y="0">Tuned DQN</tspan></text>
+  <text class="st8" transform="translate(1250 552)"><tspan x="0" y="0">Tuned DQN</tspan></text>
+  <line class="st6" x1="1384" y1="523" x2="1649" y2="523"/>
+  <line class="st31" x1="1384" y1="523" x2="1389" y2="523"/>
+  <circle class="st45" cx="1389" cy="523" r="7"/>
+  <text class="st13" transform="translate(1401 528)"><tspan x="0" y="0">10s</tspan></text>
+  <text class="st21" transform="translate(1577.5 528)"><tspan x="0" y="0">+0.027</tspan></text>
+  <text class="st16" transform="translate(1563.4 554)"><tspan x="0" y="0">ΔNS +0.021</tspan></text>
+  <text class="st10" transform="translate(1250 645)"><tspan x="0" y="0">Tabular Q</tspan></text>
+  <text class="st8" transform="translate(1250 670)"><tspan x="0" y="0">표 기반 Q-Learning</tspan></text>
+  <line class="st6" x1="1384" y1="641" x2="1649" y2="641"/>
+  <line class="st26" x1="1384" y1="641" x2="1445.8" y2="641"/>
+  <circle class="st44" cx="1445.8" cy="641" r="7"/>
+  <text class="st15" transform="translate(1457.8 646)"><tspan x="0" y="0">140s</tspan></text>
+  <text class="st21" transform="translate(1576 646)"><tspan x="0" y="0">+0.065</tspan></text>
+  <text class="st16" transform="translate(1563.4 672)"><tspan x="0" y="0">ΔNS +0.311</tspan></text>
+  <text class="st10" transform="translate(1250 763)"><tspan x="0" y="0">Fixed-time</tspan></text>
+  <text class="st8" transform="translate(1250 788)"><tspan x="0" y="0">고정시간 제어</tspan></text>
+  <line class="st6" x1="1384" y1="759" x2="1649" y2="759"/>
+  <line class="st30" x1="1384" y1="759" x2="1622.5" y2="759"/>
+  <circle class="st48" cx="1622.5" cy="759" r="7"/>
+  <text class="st3" transform="translate(1569 764)"><tspan x="0" y="0">540s</tspan></text>
+  <text class="st21" transform="translate(1576 764)"><tspan x="0" y="0">+0.065</tspan></text>
+  <text class="st16" transform="translate(1563.4 790)"><tspan x="0" y="0">ΔNS +0.223</tspan></text>
+  <rect class="st0" x="1250" y="820" width="444" height="102" rx="8" ry="8"/>
+  <text class="st12" transform="translate(1274 856)"><tspan x="0" y="0">읽는 법</tspan></text>
+  <text class="st23" transform="translate(1274 886)"><tspan x="0" y="0">회복시간이 짧고 Δqueue가 작을수록</tspan></text>
+  <text class="st23" transform="translate(1274 912)"><tspan x="0" y="0">수요 전환 후 queue 안정화가 빠르다는 뜻</tspan></text>
+  <rect class="st43" x="72" y="1034" width="1656" height="110" rx="8" ry="8"/>
+  <text class="st2" transform="translate(108 1074)"><tspan x="0" y="0">결과 해석</tspan></text>
+  <text class="st4" transform="translate(238 1071)"><tspan x="0" y="0">Tuned DQN은 Δqueue +0.027, 회복시간 10s로 Full-actuated(0s, +0.015)에 가까운 빠른 queue 안정화를 보였다.</tspan></text>
+  <text class="st4" transform="translate(238 1106)"><tspan x="0" y="0">Fixed-time(540s, +0.065)과 Tabular Q(140s, +0.065)는 회복이 늦거나 post queue가 높아, 전체 queue 억제까지 함께 봐야 한다.</tspan></text>
+</svg>

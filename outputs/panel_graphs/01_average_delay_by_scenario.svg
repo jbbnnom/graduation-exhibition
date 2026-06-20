@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-label="시나리오별 평균 지체">
+<style>
+text { font-family: Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif; }
+.title { font-size: 30px; font-weight: 800; fill: #1F2933; }
+.subtitle { font-size: 15px; fill: #5B6673; }
+.axis { stroke: #2F3A45; stroke-width: 1.4; }
+.grid { stroke: #D7DEE6; stroke-width: 1; }
+.tick { font-size: 13px; fill: #56616F; }
+.xlabel { font-size: 15px; font-weight: 700; fill: #1F2933; }
+.ylabel { font-size: 14px; font-weight: 700; fill: #3E4A57; }
+.legend { font-size: 14px; fill: #2F3A45; }
+.value { font-size: 12px; font-weight: 700; fill: #2F3A45; }
+.delta { font-size: 12px; font-weight: 800; fill: #1F6F5B; }
+</style>
+<rect width="1120" height="720" fill="#FFFFFF"/>
+<text x="96" y="50" class="title">시나리오별 평균 지체</text>
+<text x="96" y="78" class="subtitle">낮을수록 좋은 지표: Full-actuated가 가장 낮고, DQN v3는 Tabular Q 대비 개선 경향</text>
+<rect x="96" y="96" width="16" height="16" rx="3" fill="#6F7D8C"/>
+<text x="119" y="109" class="legend">Fixed</text>
+<rect x="203" y="96" width="16" height="16" rx="3" fill="#2A9D8F"/>
+<text x="226" y="109" class="legend">Full-actuated</text>
+<rect x="382" y="96" width="16" height="16" rx="3" fill="#E76F51"/>
+<text x="405" y="109" class="legend">Tabular Q</text>
+<rect x="525" y="96" width="16" height="16" rx="3" fill="#3A6EA5"/>
+<text x="548" y="109" class="legend">DQN v3</text>
+<line x1="96" y1="616.00" x2="1072" y2="616.00" class="grid"/>
+<text x="84" y="620.00" text-anchor="end" class="tick">0</text>
+<line x1="96" y1="536.33" x2="1072" y2="536.33" class="grid"/>
+<text x="84" y="540.33" text-anchor="end" class="tick">40</text>
+<line x1="96" y1="456.67" x2="1072" y2="456.67" class="grid"/>
+<text x="84" y="460.67" text-anchor="end" class="tick">80</text>
+<line x1="96" y1="377.00" x2="1072" y2="377.00" class="grid"/>
+<text x="84" y="381.00" text-anchor="end" class="tick">120</text>
+<line x1="96" y1="297.33" x2="1072" y2="297.33" class="grid"/>
+<text x="84" y="301.33" text-anchor="end" class="tick">160</text>
+<line x1="96" y1="217.67" x2="1072" y2="217.67" class="grid"/>
+<text x="84" y="221.67" text-anchor="end" class="tick">200</text>
+<line x1="96" y1="138.00" x2="1072" y2="138.00" class="grid"/>
+<text x="84" y="142.00" text-anchor="end" class="tick">240</text>
+<line x1="96" y1="138" x2="96" y2="616" class="axis"/>
+<line x1="96" y1="616" x2="1072" y2="616" class="axis"/>
+<text x="28" y="377.0" class="ylabel" transform="rotate(-90 28 377.0)" text-anchor="middle">평균 지체 (초/대)</text>
+<text x="258.67" y="650" text-anchor="middle" class="xlabel">Random</text>
+<rect x="141.55" y="415.84" width="51.81" height="200.16" rx="5" fill="#6F7D8C"/>
+<text x="167.45" y="407.84" text-anchor="middle" class="value">100.5</text>
+<rect x="202.36" y="444.52" width="51.81" height="171.48" rx="5" fill="#2A9D8F"/>
+<text x="228.26" y="436.52" text-anchor="middle" class="value">86.1</text>
+<rect x="263.17" y="220.26" width="51.81" height="395.74" rx="5" fill="#E76F51"/>
+<text x="289.07" y="212.26" text-anchor="middle" class="value">198.7</text>
+<rect x="323.98" y="235.19" width="51.81" height="380.81" rx="5" fill="#3A6EA5"/>
+<text x="349.88" y="227.19" text-anchor="middle" class="value">191.2</text>
+<text x="584.00" y="650" text-anchor="middle" class="xlabel">Platoon</text>
+<rect x="466.88" y="436.95" width="51.81" height="179.05" rx="5" fill="#6F7D8C"/>
+<text x="492.78" y="428.95" text-anchor="middle" class="value">89.9</text>
+<rect x="527.69" y="467.42" width="51.81" height="148.58" rx="5" fill="#2A9D8F"/>
+<text x="553.59" y="459.42" text-anchor="middle" class="value">74.6</text>
+<rect x="588.50" y="235.59" width="51.81" height="380.41" rx="5" fill="#E76F51"/>
+<text x="614.40" y="227.59" text-anchor="middle" class="value">191.0</text>
+<rect x="649.31" y="264.07" width="51.81" height="351.93" rx="5" fill="#3A6EA5"/>
+<text x="675.21" y="256.07" text-anchor="middle" class="value">176.7</text>
+<text x="909.33" y="650" text-anchor="middle" class="xlabel">Demand shift</text>
+<rect x="792.21" y="437.75" width="51.81" height="178.25" rx="5" fill="#6F7D8C"/>
+<text x="818.12" y="429.75" text-anchor="middle" class="value">89.5</text>
+<rect x="853.02" y="490.33" width="51.81" height="125.67" rx="5" fill="#2A9D8F"/>
+<text x="878.93" y="482.33" text-anchor="middle" class="value">63.1</text>
+<rect x="913.83" y="275.43" width="51.81" height="340.57" rx="5" fill="#E76F51"/>
+<text x="939.74" y="267.43" text-anchor="middle" class="value">171.0</text>
+<rect x="974.64" y="292.95" width="51.81" height="323.05" rx="5" fill="#3A6EA5"/>
+<text x="1000.55" y="284.95" text-anchor="middle" class="value">162.2</text>
+</svg>

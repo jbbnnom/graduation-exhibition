@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="west_in" from="west" to="junction_1" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="east_in" from="east" to="junction_1" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="north_in" from="north" to="junction_1" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="south_in" from="south" to="junction_1" priority="3" numLanes="3" speed="13.89"/>
+
+    <edge id="west_out_edge" from="junction_1" to="west_out" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="east_out_edge" from="junction_1" to="east_out" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="north_out_edge" from="junction_1" to="north_out" priority="3" numLanes="3" speed="13.89"/>
+    <edge id="south_out_edge" from="junction_1" to="south_out" priority="3" numLanes="3" speed="13.89"/>
+</edges>

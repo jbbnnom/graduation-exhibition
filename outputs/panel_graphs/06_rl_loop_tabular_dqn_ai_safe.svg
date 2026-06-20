@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2760" viewBox="0 0 1800 2760" role="img" aria-label="RL signal control loop with Tabular Q-Learning and Tuned DQN implementation details" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" preserveAspectRatio="xMidYMid meet">
+<rect width="1800" height="2760" fill="#F6F8FA"/>
+<text x="900" y="70" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="48" font-weight="900" fill="#1F2933">강화학습 기반 신호제어 루프</text>
+<text x="900" y="112" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="500" fill="#5D6A78">한 episode 안에서 상태 관측, 행동 선택, 보상 계산, Q-value 업데이트, 종료 조건 판단을 반복</text>
+<text x="900" y="148" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="800" fill="#2F6FDB">DQN 최신 기준: Tuned DQN, Conservative Timing Pass</text>
+<rect x="130" y="190" width="1540" height="348" rx="30" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="130" y="190" width="1540" height="14" rx="7" fill="#7A869A"/>
+<text x="900" y="240" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="33" font-weight="850" fill="#1F2933">[SUMO 환경 초기화]</text>
+<text x="900" y="278" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">모든 시나리오는 같은 교차로, 현시 순서, 황색/전적색 안전 조건을 사용</text>
+<text x="900" y="308" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">600초 warm-up 이후 3600초 분석 구간에서 학습 및 평가 수행</text>
+<line x1="164" y1="332" x2="1636" y2="332" stroke="#E0E6ED" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<rect x="175" y="348" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<rect x="914" y="348" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="199" y="382" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#D95F35">Tabular Q-Learning</text>
+<text x="938" y="382" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#2F6FDB">Tuned DQN</text>
+<circle cx="203" cy="420" r="5" fill="#D95F35"/>
+<text x="221" y="426" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">동일 SUMO/TraCI 환경 사용</text>
+<circle cx="203" cy="454" r="5" fill="#D95F35"/>
+<text x="221" y="460" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">Q-table 초기화 또는 저장 모델 로드</text>
+<circle cx="203" cy="488" r="5" fill="#D95F35"/>
+<text x="221" y="494" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">action mode: next_phase</text>
+<circle cx="942" cy="420" r="5" fill="#2F6FDB"/>
+<text x="960" y="426" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">Tuned DQN checkpoint 로드</text>
+<circle cx="942" cy="454" r="5" fill="#2F6FDB"/>
+<text x="960" y="460" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">6개 시나리오 500-episode 기준</text>
+<circle cx="942" cy="488" r="5" fill="#2F6FDB"/>
+<text x="960" y="494" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">phase_select + next_or_max_pressure</text>
+<rect x="130" y="612" width="1540" height="348" rx="30" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="130" y="612" width="1540" height="14" rx="7" fill="#3A6EA5"/>
+<text x="900" y="662" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="33" font-weight="850" fill="#1F2933">[상태(State) 관측]</text>
+<text x="900" y="700" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">State Encoder가 SUMO 관측값을 에이전트 입력 상태로 변환</text>
+<text x="900" y="730" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">queue, delay, phase, imbalance, trend, progress 정보를 포함</text>
+<line x1="164" y1="754" x2="1636" y2="754" stroke="#E0E6ED" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<rect x="175" y="770" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<rect x="914" y="770" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="199" y="804" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#D95F35">Tabular Q-Learning</text>
+<text x="938" y="804" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#2F6FDB">Tuned DQN</text>
+<circle cx="203" cy="842" r="5" fill="#D95F35"/>
+<text x="221" y="848" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">8개 이산 state tuple</text>
+<circle cx="203" cy="876" r="5" fill="#D95F35"/>
+<text x="221" y="882" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">phase, elapsed bin, current/next/total queue</text>
+<circle cx="203" cy="910" r="5" fill="#D95F35"/>
+<text x="221" y="916" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">EW-NS balance, shift, spillback</text>
+<circle cx="942" cy="842" r="5" fill="#2F6FDB"/>
+<text x="960" y="848" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">32-dim continuous feature vector</text>
+<circle cx="942" cy="876" r="5" fill="#2F6FDB"/>
+<text x="960" y="882" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">phase one-hot, elapsed green, progress</text>
+<circle cx="942" cy="910" r="5" fill="#2F6FDB"/>
+<text x="960" y="916" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">queue pressure, load ratio, trend/balance</text>
+<rect x="130" y="1034" width="1540" height="348" rx="30" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="130" y="1034" width="1540" height="14" rx="7" fill="#2A9D8F"/>
+<text x="900" y="1084" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="33" font-weight="850" fill="#1F2933">[행동(Action) 선택]</text>
+<text x="900" y="1122" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">Signal Controller가 valid actions를 만들고 에이전트가 epsilon-greedy로 선택</text>
+<text x="900" y="1152" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">전환 행동 선택 시 yellow 3초와 all-red 1초가 자동 적용</text>
+<line x1="164" y1="1176" x2="1636" y2="1176" stroke="#E0E6ED" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<rect x="175" y="1192" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<rect x="914" y="1192" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="199" y="1226" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#D95F35">Tabular Q-Learning</text>
+<text x="938" y="1226" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#2F6FDB">Tuned DQN</text>
+<circle cx="203" cy="1264" r="5" fill="#D95F35"/>
+<text x="221" y="1270" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">2 actions: extend_5s / switch</text>
+<circle cx="203" cy="1298" r="5" fill="#D95F35"/>
+<text x="221" y="1304" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">switch는 고정 순서의 다음 현시로 이동</text>
+<circle cx="203" cy="1332" r="5" fill="#D95F35"/>
+<text x="221" y="1338" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">min/max green 기반 action masking</text>
+<circle cx="942" cy="1264" r="5" fill="#2F6FDB"/>
+<text x="960" y="1270" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">5 actions: extend / target phase request</text>
+<circle cx="942" cy="1298" r="5" fill="#2F6FDB"/>
+<text x="960" y="1304" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">valid: extend, sequential next, max-pressure</text>
+<circle cx="942" cy="1332" r="5" fill="#2F6FDB"/>
+<text x="960" y="1338" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">cooldown + phase별 min/max guardrail</text>
+<rect x="130" y="1456" width="1540" height="348" rx="30" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="130" y="1456" width="1540" height="14" rx="7" fill="#E76F51"/>
+<text x="900" y="1506" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="33" font-weight="850" fill="#1F2933">[보상(Reward) 계산]</text>
+<text x="900" y="1544" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">선택된 행동으로 SUMO를 진행한 뒤 변화된 교통 상태를 관측</text>
+<text x="900" y="1574" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">queue, delay, halt, throughput, switch cost를 기반으로 reward 계산</text>
+<line x1="164" y1="1598" x2="1636" y2="1598" stroke="#E0E6ED" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<rect x="175" y="1614" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<rect x="914" y="1614" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="199" y="1648" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#D95F35">Tabular Q-Learning</text>
+<text x="938" y="1648" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#2F6FDB">Tuned DQN</text>
+<circle cx="203" cy="1686" r="5" fill="#D95F35"/>
+<text x="221" y="1692" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">공통 reward weight 사용</text>
+<circle cx="203" cy="1720" r="5" fill="#D95F35"/>
+<text x="221" y="1726" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">queue, delay, halt, spillback, switch cost</text>
+<circle cx="203" cy="1754" r="5" fill="#D95F35"/>
+<text x="221" y="1760" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">throughput 및 queue recovery bonus</text>
+<circle cx="942" cy="1686" r="5" fill="#2F6FDB"/>
+<text x="960" y="1692" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">공통 reward에 DQN shaping 추가</text>
+<circle cx="942" cy="1720" r="5" fill="#2F6FDB"/>
+<text x="960" y="1726" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">lost-time / short-green switch penalty</text>
+<circle cx="942" cy="1754" r="5" fill="#2F6FDB"/>
+<text x="960" y="1760" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">hold-serving bonus와 throughput 정규화</text>
+<rect x="130" y="1878" width="1540" height="348" rx="30" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="130" y="1878" width="1540" height="14" rx="7" fill="#8A5CF6"/>
+<text x="900" y="1928" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="33" font-weight="850" fill="#1F2933">[Q-value 업데이트]</text>
+<text x="900" y="1966" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">현재 보상과 다음 상태의 예상 미래 보상을 이용해 Q값을 보정</text>
+<text x="900" y="1996" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="23" font-weight="500" fill="#53606D">업데이트 후 episode 종료 조건을 확인하고 다음 decision step 반복 여부를 결정</text>
+<line x1="164" y1="2020" x2="1636" y2="2020" stroke="#E0E6ED" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<rect x="175" y="2036" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<rect x="914" y="2036" width="711" height="164" rx="18" fill="#F8FAFC" stroke="#DEE6EF" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="199" y="2070" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#D95F35">Tabular Q-Learning</text>
+<text x="938" y="2070" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#2F6FDB">Tuned DQN</text>
+<circle cx="203" cy="2108" r="5" fill="#D95F35"/>
+<text x="221" y="2114" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">Bellman update로 Q-table 직접 수정</text>
+<circle cx="203" cy="2142" r="5" fill="#D95F35"/>
+<text x="221" y="2148" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">Q(s,a) &lt;- Q + alpha[r + gamma maxQ&#x27; - Q]</text>
+<circle cx="203" cy="2176" r="5" fill="#D95F35"/>
+<text x="221" y="2182" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">epsilon은 episode마다 감소</text>
+<circle cx="942" cy="2108" r="5" fill="#2F6FDB"/>
+<text x="960" y="2114" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">Dueling Double DQN (192/128) 학습</text>
+<circle cx="942" cy="2142" r="5" fill="#2F6FDB"/>
+<text x="960" y="2148" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">prioritized replay + 3-step return</text>
+<circle cx="942" cy="2176" r="5" fill="#2F6FDB"/>
+<text x="960" y="2182" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="500" fill="#2F3A45">time-aware discount + balanced checkpoint</text>
+<line x1="900" y1="548" x2="900" y2="574" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,574 916,574 900,606" fill="#1F2933"/>
+<line x1="900" y1="970" x2="900" y2="996" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,996 916,996 900,1028" fill="#1F2933"/>
+<line x1="900" y1="1392" x2="900" y2="1418" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,1418 916,1418 900,1450" fill="#1F2933"/>
+<line x1="900" y1="1814" x2="900" y2="1840" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,1840 916,1840 900,1872" fill="#1F2933"/>
+<line x1="900" y1="2238" x2="900" y2="2270" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,2270 916,2270 900,2302" fill="#1F2933"/>
+<polygon points="900,2290 1150,2368 900,2446 650,2368" fill="#FFF7ED" stroke="#F4A261" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="900" y="2356" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="29" font-weight="850" fill="#1F2933">분석 구간 3600초 도달?</text>
+<text x="900" y="2392" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="21" font-weight="650" fill="#53606D">warm-up 이후 누적 진행 시간 기준</text>
+<text x="900" y="2420" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="20" font-weight="550" fill="#53606D">도달 전에는 다음 decision step 반복</text>
+<text x="932" y="2488" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="850" fill="#1F2933">예</text>
+<line x1="900" y1="2464" x2="900" y2="2502" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="884,2502 916,2502 900,2534" fill="#1F2933"/>
+<rect x="640" y="2538" width="520" height="104" rx="28" fill="#FFFFFF" stroke="#C9D3DF" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="640" y="2538" width="520" height="12" rx="6" fill="#4A5568"/>
+<text x="900" y="2584" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="30" font-weight="850" fill="#1F2933">1 episode 종료</text>
+<text x="900" y="2616" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="21" font-weight="500" fill="#53606D">episode 보상 집계 후 다음 episode 진행</text>
+<line x1="650" y1="2368" x2="78" y2="2368" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<line x1="78" y1="2368" x2="78" y2="786" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<line x1="78" y1="786" x2="96" y2="786" stroke="#1F2933" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="96,770 96,802 128,786" fill="#1F2933"/>
+<text x="98" y="2344" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="22" font-weight="850" fill="#1F2933">아니오: 다음 decision step 반복</text>
+<text x="900" y="2704" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="700" fill="#1F2933">학습 전체에서는 위 episode 루프를 500회 반복하고, 선택된 best checkpoint를 3회 평가해 평균 성능을 산출한다.</text>
+</svg>

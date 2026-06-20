@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate_dqn.py --sumocfg scenarios/scenario_5_traffic_moderate.sumocfg --model-path outputs/models/scenario_5_traffic_moderate_dqn_500_tuned_best.pt --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_dqn_500_tuned_eval_current.json --runs 5 --seed 12001 --device cpu
+
+***Starting server on port 62517 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (4ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_dqn_500_tuned_eval_current_run1_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.84s
+ TraCI-Duration: 5.91s
+ Real time factor: 387.951
+ UPS: 61197.619707
+Vehicles:
+ Inserted: 5127
+ Running: 161
+ Waiting: 0
+***Starting server on port 62936 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_dqn_500_tuned_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.17s
+ TraCI-Duration: 6.06s
+ Real time factor: 376.176
+ UPS: 59374.473802
+Vehicles:
+ Inserted: 5165
+ Running: 174
+ Waiting: 0
+***Starting server on port 63366 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_dqn_500_tuned_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.54s
+ TraCI-Duration: 6.01s
+ Real time factor: 363.888
+ UPS: 62128.054063
+Vehicles:
+ Inserted: 5034
+ Running: 185
+ Waiting: 0
+***Starting server on port 63822 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_dqn_500_tuned_eval_current_run4_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.75s
+ TraCI-Duration: 5.98s
+ Real time factor: 390.77
+ UPS: 58588.388537
+Vehicles:
+ Inserted: 4967
+ Running: 152
+ Waiting: 0
+***Starting server on port 59066 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_dqn_500_tuned_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.24s
+ TraCI-Duration: 6.09s
+ Real time factor: 374.144
+ UPS: 59894.385621
+Vehicles:
+ Inserted: 5022
+ Running: 123
+ Waiting: 0
+
+=== Evaluation Summary ===
+policy=dqn
+steps=608.4
+total_reward=-852.713
+avg_reward=-1.402
+avg_total_queue=0.155
+max_total_queue=0.275
+avg_delay=0.699
+avg_delay_seconds=76.882
+avg_time_loss_seconds=72.962
+avg_queue_length_m=59.671
+max_queue_length_m=218.192
+p95_queue_length_m=132.022
+avg_waiting_time_seconds=59.230
+avg_waiting_count_per_vehicle=1.118
+throughput_vehicles=4949.2
+completed_vehicles=4904.0
+avg_travel_time_seconds=132.199
+intersection_los=E
+extend_count=496.4
+switch_count=112.0
+phase_green_seconds={0: 570.0, 1: 1266.0, 2: 378.0, 3: 828.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_dqn_500_tuned_eval_current.json

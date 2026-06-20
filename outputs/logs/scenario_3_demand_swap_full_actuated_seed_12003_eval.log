@@ -1,0 +1,41 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/baselines/scenario_3_demand_swap_full_actuated.sumocfg --policy full_actuated --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\scenario_3_demand_swap_full_actuated_seed_12003.json --seed 12003 --time-series-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\time_series\seeded_full_actuated_runs\scenario_3_demand_swap_full_actuated_seed_12003.csv
+
+***Starting server on port 55257 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_actuated.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\scenarios\baselines\full_actuated_detectors.add.xml' ... done (1ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\artifacts\scenario_3_demand_swap_full_actuated_seed_12003_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 26.71s
+ TraCI-Duration: 19.89s
+ Real time factor: 157.262
+ UPS: 35175.347287
+Vehicles:
+ Inserted: 5636 (Loaded: 5654)
+ Running: 289
+ Waiting: 18
+
+=== Evaluation Summary ===
+policy=full_actuated
+steps=3600
+avg_total_queue=0.262
+max_total_queue=0.440
+avg_delay=0.757
+avg_delay_seconds=111.464
+avg_time_loss_seconds=108.519
+avg_queue_length_m=100.918
+max_queue_length_m=286.290
+p95_queue_length_m=276.220
+avg_waiting_time_seconds=87.144
+avg_waiting_count_per_vehicle=1.680
+throughput_vehicles=5387
+completed_vehicles=5347
+avg_travel_time_seconds=166.683
+intersection_los=F
+switch_count=111
+phase_green_seconds={0: 516, 1: 1093, 2: 440, 3: 996}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\scenario_3_demand_swap_full_actuated_seed_12003.json

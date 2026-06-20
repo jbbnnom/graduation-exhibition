@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate_dqn.py --sumocfg scenarios/scenario_6_traffic_light.sumocfg --model-path outputs/models/scenario_6_traffic_light_dqn_500_tuned_best.pt --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_6_traffic_light_dqn_500_tuned_eval_current.json --runs 5 --seed 12001 --device cpu
+
+***Starting server on port 49243 ***
+Loading net-file from 'scenarios\net/scenario1_high_light_static.net.xml' ... done (4ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_6_traffic_light_dqn_500_tuned_eval_current_run1_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_6_traffic_light.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.33s
+ TraCI-Duration: 5.95s
+ Real time factor: 406.465
+ UPS: 54021.387787
+Vehicles:
+ Inserted: 4542
+ Running: 130
+ Waiting: 0
+***Starting server on port 49592 ***
+Loading net-file from 'scenarios\net/scenario1_high_light_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_6_traffic_light_dqn_500_tuned_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_6_traffic_light.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.35s
+ TraCI-Duration: 5.94s
+ Real time factor: 405.68
+ UPS: 53978.750121
+Vehicles:
+ Inserted: 4588
+ Running: 120
+ Waiting: 0
+***Starting server on port 49952 ***
+Loading net-file from 'scenarios\net/scenario1_high_light_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_6_traffic_light_dqn_500_tuned_eval_current_run3_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_6_traffic_light.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.03s
+ TraCI-Duration: 5.83s
+ Real time factor: 418.66
+ UPS: 55566.387560
+Vehicles:
+ Inserted: 4490
+ Running: 143
+ Waiting: 0
+***Starting server on port 50271 ***
+Loading net-file from 'scenarios\net/scenario1_high_light_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_6_traffic_light_dqn_500_tuned_eval_current_run4_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_6_traffic_light.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.87s
+ TraCI-Duration: 5.80s
+ Real time factor: 425.532
+ UPS: 54442.046606
+Vehicles:
+ Inserted: 4433
+ Running: 141
+ Waiting: 0
+***Starting server on port 50583 ***
+Loading net-file from 'scenarios\net/scenario1_high_light_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_6_traffic_light_dqn_500_tuned_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_6_traffic_light.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.25s
+ TraCI-Duration: 5.97s
+ Real time factor: 409.636
+ UPS: 52613.576514
+Vehicles:
+ Inserted: 4455
+ Running: 106
+ Waiting: 0
+
+=== Evaluation Summary ===
+policy=dqn
+steps=617.2
+total_reward=-772.995
+avg_reward=-1.252
+avg_total_queue=0.118
+max_total_queue=0.215
+avg_delay=0.652
+avg_delay_seconds=66.943
+avg_time_loss_seconds=62.885
+avg_queue_length_m=47.333
+max_queue_length_m=181.550
+p95_queue_length_m=106.526
+avg_waiting_time_seconds=51.308
+avg_waiting_count_per_vehicle=0.938
+throughput_vehicles=4414.8
+completed_vehicles=4373.6
+avg_travel_time_seconds=122.231
+intersection_los=E
+extend_count=514.4
+switch_count=102.8
+phase_green_seconds={0: 512.0, 1: 1424.0, 2: 330.0, 3: 820.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_6_traffic_light_dqn_500_tuned_eval_current.json

@@ -1,0 +1,7 @@
+<meandata>
+  <interval begin="0" end="60">
+    <edge id="east_out_edge" entered="7" left="0" />
+    <edge id="west_out_edge" entered="5" left="0" />
+    <edge id="east_in" entered="0" left="99" />
+  </interval>
+</meandata>

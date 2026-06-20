@@ -1,0 +1,17 @@
+{
+  "policy": "untrained",
+  "steps": 720,
+  "total_reward": -1283.983024153112,
+  "avg_reward": -1.7833097557682112,
+  "avg_total_queue": 1.0616779513888892,
+  "max_total_queue": 1.6524999999999999,
+  "avg_delay": 0.9481644824466515,
+  "extend_count": 581,
+  "switch_count": 139,
+  "phase_green_seconds": {
+    "0": 905,
+    "1": 840,
+    "2": 685,
+    "3": 1170
+  }
+}

@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/scenario_1_random_arrivals.sumocfg --policy trained --model-path outputs/models/scenario_1_random_arrivals_tabular_q_500_current.json --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_1_random_arrivals_tabular_q_500_eval_current.json --runs 5 --seed 12001
+
+***Starting server on port 57593 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_tabular_q_500_eval_current_run1_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.01s
+ TraCI-Duration: 5.76s
+ Real time factor: 349.767
+ UPS: 91248.334444
+Vehicles:
+ Inserted: 5386 (Loaded: 5670)
+ Running: 316
+ Waiting: 284
+***Starting server on port 57992 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_tabular_q_500_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.35s
+ TraCI-Duration: 5.73s
+ Real time factor: 314.607
+ UPS: 98530.262172
+Vehicles:
+ Inserted: 5403 (Loaded: 5713)
+ Running: 430
+ Waiting: 310
+***Starting server on port 58410 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_tabular_q_500_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.28s
+ TraCI-Duration: 5.84s
+ Real time factor: 341.964
+ UPS: 90624.409705
+Vehicles:
+ Inserted: 5219 (Loaded: 5624)
+ Running: 316
+ Waiting: 405
+***Starting server on port 58822 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_tabular_q_500_eval_current_run4_edgedata_add.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.77s
+ TraCI-Duration: 5.70s
+ Real time factor: 356.87
+ UPS: 88378.111989
+Vehicles:
+ Inserted: 5264 (Loaded: 5536)
+ Running: 287
+ Waiting: 272
+***Starting server on port 59182 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_tabular_q_500_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.67s
+ TraCI-Duration: 5.64s
+ Real time factor: 359.897
+ UPS: 90369.323051
+Vehicles:
+ Inserted: 5464 (Loaded: 5559)
+ Running: 337
+ Waiting: 95
+
+=== Evaluation Summary ===
+policy=trained
+steps=610.0
+total_reward=-486.776
+avg_reward=-0.799
+avg_total_queue=0.365
+max_total_queue=0.550
+avg_delay=0.805
+avg_delay_seconds=154.858
+avg_time_loss_seconds=152.544
+avg_queue_length_m=133.589
+max_queue_length_m=286.300
+p95_queue_length_m=283.540
+avg_waiting_time_seconds=125.005
+avg_waiting_count_per_vehicle=2.193
+throughput_vehicles=5059.0
+completed_vehicles=5010.0
+avg_travel_time_seconds=210.152
+intersection_los=F
+extend_count=500.0
+switch_count=110.0
+phase_green_seconds={0: 581.0, 1: 1393.0, 2: 390.0, 3: 686.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_1_random_arrivals_tabular_q_500_eval_current.json

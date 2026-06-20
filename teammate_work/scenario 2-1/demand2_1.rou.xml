@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <route id="EB_LT" edges="W-in N-out"/>
+    <route id="EB_RT" edges="W-in S-out"/>
+    <route id="EB_TH" edges="W-in E-out"/>
+    <route id="NB_LT" edges="S-in W-out"/>
+    <route id="NB_RT" edges="S-in E-out"/>
+    <route id="NB_TH" edges="S-in N-out"/>
+    <route id="SB_LT" edges="N-in E-out"/>
+    <route id="SB_RT" edges="N-in W-out"/>
+    <route id="SB_TH" edges="N-in S-out"/>
+    <route id="WB_LT" edges="E-in S-out"/>
+    <route id="WB_RT" edges="E-in N-out"/>
+    <route id="WB_TH" edges="E-in W-out"/>
+
+    <flow id="flow_NB_LT" begin="0.00" end="3600.00" probability="0.0514" route="NB_LT"/>
+    <flow id="flow_NB_RT" begin="0.00" end="3600.00" probability="0.0264" route="NB_RT"/>
+    <flow id="flow_NB_TH" begin="0.00" end="3600.00" probability="0.2056" route="NB_TH"/>
+    <flow id="flow_SB_LT" begin="0.00" end="3600.00" probability="0.0494" route="SB_LT"/>
+    <flow id="flow_SB_RT" begin="0.00" end="3600.00" probability="0.0244" route="SB_RT"/>
+    <flow id="flow_SB_TH" begin="0.00" end="3600.00" probability="0.1986" route="SB_TH"/>
+
+    <flow id="EB_LT_0" begin="0" end="10" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_0" begin="0" end="10" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_0" begin="0" end="10" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_0" begin="0" end="10" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_0" begin="0" end="10" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_0" begin="0" end="10" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_120" begin="120" end="130" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_120" begin="120" end="130" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_120" begin="120" end="130" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_120" begin="120" end="130" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_120" begin="120" end="130" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_120" begin="120" end="130" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_240" begin="240" end="250" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_240" begin="240" end="250" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_240" begin="240" end="250" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_240" begin="240" end="250" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_240" begin="240" end="250" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_240" begin="240" end="250" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_360" begin="360" end="370" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_360" begin="360" end="370" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_360" begin="360" end="370" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_360" begin="360" end="370" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_360" begin="360" end="370" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_360" begin="360" end="370" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_480" begin="480" end="490" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_480" begin="480" end="490" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_480" begin="480" end="490" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_480" begin="480" end="490" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_480" begin="480" end="490" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_480" begin="480" end="490" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_600" begin="600" end="610" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_600" begin="600" end="610" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_600" begin="600" end="610" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_600" begin="600" end="610" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_600" begin="600" end="610" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_600" begin="600" end="610" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_720" begin="720" end="730" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_720" begin="720" end="730" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_720" begin="720" end="730" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_720" begin="720" end="730" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_720" begin="720" end="730" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_720" begin="720" end="730" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_840" begin="840" end="850" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_840" begin="840" end="850" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_840" begin="840" end="850" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_840" begin="840" end="850" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_840" begin="840" end="850" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_840" begin="840" end="850" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_960" begin="960" end="970" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_960" begin="960" end="970" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_960" begin="960" end="970" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_960" begin="960" end="970" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_960" begin="960" end="970" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_960" begin="960" end="970" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1080" begin="1080" end="1090" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1080" begin="1080" end="1090" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1080" begin="1080" end="1090" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1080" begin="1080" end="1090" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1080" begin="1080" end="1090" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1080" begin="1080" end="1090" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1200" begin="1200" end="1210" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1200" begin="1200" end="1210" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1200" begin="1200" end="1210" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1200" begin="1200" end="1210" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1200" begin="1200" end="1210" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1200" begin="1200" end="1210" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1320" begin="1320" end="1330" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1320" begin="1320" end="1330" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1320" begin="1320" end="1330" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1320" begin="1320" end="1330" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1320" begin="1320" end="1330" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1320" begin="1320" end="1330" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1440" begin="1440" end="1450" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1440" begin="1440" end="1450" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1440" begin="1440" end="1450" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1440" begin="1440" end="1450" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1440" begin="1440" end="1450" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1440" begin="1440" end="1450" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1560" begin="1560" end="1570" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1560" begin="1560" end="1570" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1560" begin="1560" end="1570" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1560" begin="1560" end="1570" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1560" begin="1560" end="1570" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1560" begin="1560" end="1570" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1680" begin="1680" end="1690" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1680" begin="1680" end="1690" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1680" begin="1680" end="1690" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1680" begin="1680" end="1690" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1680" begin="1680" end="1690" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1680" begin="1680" end="1690" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1800" begin="1800" end="1810" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1800" begin="1800" end="1810" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1800" begin="1800" end="1810" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1800" begin="1800" end="1810" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1800" begin="1800" end="1810" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1800" begin="1800" end="1810" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_1920" begin="1920" end="1930" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_1920" begin="1920" end="1930" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_1920" begin="1920" end="1930" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_1920" begin="1920" end="1930" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_1920" begin="1920" end="1930" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_1920" begin="1920" end="1930" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2040" begin="2040" end="2050" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2040" begin="2040" end="2050" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2040" begin="2040" end="2050" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2040" begin="2040" end="2050" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2040" begin="2040" end="2050" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2040" begin="2040" end="2050" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2160" begin="2160" end="2170" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2160" begin="2160" end="2170" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2160" begin="2160" end="2170" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2160" begin="2160" end="2170" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2160" begin="2160" end="2170" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2160" begin="2160" end="2170" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2280" begin="2280" end="2290" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2280" begin="2280" end="2290" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2280" begin="2280" end="2290" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2280" begin="2280" end="2290" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2280" begin="2280" end="2290" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2280" begin="2280" end="2290" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2400" begin="2400" end="2410" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2400" begin="2400" end="2410" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2400" begin="2400" end="2410" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2400" begin="2400" end="2410" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2400" begin="2400" end="2410" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2400" begin="2400" end="2410" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2520" begin="2520" end="2530" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2520" begin="2520" end="2530" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2520" begin="2520" end="2530" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2520" begin="2520" end="2530" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2520" begin="2520" end="2530" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2520" begin="2520" end="2530" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2640" begin="2640" end="2650" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2640" begin="2640" end="2650" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2640" begin="2640" end="2650" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2640" begin="2640" end="2650" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2640" begin="2640" end="2650" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2640" begin="2640" end="2650" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2760" begin="2760" end="2770" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2760" begin="2760" end="2770" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2760" begin="2760" end="2770" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2760" begin="2760" end="2770" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2760" begin="2760" end="2770" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2760" begin="2760" end="2770" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_2880" begin="2880" end="2890" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_2880" begin="2880" end="2890" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_2880" begin="2880" end="2890" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_2880" begin="2880" end="2890" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_2880" begin="2880" end="2890" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_2880" begin="2880" end="2890" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_3000" begin="3000" end="3010" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_3000" begin="3000" end="3010" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_3000" begin="3000" end="3010" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_3000" begin="3000" end="3010" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_3000" begin="3000" end="3010" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_3000" begin="3000" end="3010" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_3120" begin="3120" end="3130" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_3120" begin="3120" end="3130" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_3120" begin="3120" end="3130" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_3120" begin="3120" end="3130" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_3120" begin="3120" end="3130" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_3120" begin="3120" end="3130" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_3240" begin="3240" end="3250" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_3240" begin="3240" end="3250" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_3240" begin="3240" end="3250" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_3240" begin="3240" end="3250" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_3240" begin="3240" end="3250" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_3240" begin="3240" end="3250" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_3360" begin="3360" end="3370" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_3360" begin="3360" end="3370" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_3360" begin="3360" end="3370" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_3360" begin="3360" end="3370" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_3360" begin="3360" end="3370" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_3360" begin="3360" end="3370" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+    <flow id="EB_LT_3480" begin="3480" end="3490" number="10" route="EB_LT" departLane="best" departSpeed="max"/>
+    <flow id="EB_TH_3480" begin="3480" end="3490" number="34" route="EB_TH" departLane="best" departSpeed="max"/>
+    <flow id="EB_RT_3480" begin="3480" end="3490" number="5" route="EB_RT" departLane="best" departSpeed="max"/>
+    <flow id="WB_LT_3480" begin="3480" end="3490" number="9" route="WB_LT" departLane="best" departSpeed="max"/>
+    <flow id="WB_TH_3480" begin="3480" end="3490" number="33" route="WB_TH" departLane="best" departSpeed="max"/>
+    <flow id="WB_RT_3480" begin="3480" end="3490" number="5" route="WB_RT" departLane="best" departSpeed="max"/>
+
+</routes>

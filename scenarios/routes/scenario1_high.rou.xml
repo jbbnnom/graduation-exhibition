@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89"/>
+
+    <route id="wb_lt_route" edges="west_in north_out_edge"/>
+    <route id="wb_th_route" edges="west_in east_out_edge"/>
+    <route id="eb_lt_route" edges="east_in south_out_edge"/>
+    <route id="eb_th_route" edges="east_in west_out_edge"/>
+    <route id="nb_lt_route" edges="north_in east_out_edge"/>
+    <route id="nb_th_route" edges="north_in south_out_edge"/>
+    <route id="sb_lt_route" edges="south_in west_out_edge"/>
+    <route id="sb_th_route" edges="south_in north_out_edge"/>
+
+    <flow id="wb_lt" type="car" route="wb_lt_route" begin="0" end="3600" vehsPerHour="270" departLane="2" departSpeed="max"/>
+    <flow id="wb_th" type="car" route="wb_th_route" begin="0" end="3600" vehsPerHour="590" departLane="best" departSpeed="max"/>
+
+    <flow id="eb_lt" type="car" route="eb_lt_route" begin="0" end="3600" vehsPerHour="285" departLane="2" departSpeed="max"/>
+    <flow id="eb_th" type="car" route="eb_th_route" begin="0" end="3600" vehsPerHour="590" departLane="best" departSpeed="max"/>
+
+    <flow id="nb_lt" type="car" route="nb_lt_route" begin="0" end="3600" vehsPerHour="185" departLane="2" departSpeed="max"/>
+    <flow id="nb_th" type="car" route="nb_th_route" begin="0" end="3600" vehsPerHour="422" departLane="best" departSpeed="max"/>
+
+    <flow id="sb_lt" type="car" route="sb_lt_route" begin="0" end="3600" vehsPerHour="178" departLane="2" departSpeed="max"/>
+    <flow id="sb_th" type="car" route="sb_th_route" begin="0" end="3600" vehsPerHour="422" departLane="best" departSpeed="max"/>
+</routes>

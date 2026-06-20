@@ -1,0 +1,93 @@
+tls_id: "junction_1"
+all_red_time: 1
+yellow_time: 4
+default_profile: "congested"
+phase_order: ["ew_left", "ew_through", "ns_left", "ns_through"]
+
+phases:
+  - phase_id: 0
+    name: "ew_left"
+    base_green: 18
+    min_green: 15
+    max_green: 30
+    actuated_min_green: 8.1
+    actuated_max_green: 27
+    served_lanes: ["west_in_2", "east_in_2"]
+    green_state: "rrrrrrrGrrrrrrrG"
+    yellow_state: "rrrrrrryrrrrrrry"
+  - phase_id: 1
+    name: "ew_through"
+    base_green: 38
+    min_green: 25
+    max_green: 60
+    actuated_min_green: 8.1
+    actuated_max_green: 57
+    served_lanes: ["west_in_1", "west_in_0", "east_in_1", "east_in_0"]
+    green_state: "rrrrGGGrrrrrGGGr"
+    yellow_state: "rrrryyyrrrrryyyr"
+  - phase_id: 2
+    name: "ns_left"
+    base_green: 11
+    min_green: 10
+    max_green: 20
+    actuated_min_green: 8.1
+    actuated_max_green: 16.5
+    served_lanes: ["north_in_2", "south_in_2"]
+    green_state: "rrrGrrrrrrrGrrrr"
+    yellow_state: "rrryrrrrrrryrrrr"
+  - phase_id: 3
+    name: "ns_through"
+    base_green: 27
+    min_green: 20
+    max_green: 40
+    actuated_min_green: 8.1
+    actuated_max_green: 40.5
+    served_lanes: ["north_in_1", "north_in_0", "south_in_1", "south_in_0"]
+    green_state: "GGGrrrrrGGGrrrrr"
+    yellow_state: "yyyrrrrryyyrrrrr"
+
+profiles:
+  congested:
+    description: "Congested traffic level from the document: v/c >= 0.9."
+    fixed_cycle_sec: 114
+    yellow_time: 4
+    all_red_time: 1
+    phases:
+      - {name: "ew_left", base_green: 18, min_green: 15, max_green: 30, actuated_min_green: 8.1, actuated_max_green: 27}
+      - {name: "ew_through", base_green: 38, min_green: 25, max_green: 60, actuated_min_green: 8.1, actuated_max_green: 57}
+      - {name: "ns_left", base_green: 11, min_green: 10, max_green: 20, actuated_min_green: 8.1, actuated_max_green: 16.5}
+      - {name: "ns_through", base_green: 27, min_green: 20, max_green: 40, actuated_min_green: 8.1, actuated_max_green: 40.5}
+  moderate:
+    description: "Moderate traffic level from the revised document: v/c = 0.77."
+    fixed_cycle_sec: 108
+    yellow_time: 4
+    all_red_time: 1
+    phases:
+      - {name: "ew_left", base_green: 17, min_green: 15, max_green: 30, actuated_default_green: 8, actuated_min_green: 8.1, actuated_max_green: 16}
+      - {name: "ew_through", base_green: 36, min_green: 25, max_green: 60, actuated_default_green: 17, actuated_min_green: 8.1, actuated_max_green: 34}
+      - {name: "ns_left", base_green: 10, min_green: 10, max_green: 20, actuated_default_green: 5, actuated_min_green: 8.1, actuated_max_green: 10}
+      - {name: "ns_through", base_green: 25, min_green: 20, max_green: 40, actuated_default_green: 12, actuated_min_green: 8.1, actuated_max_green: 24}
+  light:
+    description: "Light traffic level from the revised document: v/c = 0.68."
+    fixed_cycle_sec: 114
+    yellow_time: 4
+    all_red_time: 1
+    phases:
+      - {name: "ew_left", base_green: 18, min_green: 15, max_green: 30, actuated_default_green: 4, actuated_min_green: 8.1, actuated_max_green: 12}
+      - {name: "ew_through", base_green: 38, min_green: 25, max_green: 60, actuated_default_green: 9, actuated_min_green: 8.1, actuated_max_green: 27}
+      - {name: "ns_left", base_green: 11, min_green: 10, max_green: 20, actuated_default_green: 3, actuated_min_green: 8.1, actuated_max_green: 9}
+      - {name: "ns_through", base_green: 27, min_green: 20, max_green: 40, actuated_default_green: 6, actuated_min_green: 8.1, actuated_max_green: 18}
+
+lane_storage_lengths:
+  west_in_0: 300
+  west_in_1: 300
+  west_in_2: 300
+  east_in_0: 300
+  east_in_1: 300
+  east_in_2: 300
+  north_in_0: 300
+  north_in_1: 300
+  north_in_2: 300
+  south_in_0: 300
+  south_in_1: 300
+  south_in_2: 300

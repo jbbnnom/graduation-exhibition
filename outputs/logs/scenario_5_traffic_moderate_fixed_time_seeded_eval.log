@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/baselines/scenario_5_traffic_moderate_fixed_time.sumocfg --policy fixed_time --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_fixed_time_eval_current.json --runs 5 --seed 12001
+
+***Starting server on port 53319 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_fixed_time_eval_current_run1_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.01s
+ TraCI-Duration: 5.51s
+ Real time factor: 419.413
+ UPS: 73990.613142
+Vehicles:
+ Inserted: 5111 (Loaded: 5127)
+ Running: 218
+ Waiting: 16
+***Starting server on port 53648 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_fixed_time_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.08s
+ TraCI-Duration: 5.54s
+ Real time factor: 416.501
+ UPS: 75993.454978
+Vehicles:
+ Inserted: 5152 (Loaded: 5165)
+ Running: 213
+ Waiting: 13
+***Starting server on port 53980 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_fixed_time_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.72s
+ TraCI-Duration: 5.86s
+ Real time factor: 391.645
+ UPS: 68019.488997
+Vehicles:
+ Inserted: 5034
+ Running: 215
+ Waiting: 0
+***Starting server on port 54310 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_fixed_time_eval_current_run4_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.10s
+ TraCI-Duration: 5.61s
+ Real time factor: 415.759
+ UPS: 66912.294595
+Vehicles:
+ Inserted: 4967
+ Running: 177
+ Waiting: 0
+***Starting server on port 63659 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_moderate_static.net.xml' ... done (4ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_fixed_time_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.04s
+ TraCI-Duration: 5.16s
+ Real time factor: 418.16
+ UPS: 75582.636400
+Vehicles:
+ Inserted: 4991 (Loaded: 5022)
+ Running: 166
+ Waiting: 31
+
+=== Evaluation Summary ===
+policy=fixed_time
+steps=594.0
+total_reward=-233.175
+avg_reward=-0.393
+avg_total_queue=0.189
+max_total_queue=0.298
+avg_delay=0.707
+avg_delay_seconds=90.054
+avg_time_loss_seconds=86.604
+avg_queue_length_m=71.591
+max_queue_length_m=276.504
+p95_queue_length_m=204.028
+avg_waiting_time_seconds=70.787
+avg_waiting_count_per_vehicle=1.319
+throughput_vehicles=4892.8
+completed_vehicles=4853.2
+avg_travel_time_seconds=145.361
+intersection_los=F
+extend_count=468.0
+switch_count=126.0
+phase_green_seconds={0: 620.0, 1: 1240.0, 2: 320.0, 3: 790.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_fixed_time_eval_current.json

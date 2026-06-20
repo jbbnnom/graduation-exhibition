@@ -1,0 +1,333 @@
+SUMO 기반 단일 교차로 신호운영 전략 비교평가
+
+연구 개요
+
+[연구 배경]
+
+[연구 목적]
+
+[연구 진행 방식]
+
+선행 연구 및 현황 
+
+김종혁 등(2024). SUMO(Simulation of Urban MObility)를 활용한 
+교통 신호 체계 개선 연구. 한국측량학회지
+
+- 교통량 수준 및 유입 패턴에 따른 다각적 시나리오 구축
+
+- 강화학습 알고리즘을 적용한 적응식 신호 제어 모델 구현
+
+- 규칙 기반·학습 기반 신호 제어 전략의 지체 시간, 
+
+대기행렬, 처리량 성능 비교·분석
+
+- 강화학습 기반 지능형 신호 제어의 상황 적응성과 한계 
+
+검토
+
+연구 기획
+
+현황 및 이론적 
+배경 조사
+
+시나리오 구축 및
+교차로 설계
+
+- 도시 교통량 개선을 위한 교차로 신호 체계 제안 및 평가 연구
+
+- SUMO 활용 안양시 교차로 데이터 기반 3,081회 시뮬레이션 분석
+
+결과 분석
+
+시뮬레이션 진행
+
+강화학습
+에이전트 구현 
+
+김종민 등(2023). 강화학습 기반 교통량에 따른 적응형 교차로 
+신호제어 연구. 한국통신학회
+
+- 강화학습 기반 적응형 신호체계의 교통량 연동 방향별 신호 제어 방안 제안
+
+- Q-Learning 알고리즘 및 Unity Engine 기반 시뮬레이션 환경 구축
+
+서울시 교통신호제어기 현황
+
+20000
+
+18000
+
+16000
+
+14000
+
+12000
+
+10000
+
+8000
+
+6000
+
+4000
+
+2000
+
+0
+
+18861개
+(88.52%)
+
+2379개
+(11.16%)
+
+68개
+(0.0.32%)
+
+고정식 / TOD 기반
+
+연동 , 실시간 제어기
+
+스마트 제어 체계
+
+▪ 고정식/TOD 기반 신호제어기
+미리 정해진 신호값 (FIxed-time)으로 운영됨
+서울시 내 신호교차로의 대부분이 해당
+
+▪ 연동, 실시간 제어기
+서울시 COSMOS 시스템의 핵심 기반
+통신을 통한 실시간 신호제어
+
+▪ 스마트 제어 체계
+상황에 따라 신호주기를 유연하게 바꿀 수 
+있는 가변 제어기
+무선 통신을 이용한 신속한 데이터 처리
+
+[강화학습(Reinforcement Learning) 이론]
+<Q-Learning>
+현재 상태에서 각 행동의 장기적 가치를 Q값으로 학습하고,
+누적 보상이 가장 커지는 행동을 선택하도록 하는 강화학습 알고리즘
+
+강화학습 기반 신호제어 루프 
+
+- 임계 차로군 (Critical lane groups)
+각 신호 현시에서 최대 녹색 시간이 필요하여 
+전체 주기(C)를 결정하는 기준 차로
+
+- 딜레마존 (Dilemma zone)
+
+황색 점등 시 정지선 앞 정지와 교차로 통과 
+중 무엇도 확신할 수 없는 결정 불능 구역
+
+- 황색시간 & 전적색시간 ((cid:31))
+
+신호 변화 예고 및 교차로 내 잔류 차량의 
+안전한 통과를 위한 보호 시간
+
+&
+
+딜레마존 없애려면 x = d가 되어야 함
+
+<Tabular Q-Learning VS DQN>
+
+- 손실 시간 (Lost Time)
+
+신호 변환 시 발생하는 가속 지연 및 정지로 
+인한 비효율적 시간 (3초로 가정)
+
+- 유효녹색시간 ((cid:31))
+신호 주기 중 차량이 포화교통량으로 
+실질적으로 교차로를 통과할 수 있는 시간
+
+&
+
+[시뮬레이션 프로그램 및 연동 API]
+
+Tabular Q-Learning
+
+DQN(Deep Q-Network)
+
+상태-행동 조합별 Q값을 표 형태로 저장하며 
+학습하는 강화학습 알고리즘 
+
+신경망을 이용해 각 행동의 Q값을 근사하는
+Deep Reinforcement Learning 알고리즘
+
+Q-table
+
+Neural Network
+
+정의
+
+Q값 표현
+
+<SUMO (Simulation of Urban MObility)>
+개별 차량의 움직임을 차로 변경 모델(Lane Changing Model)과 차량 추종 모델
+(Car-Following Model)을 통해 정밀하게 모사하는 오픈소스 시뮬레이터
+
+<TraCI (Traffic Control Interface)>
+외부 스크립트(Python 등)를 통해 실시간으로 시뮬레이션 데이터에 접근하고 
+신호를 제어할 수 있어, 강화학습 알고리즘과의 연동 및 적응형 신호 제어 구현에 최적화되어 있음
+
+장점
+
+한계
+
+학습 방식
+
+Bellman update로 Q-table 값을 직접 수정
+
+구조가 단순하고 해석이 쉬움
+
+예측 Q값과 target Q값의 차이를 줄이도록
+신경망 학습
+
+복잡하고 연속적인 상태를 더 풍부하게
+반영 가능
+
+Q(s,a) ← Q(s,a) + α [ r + γ max Q(s',a') - Q(s,a) ] 
+
+상태 수가 커지면 Q-table이 급격히 커지고
+일반화가 어려움
+
+학습 안정성, 파라미터 튜닝, 과도한 행동 전환
+문제가 발생할 수 있음
+
+혼잡 교차로의
+변동적인 교통 상황
+
+유동적 교통 신호
+제어의 필요성
+
+이론적 배경
+
+[교차로 및 신호체계 이론]
+
+- 포화 교통유율 ((cid:27))
+
+차로당 1시간 동안 녹색 신호 시 통과 가능한 
+최대 차량 대수 (2,200pcphpl로 가정)
+
+- 포화도 ((cid:30)(cid:29)(cid:28) Ratio)
+
+용량((cid:30)) 대비 실제 교통량((cid:31))의 비율로, 
+교차로의 혼잡 상태를 나타내는 핵심 지표
+
+- 첨두시간 계수 (PHF)
+
+1시간 내 교통량이 특정 짧은 시간에 집중되는 
+정도를 나타내는 집중 지수 (0.9로 가정)
+
+시나리오 및 시뮬레이션 설정
+
+[교통 수요 패턴별 시나리오 설정]
+기준 교통량 설정 후, 교통수요 발생 패턴만 변화시켜 신호제어 방식별 성능을 비교
+
+[교통량 수준별 시나리오 설정]
+
+Scenario #4. 높은 교통량 수준
+
+Scenario #5. 보통의 교통량 수준
+
+Scenario #6. 낮은 교통량 수준
+
+총 교통량
+4800vph
+
+총 교통량
+4300vph
+
+총 교통량
+3800vph
+
+구분
+
+도식
+
+설정
+
+목적
+
+Scenario #1.
+무작위 도착
+
+Scenario #2.
+주도로 군집도착
+
+Scenario #3.
+수요 우세축 전환
+
+이동류별 기준교통량 q에 대해 
+매초 발생확률 p = q / 3600 
+적용
+
+EB-WB 주도로 직진 교통을
+120초 주기 군집 도착으로 생성
+부도로는 확률적 도착 유지
+
+0-1800s: EW 우세
+1800s-3600s: NS 우세
+
+평균적 무작위 수요에서 
+기본 운영성능 비교
+
+차량군 집중 도착 시
+녹색 배분·대기행렬 처리능력 
+비교
+
+시간대별 수요 변화에 대한 
+제어방식별 적응능력 비교
+
+결과 분석
+
+주: 수요 패턴 시나리오(S#1-S#3)는 높은 교통량 수준을 기준으로 생성함
+
+540s
+
+DQN은 Δqueue +0.027, 회복시간 10초로 전감응식에 가까운 빠른 대기행렬 안정화를 보임
+
+-22.4%
+
+-27.6%
+
+-15.5%
+
+-26.0%
+
+-4.2%
+
+-10.9%
+
+-11.4%
+
+-16.1%
+
+-16.6%
+
+-19.4%
+
+-5.3%
+
++3.7%
+
++15.9%
+
++24.8%
+
++8.5%
+
++14.6%
+
++16.0%
+
++58.4%
+
+평균 지체 개선율
+
+결론 및 한계
+
+본 연구는 강화학습 신호제어의 가능성과 한계를 동일한 SUMO 조건 내 다양한 시나리오에서 비교하고, 
+성능 차이의 원인을 지체·대기행렬·전환횟수 등 교통공학적 지표로 해석함
+또한 신호제어 전략의 성능 우위가 보편적이지 않고 수요 패턴과 교통량 수준에 따라 달라진다는 점을 실험적으로 제시함
+
+EB-WB platoonT = 120s0­1800sEW 우세1800­3600sNS 우세018003600전환[신호운영 분석] - 녹색시간 배분 · 전환 · 유지시간대표 시나리오 2개에서 제어방식별 현시 운영 특성과 성능 차이의 원인 비교PhaseEW 좌회전EW 직진NS 좌회전NS 직진전환 = switch count연장 = 동일 현시 유지/연장 횟수평균 유지 = 총 green / switchS#3 수요 우세축 전환EW 중심 수요가 NS 중심 수요로 전환제어 방식현시별 녹색시간 배분전환 횟수연장 횟수평균 유지고정식19%38%14%29%11549026.3s전감응식17%36%14%33%112-27.2sTabular Q21%36%14%30%12048025.0sDQN15%35%16%34%12247624.4s24.4sS#6 낮은 교통량 수준낮은 수요에서 불필요한 잦은 전환 여부 확인제어 방식현시별 녹색시간 배분전환 횟수연장 횟수평균 유지고정식19%38%14%29%11549026.3s전감응식18%39%14%29%181-14.9sTabular Q21%36%17%26%14942119.1sDQN17%46%11%27%10351430.0sS#3에서는 전감응식이 평균 유지 27.2초와 NS 직진 녹색비율 33.4%를 유지해 수요축 전환 후 가장 안정적인 운영을 보임S#6에서는 고정식이 최소 지체를 보였고, 전감응식은 181회 전환과 14.9초 유지로 낮은 수요에서 과도한 전환의 한계를 드러냄수요 패턴교통량 수준[접근로 형평성 분석]셀은 접근로별 평균 지체(s), 편차는 같은 정책 안에서 최대 접근로 지체와 최소 접근로 지체의 차이낮음높음전감응식은 대체로 접근로 편차가 작아 접근로 간 형평성이 안정적인 편인 반면Tabular Q는 S#1, S#2, S#5에서 특정 접근로 지체가 크게 집중되었고,DQN도 모든 조건에서 형평성을 보장하지는 못함S#1 무작위 도착Random arrivals수요 패턴고정식전감응식Tabular QDQNEB152127110156WB10310196104NB117126243183SB109114231166편차492714779S#2 주도로 군집 도착Platooned mainline수요 패턴고정식전감응식Tabular QDQNEB160127130155WB122103108112NB128140278195SB88100250138편차724016983S#3 수요 우세축 전환Demand swap수요 패턴고정식전감응식Tabular QDQNEB8879141115WB596911782NB147133169143SB13611616098편차88645261S#6 낮은 교통량 수준Light level교통량 수준고정식전감응식Tabular QDQNEB54755358WB54625154NB60587088SB58555976편차6201933S#4 높은 교통량 수준Congested level교통량 수준고정식전감응식Tabular QDQNEB152127141135WB103101119101NB117126186171SB109114164147편차49276770S#5 보통의 교통량 수준Moderate level교통량 수준고정식전감응식Tabular QDQNEB549714966WB508214358NB15598238103SB1318923691편차105169544[수요 변화 적응성 분석] - 수요축 전환 후 회복 능력 비교S#3의 수요축 전환 시점(분석시간 1800초)을 기준으로 대기행렬 변화와 회복시간을 비교차트 구성좌측은 60초 단위 집계구간 평균 전체 대기행렬, 우측은 전환 후 회복시간과 대기행렬 증가폭을 요약수요축 전환 전후 대기행렬 시계열(time-series)0.00.10.20.30.40.5-600s-300sSwap+300s+600sEW → NS swap전체 대기행렬 정규화 값수요축 전환 기준 상대시간고정식전감응식Tabular QDQN전환 후 회복 지표전환 직후 600초 구간 기준 회복시간 및 증가폭recovery timeΔqueue전감응식0s+0.015ΔNS +0.115DQN10s+0.027ΔNS +0.021Tabular Q140s+0.065ΔNS +0.311고정식+0.065ΔNS +0.223회복시간이 짧고 Δqueue가 작을수록수요 전환 후 대기행렬 안정화가 빠름고정식과 Tabular-Q는 회복이 늦거나 전환 후 대기행렬이 가장 높아, 적응성은 수요축 전환 반응과 전체 대기행렬 억제를 함계 고려해야 함[안정성 분석] - 반복 실행 평균 지체 변동성점은 5회 평가 평균, error bar는 5개 seed 반복 실행의 표준편차를 의미해석 기준error bar가 짧을수록 동일 평가 seed set에서 결과 변동성이 작으며, 모든 제어방식은 같은 5회 반복 기준으로 표시고정식전감응식Tabular QDQN050100150200250300평균 지체(s)S#1 무작위 도착RandomS#2 주도로 군집 도착PlatoonS#3 수요 우세축 전환Demand swapS#4 높은 교통량 수준CongestedS#5 보통의 교통량 수준ModerateS#6 낮은 교통량 수준LightS#5에서 DQN이 최저 평균 지체(76.9s)와 비교적 짧은 표준편차(6.4s)를 함께 보여 성능과 반복 안정성을 동시에 확보함반면 S#6의 DQN은 가장 짧은 표준편차(1.3s)를 보였지만 평균 지체는 66.9s로 고정식(56.1s)보다 높아, 평균값과 변동성을 함께 해석해야 함1221171551491281171761481059914611012211714813690921857756645767[개선율 분석] - DQN 평균 지체 감소율양수는 DQN이 기준 제어보다 평균 지체를 줄였음을 의미개선율 = (기준 지체 - DQN 지체) / 기준 지체 × 100vs Tabular Qvs 고정식vs 전감응식-40%-20%0%20%40%60%0% 기준선S#1 무작위 도착Random arrivals수요 패턴S#2 주도로 군집 도착Platooned mainline수요 패턴S#3 수요 우세축 전환Demand swap수요 패턴S#4 높은 교통량 수준Congested level교통량 수준S#5 보통의 교통량 수준Moderate level교통량 수준S#6 낮은 교통량 수준Light level교통량 수준DQN은 S#1-S#5에서 Tabular Q 대비 평균 지체를 줄였고, S#5에서 +58.4%로 가장 큰 개선율을 보임반면 고정식 및 전감응식 대비 우위는 S#5에 집중되어 학습형 제어의 효과가 교통 조건에 따라 달라짐을 보여줌[시나리오별 최적 전략 Heatmap]6개 시나리오에서 4개 제어방식의 평균 지체를 비교한 winner table색상 기준낮음높음단위: 평균 지체 초(s)모든 제어방식은 seed 12001-12005의 5회 평가 평균시나리오제어방식고정식 제어전감응식 제어Tabular Q-LearningDQNS#1 무작위 도착Random arrivals수요 패턴121.8BEST116.9154.9149.1S#2 주도로 군집 도착Platooned mainline수요 패턴128.0BEST117.2175.7147.8S#3 수요 우세축 전환Demand swap수요 패턴105.2BEST98.8145.7109.5S#4 높은 교통량 수준Congested level교통량 수준121.8BEST116.9148.3135.7S#5 보통의 교통량 수준Moderate level교통량 수준90.191.6184.7BEST76.9S#6 낮은 교통량 수준Light level교통량 수준BEST56.163.657.466.9평균 지체 기준으로 S#1-S#4에서는 전감응식이 가장 우수했지만, S#5에서는 DQN, S#6에서는 고정식이 최적 전략으로 나타남이는 특정 제어방식이 모든 조건에서 우월한 것이 아니라, 수요 패턴과 교통량 수준에 따라 적합한 신호제어 전략이 달라진다는 점을 보여줌[연구 구조도]Scenario Set수요 패턴 3개 + 교통량 수준 3개Demand-pattern scenariosS#1 무작위 도착congested demandS#2 주도로 군집 도착clustered EW flowS#3 수요 우세축 전환EW → NS at 2400sTraffic-level scenariosS#4 높은 교통량 수준v/c = 0.89S#5 보통의 교통량 수준v/c = 0.77S#6 낮은 교통량 수준v/c = 0.68Control Strategies각 시나리오를 4가지 신호제어 방식으로 평가고정식(Fixed-time)설계한 신호주기 반복 적용전감응식(Full-actuated)검지 수요에 따른 녹색시간 및 전환 조정 Tabular Q-Learning이산 상태-행동 표로 보상 학습DQN(Deep Q-Network)신경망으로 연속 상태에서 행동가치 추정Panel Analysis Outputs원시 결과를 해석 중심 지표로 재구성시나리오별 최적 전략평균 지체 기준 최소값 비교개선율 분석기준 제어 대비 지표 개선 정도안정성 분석반복 실행 간 결과 변동성수요 변화 적응성수요축 전환 전후 대기열 변화(S#3)접근로 형평성 및 신호운영접근로별 지체와 신호 전환 특성 비교연구 의의1시나리오별 최적 전략S#1-S#4: 전감응식 우세S#5: DQN 최저 지체S#6: 고정식 최저 지체2DQN의 유효 구간S#1-S#5에서 Tabular Q 대비 지체 개선S#5에서 76.882s 지체와 최대 통과 차량 수 도출S#6에서는 Tabular Q·고정식보다 불리3종합 평가의 필요성평균 지체만으로는 성능을 단정하기 어려움반복 평가 변공성과 운영 특성을 함께 고려제어 방식별 강점과 한계를 함께 검토성능 차이가 발생한 원인전환 손실뿐 아니라 수요 수준에 맞는 녹색시간 배분과 유지시간 조절이 결과를 좌우함수요 패턴·교통량녹색시간 배분전환·유지시간지체·queue 변화연구 범위와 한계통제 시뮬레이션현장 교통량 보정 실증 연구는 아님단일 독립교차로연동, offset, 네트워크 혼잡 전파 미반영학습 seed 민감도향후 개선 방향학습 정책의 안정성과 일반화 가능성을 높이기 위한 다음 단계1전환·유지 보상 정교화lost-time 및 short-green가중치 민감도 검증2행동공간 개선목표 녹색시간 또는hold-duration 행동 추가3검지기형 feature도착률·방출률·녹색 유지효과 반영4일반화 검증학습 seed·수요 전환 시점 민감도 분석평가 seed는 통제, 학습 반복성은 별도 검증 필요주: 전감응식은 SUMO 감응식 제어 결과이므로연장 횟수 값이 별도로 산출되지 않음[SUMO 환경 및 에이전트 준비]시나리오별 SUMO 설정을 TraCI로 시작 후 동일 신호 조건으로 컨트롤러 초기화600초 warm-up 이후 3600초 분석 구간에서 학습 및 평가 수행Tabular Q-LearningDQN학습: 새 Q-table agent 생성평가: 저장된 Q-table 로드action mode: next_phase학습: 새 DQN agent 생성, 주기적 best checkpoint 저장평가: Best checkpoint 로드phase_select 행동공간 + pressure-aware action mask[상태(State) 관측]SUMO 관측값을 Tabular tuple 또는 DQN feature vector로 변환queue, phase, balance, trend 정보를 각 에이전트 입력 형식에 맞게 인코딩Tabular Q-LearningDQN8개 이산 state tuplephase, elapsed bin, current/next/total queueEW-NS balance, shift, spillback32차원 continuous feature vectorphase one-hot, elapsed green, progressphase load/pressure gap, load ratio, trend/balance[보상(Reward) 계산]SUMO 진행 후 queue·delay·halt·throughput 변화를 기반으로 reward 계산비용 항목은 감점, 처리량·queue recovery는 보상으로 반영Tabular Q-LearningDQN공통 reward weight 사용감점: queue, delay, growth, halt, spillback, switch cost보상: throughput 및 queue recovery공통 reward에 DQN shaping 적용pressure/fairness·bad hold/switch cost 추가lost-time·short-green switch 패널티[Q-value / 정책 업데이트]현재 보상과 다음 상태의 예상 가치로 TD target 계산업데이트 후 episode 종료 조건을 확인하고 다음 decision step 반복 여부를 결정Tabular Q-LearningDQNBellman update로 Q-table 직접 수정epsilon은 episode마다 감소Dueling Double DQN (192/128) 학습prioritized replay + 3-step returntime-aware discount + balanced checkpoint[1 episode 종료]episode 보상 집계 후 다음 episode 진행500회 학습 후 DQN은 balanced score가 가장 낮은 best checkpoint를 선택하고, 최종 평가는 5개 seed의 평균 지표로 산출[행동(Action) 선택]Signal Controller가 현재 green 시간과 action mode에 따라 valid actions 생성전환 선택 시 yellow 4초와 all-red 1초가 자동 적용되어 target green으로 진행Tabular Q-LearningDQN2 actions: extend_5s / switchswitch는 고정 순서의 다음 현시로 이동min/max green 기반 action masking5 actions: extend / target phase requestvalid: extend, sequential next, max-pressurecooldown + phase별 min/max guardrail분석 구간 3600초 도달?(warm-up 이후 누적 진행 시간 기준)예아니오:다음 decision step반복

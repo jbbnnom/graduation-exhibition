@@ -1,0 +1,7 @@
+metric,scenario,winner_label,winner_policy,winner_value
+avg_delay_seconds,scenario_1_random_arrivals,Full-actuated,full_actuated,116.89647301173343
+avg_delay_seconds,scenario_2_platooned_mainline,Full-actuated,full_actuated,117.24384141699295
+avg_delay_seconds,scenario_3_demand_swap,Full-actuated,full_actuated,98.79950375037795
+avg_delay_seconds,scenario_4_traffic_congested,Full-actuated,full_actuated,116.89647301173343
+avg_delay_seconds,scenario_5_traffic_moderate,DQN,dqn,76.88161939828937
+avg_delay_seconds,scenario_6_traffic_light,Fixed-time,fixed_time,56.05785379986595

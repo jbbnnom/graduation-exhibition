@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-07T19:15:44.874895+09:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Routes -->
+    <route id="EB_LT" edges="W-in N-out"/>
+    <route id="EB_RT" edges="W-in S-out"/>
+    <route id="EB_TH" edges="W-in E-out"/>
+    <route id="NB_LT" edges="S-in W-out"/>
+    <route id="NB_RT" edges="S-in E-out"/>
+    <route id="NB_TH" edges="S-in N-out"/>
+    <route id="SB_LT" edges="N-in E-out"/>
+    <route id="SB_RT" edges="N-in W-out"/>
+    <route id="SB_TH" edges="N-in S-out"/>
+    <route id="WB_LT" edges="E-in S-out"/>
+    <route id="WB_RT" edges="E-in N-out"/>
+    <route id="WB_TH" edges="E-in W-out"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="flow_EB_LT" begin="0.00" end="3600.00" probability="0.07920000000000000651" route="EB_LT"/>
+    <flow id="flow_EB_RT" begin="0.00" end="3600.00" probability="0.04030000000000000249" route="EB_RT"/>
+    <flow id="flow_EB_TH" begin="0.00" end="3600.00" probability="0.28329999999999999627" route="EB_TH"/>
+    <flow id="flow_NB_LT" begin="0.00" end="3600.00" probability="0.05140000000000000124" route="NB_LT"/>
+    <flow id="flow_NB_RT" begin="0.00" end="3600.00" probability="0.02639999999999999986" route="NB_RT"/>
+    <flow id="flow_NB_TH" begin="0.00" end="3600.00" probability="0.20560000000000000497" route="NB_TH"/>
+    <flow id="flow_SB_LT" begin="0.00" end="3600.00" probability="0.04939999999999999947" route="SB_LT"/>
+    <flow id="flow_SB_RT" begin="0.00" end="3600.00" probability="0.02440000000000000155" route="SB_RT"/>
+    <flow id="flow_SB_TH" begin="0.00" end="3600.00" probability="0.19859999999999999876" route="SB_TH"/>
+    <flow id="flow_WB_LT" begin="0.00" end="3600.00" probability="0.07499999999999999722" route="WB_LT"/>
+    <flow id="flow_WB_RT" begin="0.00" end="3600.00" probability="0.04000000000000000083" route="WB_RT"/>
+    <flow id="flow_WB_TH" begin="0.00" end="3600.00" probability="0.27219999999999999751" route="WB_TH"/>
+</routes>

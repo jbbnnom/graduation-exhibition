@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/baselines/scenario_1_random_arrivals_fixed_time.sumocfg --policy fixed_time --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_1_random_arrivals_fixed_time_eval_current.json --runs 5 --seed 12001
+
+***Starting server on port 52928 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_fixed_time_eval_current_run1_edgedata_add.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.42s
+ TraCI-Duration: 5.70s
+ Real time factor: 367.744
+ UPS: 88129.673409
+Vehicles:
+ Inserted: 5608 (Loaded: 5670)
+ Running: 319
+ Waiting: 62
+***Starting server on port 53306 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_fixed_time_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.27s
+ TraCI-Duration: 5.71s
+ Real time factor: 342.215
+ UPS: 96845.188625
+Vehicles:
+ Inserted: 5713
+ Running: 331
+ Waiting: 0
+***Starting server on port 53695 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_fixed_time_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.33s
+ TraCI-Duration: 5.64s
+ Real time factor: 370.828
+ UPS: 87082.553417
+Vehicles:
+ Inserted: 5617 (Loaded: 5624)
+ Running: 310
+ Waiting: 7
+***Starting server on port 54060 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_fixed_time_eval_current_run4_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.66s
+ TraCI-Duration: 5.53s
+ Real time factor: 394.144
+ UPS: 83415.634384
+Vehicles:
+ Inserted: 5503 (Loaded: 5536)
+ Running: 261
+ Waiting: 33
+***Starting server on port 54400 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_1_random_arrivals_fixed_time_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_1_random_arrivals.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 10.76s
+ TraCI-Duration: 5.63s
+ Real time factor: 390.516
+ UPS: 82523.105532
+Vehicles:
+ Inserted: 5530 (Loaded: 5559)
+ Running: 231
+ Waiting: 29
+
+=== Evaluation Summary ===
+policy=fixed_time
+steps=605.0
+total_reward=-332.330
+avg_reward=-0.549
+avg_total_queue=0.289
+max_total_queue=0.425
+avg_delay=0.792
+avg_delay_seconds=121.791
+avg_time_loss_seconds=118.781
+avg_queue_length_m=107.478
+max_queue_length_m=286.296
+p95_queue_length_m=273.014
+avg_waiting_time_seconds=96.177
+avg_waiting_count_per_vehicle=1.787
+throughput_vehicles=5360.8
+completed_vehicles=5303.8
+avg_travel_time_seconds=177.028
+intersection_los=F
+extend_count=490.0
+switch_count=115.0
+phase_green_seconds={0: 565.0, 1: 1155.0, 2: 435.0, 3: 870.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_1_random_arrivals_fixed_time_eval_current.json

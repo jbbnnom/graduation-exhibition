@@ -1,0 +1,120 @@
+{
+  "simulation": {
+    "begin_sec": 0,
+    "warmup_sec": 600,
+    "duration_sec": 3600,
+    "end_sec": 4200,
+    "step_length_sec": 1
+  },
+  "vtype": {
+    "id": "car",
+    "accel": "2.6",
+    "decel": "4.5",
+    "sigma": "0.5",
+    "length": "5.0",
+    "minGap": "2.5",
+    "maxSpeed": "13.89"
+  },
+  "movements": [
+    { "id": "eb_lt", "route_id": "eb_lt_route", "edges": ["east_in", "south_out_edge"], "departLane": "2", "vehsPerHour": 285 },
+    { "id": "eb_th", "route_id": "eb_th_route", "edges": ["east_in", "west_out_edge"], "departLane": "best", "vehsPerHour": 1020 },
+    { "id": "eb_rt", "route_id": "eb_rt_route", "edges": ["east_in", "north_out_edge"], "departLane": "0", "vehsPerHour": 145 },
+    { "id": "wb_lt", "route_id": "wb_lt_route", "edges": ["west_in", "north_out_edge"], "departLane": "2", "vehsPerHour": 270 },
+    { "id": "wb_th", "route_id": "wb_th_route", "edges": ["west_in", "east_out_edge"], "departLane": "best", "vehsPerHour": 980 },
+    { "id": "wb_rt", "route_id": "wb_rt_route", "edges": ["west_in", "south_out_edge"], "departLane": "0", "vehsPerHour": 138 },
+    { "id": "nb_lt", "route_id": "nb_lt_route", "edges": ["north_in", "east_out_edge"], "departLane": "2", "vehsPerHour": 185 },
+    { "id": "nb_th", "route_id": "nb_th_route", "edges": ["north_in", "south_out_edge"], "departLane": "best", "vehsPerHour": 740 },
+    { "id": "nb_rt", "route_id": "nb_rt_route", "edges": ["north_in", "west_out_edge"], "departLane": "0", "vehsPerHour": 95 },
+    { "id": "sb_lt", "route_id": "sb_lt_route", "edges": ["south_in", "west_out_edge"], "departLane": "2", "vehsPerHour": 178 },
+    { "id": "sb_th", "route_id": "sb_th_route", "edges": ["south_in", "north_out_edge"], "departLane": "best", "vehsPerHour": 715 },
+    { "id": "sb_rt", "route_id": "sb_rt_route", "edges": ["south_in", "east_out_edge"], "departLane": "0", "vehsPerHour": 88 }
+  ],
+  "volume_profiles": {
+    "congested": {
+      "description": "Document traffic level 1: congested state, v/c >= 0.9.",
+      "volumes": {
+        "eb_lt": 285, "eb_th": 1020, "eb_rt": 145,
+        "wb_lt": 270, "wb_th": 980, "wb_rt": 138,
+        "nb_lt": 185, "nb_th": 740, "nb_rt": 95,
+        "sb_lt": 178, "sb_th": 715, "sb_rt": 88
+      }
+    },
+    "moderate": {
+      "description": "Revised document traffic level 2: moderate state, v/c = 0.77, 10% below congested.",
+      "volumes": {
+        "eb_lt": 257, "eb_th": 918, "eb_rt": 131,
+        "wb_lt": 243, "wb_th": 882, "wb_rt": 124,
+        "nb_lt": 166, "nb_th": 666, "nb_rt": 86,
+        "sb_lt": 160, "sb_th": 643, "sb_rt": 79
+      }
+    },
+    "light": {
+      "description": "Revised document traffic level 3: light state, v/c = 0.68, 20% below congested.",
+      "volumes": {
+        "eb_lt": 228, "eb_th": 816, "eb_rt": 116,
+        "wb_lt": 216, "wb_th": 784, "wb_rt": 110,
+        "nb_lt": 148, "nb_th": 592, "nb_rt": 76,
+        "sb_lt": 142, "sb_th": 572, "sb_rt": 71
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "name": "scenario_1_random_arrivals",
+      "description": "Demand-pattern scenario 1. Vehicles arrive randomly while preserving the congested hourly average and directional ratios.",
+      "scenario_group": "demand_pattern",
+      "traffic_level": "congested",
+      "volume_profile": "congested",
+      "signal_profile": "congested",
+      "pattern": "random_probability"
+    },
+    {
+      "name": "scenario_2_platooned_mainline",
+      "description": "Demand-pattern scenario 2. Mainline arrivals form platoons every 120 seconds while side-street arrivals remain random.",
+      "scenario_group": "demand_pattern",
+      "traffic_level": "congested",
+      "volume_profile": "congested",
+      "signal_profile": "congested",
+      "pattern": "clustered_mainline",
+      "cluster_interval_sec": 120,
+      "cluster_movements": ["eb_lt", "eb_th", "eb_rt", "wb_lt", "wb_th", "wb_rt"]
+    },
+    {
+      "name": "scenario_3_demand_swap",
+      "description": "Demand-pattern scenario 3. Demand dominance shifts from east-west to north-south at absolute time 2400 seconds.",
+      "scenario_group": "demand_pattern",
+      "traffic_level": "congested",
+      "volume_profile": "congested",
+      "signal_profile": "congested",
+      "pattern": "axis_swap",
+      "swap_time_sec": 2400
+    },
+    {
+      "name": "scenario_4_traffic_congested",
+      "description": "Traffic-level scenario 1. Congested traffic level with random arrivals.",
+      "scenario_group": "traffic_level",
+      "traffic_level": "congested",
+      "volume_profile": "congested",
+      "signal_profile": "congested",
+      "pattern": "random_probability"
+    },
+    {
+      "name": "scenario_5_traffic_moderate",
+      "description": "Traffic-level scenario 2. Moderate traffic level (v/c = 0.77) with random arrivals.",
+      "scenario_group": "traffic_level",
+      "traffic_level": "moderate",
+      "volume_profile": "moderate",
+      "signal_profile": "moderate",
+      "pattern": "random_probability"
+    },
+    {
+      "name": "scenario_6_traffic_light",
+      "description": "Traffic-level scenario 3. Light traffic level (v/c = 0.68) with random arrivals.",
+      "scenario_group": "traffic_level",
+      "traffic_level": "light",
+      "volume_profile": "light",
+      "signal_profile": "light",
+      "pattern": "random_probability"
+    }
+  ]
+}

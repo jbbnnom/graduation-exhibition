@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" role="img" aria-label="Panel results dashboard" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" preserveAspectRatio="xMidYMid meet">
+<rect width="1800" height="1180" fill="#F6F8FA" />
+<text x="70" y="64" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="42" font-weight="850" fill="#1F2933">Signal Control Strategy Results</text>
+<text x="70" y="98" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="20" fill="#56616F">시나리오별 성능 비교: 평균 지체 · 처리교통량 · 신호전환 횟수</text>
+<rect x="1430" y="44" width="300" height="56" rx="18" fill="#FFFFFF" stroke="#DAE2EA" stroke-width="2" vector-effect="non-scaling-stroke" />
+<text x="1580" y="79" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">Green = better delay</text>
+<rect x="70" y="140" width="1070" height="430" rx="20" fill="#FFFFFF" stroke="#DAE2EA" stroke-width="2" vector-effect="non-scaling-stroke" />
+<text x="98" y="182" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#1F2933">1. 평균 지체 Heatmap</text>
+<text x="98" y="210" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="15" fill="#66717F">낮을수록 좋음 · 색이 초록에 가까울수록 지체가 낮음</text>
+<text x="365" y="230" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Fixed</text>
+<text x="577" y="230" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Full-actuated</text>
+<text x="788" y="230" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Tabular Q</text>
+<text x="1000" y="230" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">DQN v3</text>
+<text x="104" y="301" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Random</text>
+<rect x="264" y="257" width="202" height="72" rx="14" fill="#98B56A" />
+<text x="365" y="303" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">100.5</text>
+<rect x="476" y="257" width="202" height="72" rx="14" fill="#6EAC78" />
+<text x="577" y="303" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">86.1</text>
+<rect x="487" y="265" width="60" height="23" rx="11" fill="#173F35" />
+<text x="517" y="282" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="11" font-weight="900">BEST</text>
+<rect x="688" y="257" width="202" height="72" rx="14" fill="#E76F51" />
+<text x="788" y="303" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">198.7</text>
+<rect x="899" y="257" width="202" height="72" rx="14" fill="#E87950" />
+<text x="1000" y="303" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">191.2</text>
+<text x="104" y="383" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Platoon</text>
+<rect x="264" y="339" width="202" height="72" rx="14" fill="#79AE75" />
+<text x="365" y="385" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">89.9</text>
+<rect x="476" y="339" width="202" height="72" rx="14" fill="#4CA484" />
+<text x="577" y="385" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">74.6</text>
+<rect x="487" y="347" width="60" height="23" rx="11" fill="#173F35" />
+<text x="517" y="364" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="11" font-weight="900">BEST</text>
+<rect x="688" y="339" width="202" height="72" rx="14" fill="#E87950" />
+<text x="788" y="385" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">191.0</text>
+<rect x="899" y="339" width="202" height="72" rx="14" fill="#EB8C4F" />
+<text x="1000" y="385" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">176.7</text>
+<text x="104" y="465" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Demand shift</text>
+<rect x="264" y="421" width="202" height="72" rx="14" fill="#78AE75" />
+<text x="365" y="467" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">89.5</text>
+<rect x="476" y="421" width="202" height="72" rx="14" fill="#2A9D8F" />
+<text x="577" y="467" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">63.1</text>
+<rect x="487" y="429" width="60" height="23" rx="11" fill="#173F35" />
+<text x="517" y="446" text-anchor="middle" fill="#FFFFFF" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="11" font-weight="900">BEST</text>
+<rect x="688" y="421" width="202" height="72" rx="14" fill="#EB944F" />
+<text x="788" y="467" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">171.0</text>
+<rect x="899" y="421" width="202" height="72" rx="14" fill="#ED9F4E" />
+<text x="1000" y="467" text-anchor="middle" fill="#1F2933" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="24" font-weight="850">162.2</text>
+<rect x="1170" y="140" width="560" height="430" rx="20" fill="#FFFFFF" stroke="#DAE2EA" stroke-width="2" vector-effect="non-scaling-stroke" />
+<text x="1200" y="182" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#1F2933">Key Takeaways</text>
+<text x="1200" y="210" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="15" fill="#66717F">그래프를 읽는 핵심 메시지</text>
+<rect x="1200" y="244" width="500" height="88" rx="18" fill="#E9F7F2" />
+<text x="1228" y="294" text-anchor="start" fill="#159A74" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="38" font-weight="900">3/3</text>
+<text x="1360" y="278" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="18" font-weight="850" fill="#1F2933">Full-actuated</text>
+<text x="1360" y="306" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" fill="#4E5C6B">모든 시나리오에서 평균 지체 최저</text>
+<rect x="1200" y="352" width="500" height="88" rx="18" fill="#EAF3FF" />
+<text x="1228" y="402" text-anchor="start" fill="#2F6FDB" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="38" font-weight="900">+364</text>
+<text x="1360" y="386" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="18" font-weight="850" fill="#1F2933">DQN v3</text>
+<text x="1360" y="414" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" fill="#4E5C6B">Tabular Q 대비 평균 처리량 증가</text>
+<rect x="1200" y="460" width="500" height="88" rx="18" fill="#FFF3EA" />
+<text x="1228" y="510" text-anchor="start" fill="#D95F35" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="38" font-weight="900">≈192</text>
+<text x="1360" y="494" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="18" font-weight="850" fill="#1F2933">DQN v3</text>
+<text x="1360" y="522" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" fill="#4E5C6B">평균 전환 횟수로 손실시간 위험</text>
+<rect x="1200" y="458" width="500" height="78" rx="18" fill="#F4F6F8" />
+<text x="1228" y="495" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="18" font-weight="850" fill="#1F2933">결론</text>
+<text x="1284" y="488" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" fill="#4E5C6B">DQN은 Tabular보다 개선됐지만,</text>
+<text x="1284" y="514" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" fill="#4E5C6B">현재 조건에서는 Full-actuated가 가장 안정적</text>
+<rect x="70" y="610" width="800" height="430" rx="20" fill="#FFFFFF" stroke="#DAE2EA" stroke-width="2" vector-effect="non-scaling-stroke" />
+<text x="98" y="652" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#1F2933">2. 처리교통량 개선</text>
+<text x="98" y="680" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="15" fill="#66717F">Tabular Q에서 DQN v3로 갈 때 처리량이 얼마나 늘었는지 표시</text>
+<line x1="248" y1="715" x2="248" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="248" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">4400</text>
+<line x1="368" y1="715" x2="368" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="368" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">4600</text>
+<line x1="488" y1="715" x2="488" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="488" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">4800</text>
+<line x1="608" y1="715" x2="608" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="608" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">5000</text>
+<line x1="728" y1="715" x2="728" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="728" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">5200</text>
+<text x="788" y="1020" text-anchor="end" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">처리교통량 (대)</text>
+<text x="104" y="741" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Random</text>
+<line x1="517" y1="735" x2="660" y2="735" stroke="#A9B7C6" stroke-width="8" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<line x1="517" y1="735" x2="660" y2="735" stroke="#2F6FDB" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="517" cy="735" r="10" fill="#D95F35" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<circle cx="660" cy="735" r="12" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="517" y="713" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">4849</text>
+<text x="660" y="713" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">5087</text>
+<rect x="680" y="717" width="92" height="34" rx="17" fill="#EAF3FF" />
+<text x="726" y="740" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" font-weight="900" fill="#2F6FDB">+238</text>
+<text x="104" y="823" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Platoon</text>
+<line x1="475" y1="817" x2="705" y2="817" stroke="#A9B7C6" stroke-width="8" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<line x1="475" y1="817" x2="705" y2="817" stroke="#2F6FDB" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="475" cy="817" r="10" fill="#D95F35" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<circle cx="705" cy="817" r="12" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="475" y="795" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">4778</text>
+<text x="705" y="795" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">5161</text>
+<rect x="725" y="799" width="92" height="34" rx="17" fill="#EAF3FF" />
+<text x="771" y="822" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" font-weight="900" fill="#2F6FDB">+383</text>
+<text x="104" y="905" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Demand shift</text>
+<line x1="372" y1="899" x2="655" y2="899" stroke="#A9B7C6" stroke-width="8" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<line x1="372" y1="899" x2="655" y2="899" stroke="#2F6FDB" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="372" cy="899" r="10" fill="#D95F35" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<circle cx="655" cy="899" r="12" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="372" y="877" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">4607</text>
+<text x="655" y="877" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">5078</text>
+<rect x="675" y="881" width="92" height="34" rx="17" fill="#EAF3FF" />
+<text x="721" y="904" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" font-weight="900" fill="#2F6FDB">+472</text>
+<circle cx="108" cy="996" r="8" fill="#D95F35" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="124" y="1001" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">Tabular Q</text>
+<circle cx="228" cy="996" r="8" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="244" y="1001" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">DQN v3</text>
+<rect x="930" y="610" width="800" height="430" rx="20" fill="#FFFFFF" stroke="#DAE2EA" stroke-width="2" vector-effect="non-scaling-stroke" />
+<text x="958" y="652" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="25" font-weight="850" fill="#1F2933">3. 신호전환 횟수</text>
+<text x="958" y="680" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="15" fill="#66717F">전환이 많을수록 황색·전적색 손실시간이 커질 수 있음</text>
+<line x1="1169" y1="715" x2="1169" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="1169" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">80</text>
+<line x1="1319" y1="715" x2="1319" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="1319" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">120</text>
+<line x1="1469" y1="715" x2="1469" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="1469" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">160</text>
+<line x1="1618" y1="715" x2="1618" y2="945" stroke="#E1E7EE" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<text x="1618" y="980" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" fill="#73808E">200</text>
+<text x="964" y="741" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Random</text>
+<line x1="1094" y1="735" x2="1656" y2="735" stroke="#ECF0F4" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="1169" cy="735" r="9" fill="#159A74" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1169" y="715" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">80</text>
+<circle cx="1315" cy="735" r="9" fill="#7A869A" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1315" y="715" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">119</text>
+<circle cx="1591" cy="735" r="11" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1591" y="715" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">193</text>
+<text x="964" y="823" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Platoon</text>
+<line x1="1094" y1="817" x2="1656" y2="817" stroke="#ECF0F4" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="1203" cy="817" r="9" fill="#159A74" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1203" y="797" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">89</text>
+<circle cx="1315" cy="817" r="9" fill="#7A869A" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1315" y="797" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">119</text>
+<circle cx="1584" cy="817" r="11" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1584" y="797" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">191</text>
+<text x="964" y="905" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">Demand shift</text>
+<line x1="1094" y1="899" x2="1656" y2="899" stroke="#ECF0F4" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round" />
+<circle cx="1255" cy="899" r="9" fill="#159A74" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1255" y="879" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">103</text>
+<circle cx="1315" cy="899" r="9" fill="#7A869A" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1315" y="879" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">119</text>
+<circle cx="1590" cy="899" r="11" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1590" y="879" text-anchor="middle" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="13" font-weight="800" fill="#2F3A45">192</text>
+<text x="1656" y="1020" text-anchor="end" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="16" font-weight="750" fill="#2F3A45">신호전환 횟수 (회)</text>
+<circle cx="968" cy="996" r="8" fill="#159A74" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="984" y="1001" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">Full-actuated</text>
+<circle cx="1148" cy="996" r="8" fill="#7A869A" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1164" y="1001" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">Fixed</text>
+<circle cx="1290" cy="996" r="8" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="3" vector-effect="non-scaling-stroke" />
+<text x="1306" y="1001" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="14" fill="#344250">DQN v3</text>
+<text x="70" y="1100" text-anchor="start" font-family="Pretendard, Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="20" fill="#56616F">Note. 평균 지체는 낮을수록, 처리교통량은 높을수록 좋다. 전환 횟수는 제어 반응성을 보여주지만, 과도하면 황색·전적색 손실시간을 증가시킬 수 있다.</text>
+</svg>

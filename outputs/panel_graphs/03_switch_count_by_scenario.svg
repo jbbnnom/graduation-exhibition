@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-label="신호전환 횟수">
+<style>
+text { font-family: Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif; }
+.title { font-size: 30px; font-weight: 800; fill: #1F2933; }
+.subtitle { font-size: 15px; fill: #5B6673; }
+.axis { stroke: #2F3A45; stroke-width: 1.4; }
+.grid { stroke: #D7DEE6; stroke-width: 1; }
+.tick { font-size: 13px; fill: #56616F; }
+.xlabel { font-size: 15px; font-weight: 700; fill: #1F2933; }
+.ylabel { font-size: 14px; font-weight: 700; fill: #3E4A57; }
+.legend { font-size: 14px; fill: #2F3A45; }
+.value { font-size: 12px; font-weight: 700; fill: #2F3A45; }
+.delta { font-size: 12px; font-weight: 800; fill: #1F6F5B; }
+</style>
+<rect width="1120" height="720" fill="#FFFFFF"/>
+<text x="96" y="50" class="title">신호전환 횟수</text>
+<text x="96" y="78" class="subtitle">DQN v3는 반응성은 높지만 전환 횟수가 많아 황색/전적색 손실시간이 커질 수 있음</text>
+<rect x="96" y="96" width="16" height="16" rx="3" fill="#6F7D8C"/>
+<text x="119" y="109" class="legend">Fixed</text>
+<rect x="203" y="96" width="16" height="16" rx="3" fill="#2A9D8F"/>
+<text x="226" y="109" class="legend">Full-actuated</text>
+<rect x="382" y="96" width="16" height="16" rx="3" fill="#3A6EA5"/>
+<text x="405" y="109" class="legend">DQN v3</text>
+<line x1="96" y1="616.00" x2="1072" y2="616.00" class="grid"/>
+<text x="84" y="620.00" text-anchor="end" class="tick">0</text>
+<line x1="96" y1="536.33" x2="1072" y2="536.33" class="grid"/>
+<text x="84" y="540.33" text-anchor="end" class="tick">40</text>
+<line x1="96" y1="456.67" x2="1072" y2="456.67" class="grid"/>
+<text x="84" y="460.67" text-anchor="end" class="tick">80</text>
+<line x1="96" y1="377.00" x2="1072" y2="377.00" class="grid"/>
+<text x="84" y="381.00" text-anchor="end" class="tick">120</text>
+<line x1="96" y1="297.33" x2="1072" y2="297.33" class="grid"/>
+<text x="84" y="301.33" text-anchor="end" class="tick">160</text>
+<line x1="96" y1="217.67" x2="1072" y2="217.67" class="grid"/>
+<text x="84" y="221.67" text-anchor="end" class="tick">200</text>
+<line x1="96" y1="138.00" x2="1072" y2="138.00" class="grid"/>
+<text x="84" y="142.00" text-anchor="end" class="tick">240</text>
+<line x1="96" y1="138" x2="96" y2="616" class="axis"/>
+<line x1="96" y1="616" x2="1072" y2="616" class="axis"/>
+<text x="28" y="377.0" class="ylabel" transform="rotate(-90 28 377.0)" text-anchor="middle">신호전환 횟수 (회)</text>
+<text x="258.67" y="650" text-anchor="middle" class="xlabel">Random</text>
+<rect x="153.67" y="378.99" width="64.00" height="237.01" rx="5" fill="#6F7D8C"/>
+<text x="185.67" y="370.99" text-anchor="middle" class="value">119.0</text>
+<rect x="226.67" y="456.67" width="64.00" height="159.33" rx="5" fill="#2A9D8F"/>
+<text x="258.67" y="448.67" text-anchor="middle" class="value">80.0</text>
+<rect x="299.67" y="232.21" width="64.00" height="383.79" rx="5" fill="#3A6EA5"/>
+<text x="331.67" y="224.21" text-anchor="middle" class="value">192.7</text>
+<text x="584.00" y="650" text-anchor="middle" class="xlabel">Platoon</text>
+<rect x="479.00" y="378.99" width="64.00" height="237.01" rx="5" fill="#6F7D8C"/>
+<text x="511.00" y="370.99" text-anchor="middle" class="value">119.0</text>
+<rect x="552.00" y="438.74" width="64.00" height="177.26" rx="5" fill="#2A9D8F"/>
+<text x="584.00" y="430.74" text-anchor="middle" class="value">89.0</text>
+<rect x="625.00" y="236.19" width="64.00" height="379.81" rx="5" fill="#3A6EA5"/>
+<text x="657.00" y="228.19" text-anchor="middle" class="value">190.7</text>
+<text x="909.33" y="650" text-anchor="middle" class="xlabel">Demand shift</text>
+<rect x="804.33" y="378.99" width="64.00" height="237.01" rx="5" fill="#6F7D8C"/>
+<text x="836.33" y="370.99" text-anchor="middle" class="value">119.0</text>
+<rect x="877.33" y="410.86" width="64.00" height="205.14" rx="5" fill="#2A9D8F"/>
+<text x="909.33" y="402.86" text-anchor="middle" class="value">103.0</text>
+<rect x="950.33" y="233.00" width="64.00" height="383.00" rx="5" fill="#3A6EA5"/>
+<text x="982.33" y="225.00" text-anchor="middle" class="value">192.3</text>
+</svg>

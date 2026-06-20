@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/baselines/scenario_3_demand_swap_fixed_time.sumocfg --policy fixed_time --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_3_demand_swap_fixed_time_eval_current.json --runs 5 --seed 12001 --time-series-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\time_series\scenario_3_demand_swap_fixed_time.csv
+
+***Starting server on port 51643 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_3_demand_swap_fixed_time_eval_current_run1_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.28s
+ TraCI-Duration: 6.31s
+ Real time factor: 341.992
+ UPS: 70920.771924
+Vehicles:
+ Inserted: 5396 (Loaded: 5654)
+ Running: 275
+ Waiting: 258
+***Starting server on port 52037 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_3_demand_swap_fixed_time_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.20s
+ TraCI-Duration: 6.26s
+ Real time factor: 344.347
+ UPS: 70788.144626
+Vehicles:
+ Inserted: 5382 (Loaded: 5654)
+ Running: 277
+ Waiting: 272
+***Starting server on port 52430 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_3_demand_swap_fixed_time_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.13s
+ TraCI-Duration: 6.04s
+ Real time factor: 346.335
+ UPS: 72582.254473
+Vehicles:
+ Inserted: 5386 (Loaded: 5654)
+ Running: 276
+ Waiting: 268
+***Starting server on port 52809 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_3_demand_swap_fixed_time_eval_current_run4_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.02s
+ TraCI-Duration: 6.21s
+ Real time factor: 349.505
+ UPS: 71330.115669
+Vehicles:
+ Inserted: 5395 (Loaded: 5654)
+ Running: 277
+ Waiting: 259
+***Starting server on port 53200 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_3_demand_swap_fixed_time_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_3_demand_swap.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 12.11s
+ TraCI-Duration: 6.24s
+ Real time factor: 346.706
+ UPS: 70758.378735
+Vehicles:
+ Inserted: 5402 (Loaded: 5654)
+ Running: 276
+ Waiting: 252
+
+=== Evaluation Summary ===
+policy=fixed_time
+steps=605.0
+total_reward=-373.827
+avg_reward=-0.618
+avg_total_queue=0.239
+max_total_queue=0.484
+avg_delay=0.730
+avg_delay_seconds=105.164
+avg_time_loss_seconds=102.295
+avg_queue_length_m=91.092
+max_queue_length_m=286.296
+p95_queue_length_m=283.540
+avg_waiting_time_seconds=82.934
+avg_waiting_count_per_vehicle=1.550
+throughput_vehicles=5174.6
+completed_vehicles=5116.0
+avg_travel_time_seconds=160.564
+intersection_los=F
+extend_count=490.0
+switch_count=115.0
+phase_green_seconds={0: 565.0, 1: 1155.0, 2: 435.0, 3: 870.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_3_demand_swap_fixed_time_eval_current.json

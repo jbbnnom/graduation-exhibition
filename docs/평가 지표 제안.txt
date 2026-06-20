@@ -1,0 +1,122 @@
+# 실험조건 시나리오 의견 및 평가 지표 제안
+
+보내주신 시나리오 정리 및 의견 잘 읽었습니다. 기존에 제가 작성한 주제 제안서를 다시 꼼꼼하게 읽어보고 최종적으로 어떤 시나리오로 가면 좋을지에 대한 제 생각과 전에 통화에서 말한 평가지표 설정 및 통일화안에 대해서도 간략하게 정리해보았습니다.
+---
+## 1. 통행량 고정 교차로
+이 시나리오를 기준점으로 세우는 건 좋다고 생각하지만, 저는 딱 3가지만 골라야 되는 상황에서 이 시나리오를 가져가는 건 논리적인 설득력이 부족하다는 생각이 들어요. 이 시나리오에서 Q-Learning이 더 좋을 보장이 없는건 사실상 당연히 그럴 수 있다고 보기도 하고, 이 시나리오를 채택하고 시뮬레이션으로 돌려봤을 때 결과 측면에서 세가지 신호제어 방식이 크게 차이를 보이지 않을 것 같아요. 3개의 시나리오를 설정하는 의미가 각 신호제어 방식의 강점 및 약점이 뚜렷하게 드러나 ‘어떤 면에서는 Q-Learning이 개선을 보이기도 하지만 또 다른 측면에서는 Q-Learning이 기존 방식보다 약하다’를 결론으로 보여주는 것이라고 생각합니다.
+## 2. 교통량 랜덤 교차로
+저도 2-1의 단점이 매우 타당하다고 생각해 2-2가 더 좋다고 생각해요. 말씀하신 대로 평균 수요는 같게 설정하고 차량 도착만 확률적으로 랜덤하게 뿌리면 감응식하고 Q-Learning의 비교를 명확하게 할 수 있을 것 같아 이건 2-2로 가져가는 게 저도 맞다고 봅니다.
+## 3. 군집 도착 교차로
+저는 1번 대신 3번을 가져가는 게 괜찮다고 생각해요. 3번을 기준으로 세우겠다는 것이 아니라 군집 도착을 적용하면 고정식이 유리할 수 있는 독립적인 비교축을 설정할 수 있을 것 같기 때문입니다. 잘 설계하면 좋은 시나리오가 될 수 있다고 생각합니다.
+## 4. 특정 시간대 특정 방향 교통량 변화 교차로
+저는 이걸 편향문제만 고칠 수 있다면 가져가도 좋다고 생각해요. 말씀하신 Q-Learning이 특정 패턴만 암기하는 문제를 해결하기 위해 파트를 전반부에는 균형적이거나 주도로가 우세한 경우, 후반부에는 다른 방향이 우세한 경우와 같이 2개로 나누어 수요 체제의 전환에 대해 어떤 방식이 가장 유연성있게 대처하는가를 보여주는 방향으로 수정해 가져가면 좋을 것 같습니다.
+## 5. 좌회전 포켓차로 교차로
+어제 제시해주신 좌회전 포켓차로가 적용된 교차로에서 포켓차로에 대기열이 비정상적으로 늘어나는 경우 신호 운영에 영향을 줄 수 있는 부분이 저도 괜찮다고 생각했습니다. 그런데 제가 오늘 주제 제안서를 다시 읽어 보고 생각해 보니 이 연구의 목적이 신호제어의 비교분석이고 그 외 교차로 기하구조, 차로수 및 차로 구성, 현시 구성, 황색 및 전적색 시간, 보행 최소시간 등은 세 시나리오에서 동일하게 적용해야 하는 부분을 간과했더라고요. 만약 이 시나리오에서 세 신호제어 방식의 결과가 다르게 나왔다면 그게 Q-Learning의 설계가 좋아서 그렇게 나온 것인지, 아니면 포켓차로의 유무 혹은 길이와 spillback 때문에 그렇게 나온 것인지를 해석하기 힘들 것이라 예상합니다. 변인을 통제하고 확실하게 신호 제어 방식만 비교해 연구 목적에 맞는 결과를 도출하기 위해서는 이 시나리오를 채택하면 안될 것 같다고 생각합니다.
+---
+따라서 저는 **2-2번, 3번, 수정한 4번**, 이렇게 3개 시나리오를 가져가는 게 좋다고 생각합니다. 이렇게 하면 세 시나리오가 주제 제안서에 작성한 변인을 확실하게 통제하면서 같은 비교축 위에 놓아 분석 결과가 신호운영 방식의 차이에서 비롯된 것임이 확실하게 나타날 수 있고, 세 방식이 각각 유리하게 나올 수 있는 조건을 명확히 설정할 수 있을 것 같아요. 그리고 연구 주제를 기존 현실 교차로와의 비교에서 통제된 조건 하에 각 신호제어 체계가 어떤 수요 조건/패턴에서 상대적으로 유리한 지 비교하는 방식으로 변경하는 현재 취지에서도 저 3개가 좋다고 생각합니다.
+---
+## 평가 지표 제안
+본격적으로 시작하기 전 교통수요(교통량), 확률, 기하구조와 현시체계 등의 통제 조건을 정하는 것 외에도 평가 지표를 통일화하는 것도 필요하다고 생각합니다. 주제 제안서에 적어둔 성능 평가 지표와 더불어 SUMO에서 도출 가능한지도 매우 중요하다고 생각해 아래의 평가 지표를 핵심지표와 보조지표, 해석지표로 나누어 제안해봅니다. SUMO 도출 가능 여부 및 방법은 저도 확실하게 몰라서 제가 생각한 평가 지표를 GPT한테 물어보고 얻은 답변을 정리한 것입니다. GPT가 실제 SUMO Documentation을 참조해 작성한 내용이라 크게 틀린 점은 없을 것 같아요.
+---
+### 핵심지표 ① - 평균 지체
+* 교통공학적으로는 HCM류의 control delay가 가장 정석이지만, SUMO 기본 출력에는 HCM control delay가 그대로 나오지 않으므로, 현실적으로는 아래 둘 중 하나를 쓰는 것이 좋다고 추천함
+  1. 영향권 통과시간 방식: 분석구간 전용 route를 만들고 `tripinfo.duration`을 사용합니다.
+     그 뒤 자유주행시간을 빼서 접근로별/전체 평균지체를 계산합니다. `tripinfo`는 차량 도착 시점에 차량별 `duration`을 기록합니다.
+  2. timeLoss 방식: `tripinfo.timeLoss`를 차량별로 집계합니다.
+     접근로별 분류가 필요하면 차량 id나 route id에 접근로 코드를 넣어 구분하면 됩니다. `timeLoss`는 “이상속도보다 느리게 주행해 잃은 시간”입니다.
+### 핵심지표 ② - 대기행렬 길이
+* 신호제어 연구에서 queue length는 거의 필수적으로 다룸. 평균 지체만 보면 비슷해 보여도, 실제 운영상 차이는 큐가 얼마나 길게 누적되는지, spillback 위험이 있는지에서 크게 갈린다고 함
+* 실제 판넬에는 평균 대기행렬 길이, 최대 대기행렬 길이, 95백분위 대기행렬 길이(FHWA에서 자주 사용)를 두어 내용을 채울 수 있음
+* SUMO 구현 방식은 아래 둘 중 하나를 쓰는 것을 추천함
+  1. `queue-output` 방식: 차로별 시계열 `queueing_length`를 읽어 평균, 최대, 95백분위를 계산합니다. 이 값은 교차로부터 마지막 정지차량까지의 길이입니다. 가장 간단하고 직관적입니다.
+  2. E2 detector 방식: `meanMaxJamLengthInMeters`, `maxJamLengthInMeters`, `jamLengthInMetersSum`을 사용합니다. 이 방식은 특정 저장구간을 정해 접근로별 큐를 보기에 좋고, RL 상태변수와 결과지표를 같은 detector 체계로 묶기 좋습니다.
+### 핵심지표 ③ - 정지횟수 (정지 발생 빈도)
+* 같은 총지체라도, 어떤 제어는 차량을 오래 한 번 세우고, 어떤 제어는 자주 세웠다 움직이게 만들 수 있기 때문에 이 지표는 필요하다고 생각
+* SUMO 구현은 `tripinfo.waitingCount`를 사용하면 된다고 함 (정의상 차량 속도가 0.1 m/s 이하로 떨어진 횟수이므로, 평균 정지횟수/veh를 만들기 좋습니다. 이 값은 체감 품질, 연료 소비, progression 품질을 보여주는 보조지표로 좋습니다.)
+### 핵심지표 ④ - 처리교통량
+* 어떤 제어는 단순히 접근로 일부를 더 오래 잡아두어서 평균 지체를 특정 방향만 유리하게 만들 수도 있고, 이때 총 처리량이나 완료통행이 줄면 좋은 제어라고 보기 어려워 핵심지표로 두는 것이 적절해 보임
+* SUMO 구현: `edgeData/laneData`의 `left`, `arrived`, `flow`, `entered`로 볼 수 있습니다. 단일 교차로에서는 보통 **하류 outbound edge의** `left` **합계**나 detector 통과대수로 “실제 방출량”을 잡는 것이 가장 명확합니다. SUMO 문서도 `entered`, `left`, `entered+departed`, `left+arrived`를 합리적인 차량 카운트 값으로 제시합니다.
+---
+### 보조지표 ① - 통행 시간
+* 네트워크 전체가 아닌 교차로 영향권 구간의 통행시간을 고려
+* SUMO 구현: 정확한 값이 필요하면 `tripinfo.duration`, 대략적인 edge/lane 수준 분포가 필요하면 `edgeData traveltime`을 쓰면 됩니다. 다만 `edgeData traveltime`은 평균속도 기반 추정치라는 점을 판넬에 적어두는 것이 좋습니다.
+### 보조지표 ② - 환경지표
+* SUMO에서 CO2, CO, HC, NOx, fuel 등을 출력할 수 있고 집계형 edge/lane 배출량도 제공한다고 해서 판넬도 채울 겸 총 CO2 배출량, 총 fuel comsumption, 평균 CO2/veh, 평균 fuel/veh 등을 추려서 넣으면 좋아 보여서 제안
+* SUMO 구현: 환경지표를 넣고 싶다면 `tripinfo`에 emissions device를 붙이면 됩니다. `device.emissions.probability` 또는 `—device.emissions.explicit`를 쓰면 `CO2_abs`, `fuel_abs`, `NOx_abs` 등이 tripinfo에 들어갑니다. 그래서 평균 CO2/veh, 총 CO2, 평균 fuel/veh를 쉽게 만들 수 있습니다.
+---
+### 해석지표 - LOS
+* 핵심지표와 별개로 해석지표로 교차로 전체 LOS와 접근로별 LOS를 두면 ‘Q-Learning이 평균적으로 나았는가’뿐 아니라 ‘주도로와 부도로 서비스 수준이 어떻게 달라졌는가’까지 같이 보여줄 수 있다고 함
+* SUMO는 LOS를 직접 내주지 않고, 대신 tripinfo, queue-output, edgeData/laneData, laneArea detector(E2) 같은 원시 성능값을 내주므로, **먼저 지체를 계산한 뒤 LOS로 변환**하는 방식이 맞습니다.
+---
+### 1\. LOS를 위해 SUMO에서 무엇을 뽑아야 하나
+가장 기본은 네 가지입니다.
+* `tripinfo.xml` 차량별 `duration`, `waitingTime`, `waitingCount`, `timeLoss`를 얻습니다. `waitingTime`은 속도 0.1 m/s 이하였던 시간, `waitingCount`는 그런 상태로 떨어진 횟수, `timeLoss`는 이상속도보다 느리게 주행해 잃은 시간입니다. 기본적으로`--tripinfo-output FILE`로 생성합니다. 과포화 시 차량이 시뮬레이션 종료 전 도착하지 못할 수 있으므로, 그 경우 `--tripinfo-output.write-unfinished`를 켜는 것이 좋습니다. 그렇지 않으면 지체가 과소평가될 수 있습니다.
+* `queue.xml` `--queue-output FILE`로 생성하며, 차로별 `queueing_time`, `queueing_length`, `queueing_length_experimental`을 줍니다. SUMO의 `queueing_length`는 **교차로부터 마지막 정지차량까지의 길이**이고, `queue-output`은 **마지막 정지차량의 위치를 기준으로 큐 길이**를 계산합니다. `--queue-output.period`로 출력 주기를 정할 수 있습니다.
+* `edgeData.xml` 또는 `laneData.xml` `edgeData/laneData`는 additional-file에 정의하거나, 단순히 `--edgedata-output`, `--lanedata-output`로 생성할 수 있습니다. 여기서 `traveltime`, `waitingTime`, `timeLoss`, `speed`, `entered`, `left`, `flow`를 얻을 수 있습니다. 다만 문서에 명시돼 있듯 `traveltime`은 **평균속도 기반 추정치**라서 정확한 개별 차량 통과시간이 아니라는 점은 알아두셔야 합니다. 대신 네트워크 전반 경향을 보는 데는 매우 유용합니다.
+* `laneArea detector(E2)` 접근로별 저장구간을 정밀하게 보려면 E2 검지기가 좋습니다. E2는 `meanTimeLoss`, `meanOccupancy`, `meanMaxJamLengthInMeters`, `maxJamLengthInMeters`, `meanHaltingDuration`, `haltingDurationSum` 등을 줍니다. TraCI에서도 직전 step 기준 차량수, 점유율, jam length, interval mean timeLoss 등을 바로 읽을 수 있습니다. 즉, **RL 상태변수**로도 쓰기 좋고, **결과지표**로도 쓰기 좋습니다.
+---
+### 2. LOS를 계산할 때 어떤 지체를 쓸 것인가
+여기서 가장 중요합니다. FHWA가 말하는 control delay는 단순 정지시간이 아니라, **감속 + 대기열 이동 + 정지대기 + 재가속**까지 포함한 신호제어 기인 지체입니다. 그래서 `waitingTime`만으로 LOS를 만들면 너무 좁고, “교차로 영향권 통과시간 - 자유주행시간”이 더 적절합니다.
+* 따라서 **교차로 영향권 통과시간 기반 지체**를 LOS 산정에 사용합니다. 즉, 각 접근로마다 “정지선 상류 일정거리 ~ 하류 일정거리”를 분석구간으로 잡고, 그 구간의 실제 통과시간에서 자유주행시간을 뺍니다. FHWA의 control delay 정의와 가장 가깝고, 고정식·감응식·Q-Learning 비교에도 가장 설득력이 있습니다. `edgeData traveltime`은 추정치라서, 가능하면 **분석구간이 짧은 전용 OD route를 만들어 tripinfo의 `duration`**을 쓰는 편이 더 낫습니다.
+---
+### 3. LOS 산정식
+각 접근로 \(a\)에 대해, 교차로 영향권 구간의 **실제 통과시간**에서 **자유주행시간**을 뺀 값을 지체로 정의한다.
+#### 1. 자유주행시간
+$$
+TT_{ff,a} = \sum_{k \in a} \frac{L_k}{v_{lim,k}}
+$$
+- $TT_{ff,a}$: 접근로 a의 자유주행시간
+- $L_k$: 접근로 a를 구성하는 구간 k의 길이
+- $v_{lim,k}$: 구간 k의 제한속도 또는 자유주행속도
+
+#### 2. 개별 차량 지체
+$$
+d_{i,a} = TT_{i,a} - TT_{ff,a}
+$$
+- $d_{i,a}$: 접근로 a를 통과한 차량 i의 지체
+- $TT_{i,a}$: 차량 i의 실제 통과시간
+
+#### 3. 접근로 평균지체
+$$
+\bar{d}_a = \frac{1}{n_a} \sum_i d_{i,a}
+$$
+- $\bar{d}_a$: 접근로 a의 평균지체
+- $n_a$: 접근로 a를 통과한 총 차량 수
+
+#### 4. 교차로 전체 평균지체
+$$
+\bar{d}_{int} = \frac{\sum_a n_a \bar{d}_a}{\sum_a n_a}
+$$
+- $\bar{d}_{int}$: 교차로 전체 평균지체
+- 각 접근로 평균지체를 교통량 가중평균한 값
+
+#### 5. LOS 산정
+위에서 계산한 접근로 평균지체 $\bar{d}_a$ 또는 교차로 전체 평균지체 $\bar{d}_{int}$ 를 아래 FHWA 기준 신호교차로 LOS 임계값 표에 넣어 LOS를 판정한다.
+* A: 10초 이하
+* B: 10초 초과 ~ 20초 이하
+* C: 20초 초과 ~ 35초 이하
+* D: 35초 초과 ~ 55초 이하
+* E: 55초 초과 ~ 80초 이하
+* F: 80초 초과
+---
+### 실제 SUMO 설정 방법
+(환경에 따라 다를 것 같아서 참고만 해주세요)
+가장 기본적인 실행은 이런 식으로 잡으면 됩니다.
+```bash
+sumo -c scenario.sumocfg \
+  --tripinfo-output tripinfo.xml \
+  --tripinfo-output.write-unfinished true \
+  --queue-output queue.xml \
+  --queue-output.period 1 \
+  --additional-files add_measures.xml
+```
+`tripinfo-output`, `queue-output`, `queue-output.period`는 공식 옵션이고, `edgeData/laneData`는 additional-file에 정의하거나 `--edgedata-output`, `--lanedata-output`로 간단히 만들 수 있습니다.
+`add_measures.xml`에는 최소한 이런 성격의 정의를 넣으면 됩니다.
+```xml
+<additional>
+    <edgeData id="ed1" file="edgeData.xml" period="60" excludeEmpty="true"/>
+    <laneData id="ld1" file="laneData.xml" period="60" excludeEmpty="true"/>
+</additional>
+```
+공식 문서도 `edgeData`, `laneData`를 additional-file 안에 두는 방식을 기본으로 설명합니다.
+E2 detector를 쓸 경우에는 **각 진입 접근로 정지선 상류 저장구간**에 하나씩 두는 것을 권합니다. 그 이유는 E2가 jam length, occupancy, halting duration, mean timeLoss를 모두 주기 때문에, **RL 상태입력**과 **결과평가**를 같은 검지체계로 묶을 수 있기 때문입니다. TraCI에서도 last-step jam length와 interval mean timeLoss를 바로 읽을 수 있습니다.

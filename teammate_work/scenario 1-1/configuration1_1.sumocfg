@@ -1,0 +1,31 @@
+<configuration>
+    <input>
+        <net-file value="net1_1.net.xml"/>
+        <route-files value="demand1_1.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+
+        <statistic-output value="stats.xml"/>
+
+        <queue-output value="queue.xml"/>
+        <queue-output.period value="1"/>
+
+        <summary-output value="summary.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <random_number>
+        <seed value="100"/>
+    </random_number>
+
+    <processing>
+        <time-to-teleport value="-1"/>
+    </processing>
+</configuration>

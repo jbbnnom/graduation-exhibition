@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/scenario_4_traffic_congested.sumocfg --policy trained --model-path outputs/models/scenario_4_traffic_congested_tabular_q_500_current.json --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_4_traffic_congested_tabular_q_500_eval_current.json --runs 5 --seed 12001
+
+***Starting server on port 55804 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_4_traffic_congested_tabular_q_500_eval_current_run1_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_4_traffic_congested.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 11.91s
+ TraCI-Duration: 5.75s
+ Real time factor: 352.704
+ UPS: 90307.776285
+Vehicles:
+ Inserted: 5546 (Loaded: 5670)
+ Running: 314
+ Waiting: 124
+***Starting server on port 56179 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_4_traffic_congested_tabular_q_500_eval_current_run2_edgedata_add.xml' ... done (0ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_4_traffic_congested.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 14.91s
+ TraCI-Duration: 6.27s
+ Real time factor: 281.633
+ UPS: 82145.108295
+Vehicles:
+ Inserted: 5654 (Loaded: 5713)
+ Running: 346
+ Waiting: 59
+***Starting server on port 65047 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_4_traffic_congested_tabular_q_500_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_4_traffic_congested.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.44s
+ TraCI-Duration: 5.71s
+ Real time factor: 312.477
+ UPS: 81336.507700
+Vehicles:
+ Inserted: 5539 (Loaded: 5624)
+ Running: 343
+ Waiting: 85
+***Starting server on port 60913 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_4_traffic_congested_tabular_q_500_eval_current_run4_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_4_traffic_congested.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.42s
+ TraCI-Duration: 5.74s
+ Real time factor: 313.059
+ UPS: 81442.531306
+Vehicles:
+ Inserted: 5360 (Loaded: 5536)
+ Running: 333
+ Waiting: 176
+***Starting server on port 53984 ***
+Loading net-file from 'scenarios\net/scenario1_high_congested_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_4_traffic_congested_tabular_q_500_eval_current_run5_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_4_traffic_congested.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.35s
+ TraCI-Duration: 5.74s
+ Real time factor: 315.076
+ UPS: 83668.664768
+Vehicles:
+ Inserted: 5414 (Loaded: 5559)
+ Running: 283
+ Waiting: 145
+
+=== Evaluation Summary ===
+policy=trained
+steps=604.8
+total_reward=-428.974
+avg_reward=-0.709
+avg_total_queue=0.355
+max_total_queue=0.530
+avg_delay=0.818
+avg_delay_seconds=148.289
+avg_time_loss_seconds=145.793
+avg_queue_length_m=129.489
+max_queue_length_m=286.296
+p95_queue_length_m=283.540
+avg_waiting_time_seconds=118.193
+avg_waiting_count_per_vehicle=2.174
+throughput_vehicles=5226.8
+completed_vehicles=5178.8
+avg_travel_time_seconds=203.608
+intersection_los=F
+extend_count=489.4
+switch_count=115.4
+phase_green_seconds={0: 618.0, 1: 1203.0, 2: 368.0, 3: 835.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_4_traffic_congested_tabular_q_500_eval_current.json

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980" version="1.1">
+<rect x="0" y="0" width="1800" height="980" fill="#FFFFFF" />
+<text x="72" y="72" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="42" font-weight="900" text-anchor="start">안정성 분석: 반복 실행 평균 지체 변동성</text>
+<text x="72" y="110" fill="#5B6673" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="start">점은 5회 평가 평균, error bar는 seed 12001-12005 반복 실행의 표준편차를 의미</text>
+<rect x="1406" y="48" width="322" height="34" rx="17" fill="#1F2933" stroke="#1F2933" stroke-width="1" />
+<text x="1567.0" y="72" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="850" text-anchor="middle">Stability analysis</text>
+<rect x="72" y="145" width="1656" height="74" rx="8" fill="#F6F8FA" stroke="#D7E0EA" stroke-width="1.6" />
+<text x="104" y="189" fill="#26313D" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="20" font-weight="900" text-anchor="start">해석 기준</text>
+<text x="220" y="189" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">error bar가 짧을수록 동일 평가 seed set에서 결과 변동성이 작으며, 모든 제어방식은 같은 5회 반복 기준으로 표시</text>
+<circle cx="1060" cy="176" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="1078" y="182" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Fixed</text>
+<polygon points="1220,166 1230,176 1220,186 1210,176" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="1238" y="182" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Actuated</text>
+<circle cx="1380" cy="176" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="1398" y="182" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Tabular Q</text>
+<circle cx="1540" cy="176" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="1558" y="182" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Tuned DQN</text>
+<rect x="72" y="242" width="1656" height="610" rx="8" fill="#F8FAFC" stroke="#CFD8E3" stroke-width="2" />
+<line x1="190.0" y1="780.0" x2="1640.0" y2="780.0" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="786.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">0</text>
+<line x1="190.0" y1="693.3333333333334" x2="1640.0" y2="693.3333333333334" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="699.3333333333334" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">50</text>
+<line x1="190.0" y1="606.6666666666667" x2="1640.0" y2="606.6666666666667" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="612.6666666666667" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">100</text>
+<line x1="190.0" y1="520.0" x2="1640.0" y2="520.0" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="526.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">150</text>
+<line x1="190.0" y1="433.33333333333337" x2="1640.0" y2="433.33333333333337" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="439.33333333333337" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">200</text>
+<line x1="190.0" y1="346.66666666666663" x2="1640.0" y2="346.66666666666663" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="352.66666666666663" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">250</text>
+<line x1="190.0" y1="260.0" x2="1640.0" y2="260.0" stroke="#DDE5EE" stroke-width="1.4" stroke-linecap="round" />
+<text x="172.0" y="266.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="end">300</text>
+<line x1="190.0" y1="260.0" x2="190.0" y2="780.0" stroke="#26313D" stroke-width="2.2" stroke-linecap="round" />
+<line x1="190.0" y1="780.0" x2="1640.0" y2="780.0" stroke="#26313D" stroke-width="2.2" stroke-linecap="round" />
+<text x="98" y="278.0" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="850" text-anchor="start">평균 지체(s)</text>
+<text x="310.8333333333333" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S1 무작위 도착</text>
+<text x="310.8333333333333" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Random</text>
+<line x1="431.66666666666663" y1="260.0" x2="431.66666666666663" y2="780.0" stroke="#E7EDF4" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+<text x="552.5" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S2 주도로 군집</text>
+<text x="552.5" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Platoon</text>
+<line x1="673.3333333333333" y1="260.0" x2="673.3333333333333" y2="780.0" stroke="#E7EDF4" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+<text x="794.1666666666666" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S3 수요축 전환</text>
+<text x="794.1666666666666" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Demand swap</text>
+<line x1="915.0" y1="260.0" x2="915.0" y2="780.0" stroke="#E7EDF4" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+<text x="1035.8333333333333" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S4 혼잡</text>
+<text x="1035.8333333333333" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Congested</text>
+<line x1="1156.6666666666665" y1="260.0" x2="1156.6666666666665" y2="780.0" stroke="#E7EDF4" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+<text x="1277.4999999999998" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S5 중간</text>
+<text x="1277.4999999999998" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Moderate</text>
+<line x1="1398.3333333333333" y1="260.0" x2="1398.3333333333333" y2="780.0" stroke="#E7EDF4" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+<text x="1519.1666666666665" y="824.0" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">S6 저교통량</text>
+<text x="1519.1666666666665" y="849.0" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Light</text>
+<line x1="256.8333333333333" y1="535.5737162892829" x2="256.8333333333333" y2="602.2160096730854" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="246.83333333333331" y1="535.5737162892829" x2="266.8333333333333" y2="535.5737162892829" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="246.83333333333331" y1="602.2160096730854" x2="266.8333333333333" y2="602.2160096730854" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="256.8333333333333" cy="568.8948629811841" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="256.8333333333333" y="550.8948629811841" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">122</text>
+<line x1="292.8333333333333" y1="536.4354762840276" x2="292.8333333333333" y2="618.3234172752965" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="282.8333333333333" y1="536.4354762840276" x2="302.8333333333333" y2="536.4354762840276" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="282.8333333333333" y1="618.3234172752965" x2="302.8333333333333" y2="618.3234172752965" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="292.8333333333333,566.379446779662 303.8333333333333,577.379446779662 292.8333333333333,588.379446779662 281.8333333333333,577.379446779662" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="292.8333333333333" y="559.379446779662" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">117</text>
+<line x1="328.8333333333333" y1="476.667692460966" x2="328.8333333333333" y2="546.4903980336417" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="318.8333333333333" y1="476.667692460966" x2="338.8333333333333" y2="476.667692460966" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="318.8333333333333" y1="546.4903980336417" x2="338.8333333333333" y2="546.4903980336417" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="328.8333333333333" cy="511.5790452473038" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="328.8333333333333" y="493.5790452473038" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">155</text>
+<line x1="364.8333333333333" y1="477.67678060544813" x2="364.8333333333333" y2="565.3352140816851" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="354.8333333333333" y1="477.67678060544813" x2="374.8333333333333" y2="477.67678060544813" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="354.8333333333333" y1="565.3352140816851" x2="374.8333333333333" y2="565.3352140816851" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="364.8333333333333" cy="521.5059973435666" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="364.8333333333333" y="503.5059973435666" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">149</text>
+<line x1="498.5" y1="540.2872724117232" x2="498.5" y2="576.0883775576201" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="488.5" y1="540.2872724117232" x2="508.5" y2="540.2872724117232" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="488.5" y1="576.0883775576201" x2="508.5" y2="576.0883775576201" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="498.5" cy="558.1878249846716" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="498.5" y="540.1878249846716" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">128</text>
+<line x1="534.5" y1="551.9199223413826" x2="534.5" y2="601.6347607463752" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="524.5" y1="551.9199223413826" x2="544.5" y2="551.9199223413826" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="524.5" y1="601.6347607463752" x2="544.5" y2="601.6347607463752" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="534.5,565.777341543879 545.5,576.777341543879 534.5,587.777341543879 523.5,576.777341543879" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="534.5" y="558.777341543879" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">117</text>
+<line x1="570.5" y1="464.08995248958405" x2="570.5" y2="486.7115618933652" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="560.5" y1="464.08995248958405" x2="580.5" y2="464.08995248958405" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="560.5" y1="486.7115618933652" x2="580.5" y2="486.7115618933652" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="570.5" cy="475.4007571914746" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="570.5" y="457.4007571914746" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">176</text>
+<line x1="606.5" y1="503.90103831830913" x2="606.5" y2="543.8179703340988" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="596.5" y1="503.90103831830913" x2="616.5" y2="503.90103831830913" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="596.5" y1="543.8179703340988" x2="616.5" y2="543.8179703340988" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="606.5" cy="523.8595043262039" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="606.5" y="505.85950432620393" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">148</text>
+<line x1="740.1666666666666" y1="594.3240381451158" x2="740.1666666666666" y2="601.1079721132012" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="730.1666666666666" y1="594.3240381451158" x2="750.1666666666666" y2="594.3240381451158" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="730.1666666666666" y1="601.1079721132012" x2="750.1666666666666" y2="601.1079721132012" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="740.1666666666666" cy="597.7160051291585" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="740.1666666666666" y="579.7160051291585" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">105</text>
+<line x1="776.1666666666666" y1="595.5443338764582" x2="776.1666666666666" y2="621.9507197888983" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="766.1666666666666" y1="595.5443338764582" x2="786.1666666666666" y2="595.5443338764582" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="766.1666666666666" y1="621.9507197888983" x2="786.1666666666666" y2="621.9507197888983" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="776.1666666666666,597.7475268326782 787.1666666666666,608.7475268326782 776.1666666666666,619.7475268326782 765.1666666666666,608.7475268326782" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="776.1666666666666" y="590.7475268326782" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">99</text>
+<line x1="812.1666666666666" y1="521.8880981427434" x2="812.1666666666666" y2="532.89687616556" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="802.1666666666666" y1="521.8880981427434" x2="822.1666666666666" y2="521.8880981427434" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="802.1666666666666" y1="532.89687616556" x2="822.1666666666666" y2="532.89687616556" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="812.1666666666666" cy="527.3924871541517" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="812.1666666666666" y="509.3924871541517" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">146</text>
+<line x1="848.1666666666666" y1="582.2989221003083" x2="848.1666666666666" y2="597.9296309586451" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="838.1666666666666" y1="582.2989221003083" x2="858.1666666666666" y2="582.2989221003083" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="838.1666666666666" y1="597.9296309586451" x2="858.1666666666666" y2="597.9296309586451" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="848.1666666666666" cy="590.1142765294768" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="848.1666666666666" y="572.1142765294768" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">110</text>
+<line x1="981.8333333333333" y1="535.5737162892829" x2="981.8333333333333" y2="602.2160096730854" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="971.8333333333333" y1="535.5737162892829" x2="991.8333333333333" y2="535.5737162892829" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="971.8333333333333" y1="602.2160096730854" x2="991.8333333333333" y2="602.2160096730854" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="981.8333333333333" cy="568.8948629811841" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="981.8333333333333" y="550.8948629811841" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">122</text>
+<line x1="1017.8333333333333" y1="536.4354762840276" x2="1017.8333333333333" y2="618.3234172752965" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1007.8333333333333" y1="536.4354762840276" x2="1027.8333333333333" y2="536.4354762840276" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1007.8333333333333" y1="618.3234172752965" x2="1027.8333333333333" y2="618.3234172752965" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="1017.8333333333333,566.379446779662 1028.8333333333333,577.379446779662 1017.8333333333333,588.379446779662 1006.8333333333333,577.379446779662" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="1017.8333333333333" y="559.379446779662" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">117</text>
+<line x1="1053.8333333333333" y1="507.66406838155376" x2="1053.8333333333333" y2="538.26906693323" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1043.8333333333333" y1="507.66406838155376" x2="1063.8333333333333" y2="507.66406838155376" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1043.8333333333333" y1="538.26906693323" x2="1063.8333333333333" y2="538.26906693323" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1053.8333333333333" cy="522.9665676573918" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="1053.8333333333333" y="504.9665676573918" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">148</text>
+<line x1="1089.8333333333333" y1="514.6212311730703" x2="1089.8333333333333" y2="574.9717455674377" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1079.8333333333333" y1="514.6212311730703" x2="1099.8333333333333" y2="514.6212311730703" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1079.8333333333333" y1="574.9717455674377" x2="1099.8333333333333" y2="574.9717455674377" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1089.8333333333333" cy="544.7964883702539" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="1089.8333333333333" y="526.7964883702539" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">136</text>
+<line x1="1223.4999999999998" y1="613.5851082357424" x2="1223.4999999999998" y2="634.2272614276586" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1213.4999999999998" y1="613.5851082357424" x2="1233.4999999999998" y2="613.5851082357424" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1213.4999999999998" y1="634.2272614276586" x2="1233.4999999999998" y2="634.2272614276586" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1223.4999999999998" cy="623.9061848317004" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="1223.4999999999998" y="605.9061848317004" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">90</text>
+<line x1="1259.4999999999998" y1="603.226771686321" x2="1259.4999999999998" y2="639.2977342726689" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1249.4999999999998" y1="603.226771686321" x2="1269.4999999999998" y2="603.226771686321" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1249.4999999999998" y1="639.2977342726689" x2="1269.4999999999998" y2="639.2977342726689" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="1259.4999999999998,610.262252979495 1270.4999999999998,621.262252979495 1259.4999999999998,632.262252979495 1248.4999999999998,621.262252979495" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="1259.4999999999998" y="603.262252979495" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">92</text>
+<line x1="1295.4999999999998" y1="448.13293233471506" x2="1295.4999999999998" y2="471.4978190320727" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1285.4999999999998" y1="448.13293233471506" x2="1305.4999999999998" y2="448.13293233471506" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1285.4999999999998" y1="471.4978190320727" x2="1305.4999999999998" y2="471.4978190320727" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1295.4999999999998" cy="459.8153756833939" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="1295.4999999999998" y="441.8153756833939" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">185</text>
+<line x1="1331.4999999999998" y1="635.6967293584494" x2="1331.4999999999998" y2="657.7803233941474" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1321.4999999999998" y1="635.6967293584494" x2="1341.4999999999998" y2="635.6967293584494" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1321.4999999999998" y1="657.7803233941474" x2="1341.4999999999998" y2="657.7803233941474" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1331.4999999999998" cy="646.7385263762984" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="1331.4999999999998" y="628.7385263762984" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">77</text>
+<line x1="1465.1666666666665" y1="679.8090925995144" x2="1465.1666666666665" y2="685.8570142276169" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1455.1666666666665" y1="679.8090925995144" x2="1475.1666666666665" y2="679.8090925995144" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1455.1666666666665" y1="685.8570142276169" x2="1475.1666666666665" y2="685.8570142276169" stroke="#6F7D8C" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1465.1666666666665" cy="682.8330534135657" r="9" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="2" />
+<text x="1465.1666666666665" y="664.8330534135657" fill="#6F7D8C" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">56</text>
+<line x1="1501.1666666666665" y1="658.0839665279275" x2="1501.1666666666665" y2="681.6092876194386" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1491.1666666666665" y1="658.0839665279275" x2="1511.1666666666665" y2="658.0839665279275" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1491.1666666666665" y1="681.6092876194386" x2="1511.1666666666665" y2="681.6092876194386" stroke="#159A74" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<polygon points="1501.1666666666665,658.8466270736831 1512.1666666666665,669.8466270736831 1501.1666666666665,680.8466270736831 1490.1666666666665,669.8466270736831" fill="#159A74" stroke="#FFFFFF" stroke-width="2" />
+<text x="1501.1666666666665" y="651.8466270736831" fill="#159A74" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">64</text>
+<line x1="1537.1666666666665" y1="675.6901435513241" x2="1537.1666666666665" y2="685.2969451616689" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1527.1666666666665" y1="675.6901435513241" x2="1547.1666666666665" y2="675.6901435513241" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1527.1666666666665" y1="685.2969451616689" x2="1547.1666666666665" y2="685.2969451616689" stroke="#D95F35" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1537.1666666666665" cy="680.4935443564965" r="9" fill="#D95F35" stroke="#FFFFFF" stroke-width="2" />
+<text x="1537.1666666666665" y="662.4935443564965" fill="#D95F35" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">57</text>
+<line x1="1573.1666666666665" y1="661.634914366353" x2="1573.1666666666665" y2="666.294375781308" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1563.1666666666665" y1="661.634914366353" x2="1583.1666666666665" y2="661.634914366353" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<line x1="1563.1666666666665" y1="666.294375781308" x2="1583.1666666666665" y2="666.294375781308" stroke="#2F6FDB" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+<circle cx="1573.1666666666665" cy="663.9646450738305" r="9" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="2" />
+<text x="1573.1666666666665" y="645.9646450738305" fill="#2F6FDB" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="850" text-anchor="middle">67</text>
+<rect x="72" y="872" width="1656" height="88" rx="8" fill="#26313D" />
+<text x="108" y="908" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="22" font-weight="900" text-anchor="start">결과 해석</text>
+<text x="238" y="905" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">동일 seed 12001-12005의 5회 평가에서 S3와 S6은 error bar가 짧았고, S5의 Tuned DQN은 최저 평균 지체와 6.4s 표준편차를 함께 보였다.</text>
+<text x="238" y="936" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">따라서 안정성은 성능 우수성이 아니라 재현성 지표이며, 평균 지체와 함께 해석해야 한다.</text>
+</svg>

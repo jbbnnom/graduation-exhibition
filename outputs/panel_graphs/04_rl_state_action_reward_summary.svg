@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1600 1880">
+  <!-- Generator: Adobe Illustrator 29.3.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 151)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #d9e1ea;
+        stroke-width: 1.5px;
+      }
+
+      .st0, .st1 {
+        fill: #fff;
+      }
+
+      .st2 {
+        fill: #fafbfc;
+      }
+
+      .st3 {
+        fill: #56616f;
+        font-size: 20px;
+      }
+
+      .st3, .st4, .st5, .st6, .st7, .st8, .st9 {
+        isolation: isolate;
+      }
+
+      .st3, .st6, .st7, .st8, .st9 {
+        font-family: Pretendard-Regular-KSCpc-EUC-H, Pretendard;
+      }
+
+      .st10 {
+        fill: #f6f8fa;
+      }
+
+      .st11 {
+        fill: #e76f51;
+      }
+
+      .st12 {
+        fill: #2a9d8f;
+      }
+
+      .st4 {
+        fill: #25313d;
+        font-family: Pretendard-ExtraBold-KSCpc-EUC-H, Pretendard;
+        font-size: 17px;
+        font-weight: 700;
+      }
+
+      .st13 {
+        stroke: #e1e7ee;
+      }
+
+      .st13, .st14 {
+        fill: none;
+      }
+
+      .st15 {
+        fill: #3a6ea5;
+      }
+
+      .st6 {
+        fill: #2f3a45;
+        font-size: 16px;
+      }
+
+      .st7 {
+        font-size: 42px;
+      }
+
+      .st7, .st9 {
+        fill: #1f2933;
+      }
+
+      .st8 {
+        fill: #66717f;
+        font-size: 15px;
+      }
+
+      .st16 {
+        fill: #f2f5f8;
+      }
+
+      .st9 {
+        font-size: 26px;
+      }
+
+      .st14 {
+        stroke: #d7dee6;
+      }
+    </style>
+  </defs>
+  <rect class="st10" width="1600" height="1880"/>
+  <text class="st7" transform="translate(72 56)"><tspan x="0" y="0">Tabular Q-Learning vs DQN: State / Action / Reward</tspan></text>
+  <text class="st3" transform="translate(72 92)"><tspan x="0" y="0">현재 구현 기준 요약: 두 에이전트는 같은 SUMO 관측에서 출발하지만, 상태 표현과 행동 공간, DQN 전용 보상 shaping이 다르다.</tspan></text>
+  <rect class="st0" x="72" y="134" width="1456" height="488" rx="14" ry="14"/>
+  <path class="st15" d="M77,134h1446c2.8,0,5,2.2,5,5h0c0,2.8-2.2,5-5,5H77c-2.8,0-5-2.2-5-5h0c0-2.8,2.2-5,5-5Z"/>
+  <text class="st9" transform="translate(96 174)"><tspan x="0" y="0">State</tspan></text>
+  <g class="st5">
+    <text class="st8" transform="translate(96 200)"><tspan x="0" y="0">Tabular는 Q-table key로 쓰기 위해 상태를 이산화하고, DQN은 신경망 입력을 위해 연속 정규화 feature를 사용한다.</tspan></text>
+  </g>
+  <rect class="st16" x="72" y="220" width="1456" height="50"/>
+  <text class="st4" transform="translate(90 252)"><tspan x="0" y="0">기능</tspan></text>
+  <text class="st4" transform="translate(320 252)"><tspan x="0" y="0">Tabular Q-Learning</tspan></text>
+  <line class="st14" x1="302" y1="220" x2="302" y2="622"/>
+  <text class="st4" transform="translate(820 252)"><tspan x="0" y="0">DQN</tspan></text>
+  <line class="st14" x1="802" y1="220" x2="802" y2="622"/>
+  <rect class="st1" x="72" y="270" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="270" x2="1528" y2="270"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 303)"><tspan x="0" y="0">현시 정보</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 303)"><tspan x="0" y="0">phase_id</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 303)"><tspan x="0" y="0">phase one-hot</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="326" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="326" x2="1528" y2="326"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 359)"><tspan x="0" y="0">시간 정보</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 359)"><tspan x="0" y="0">elapsed_green_bin</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 359)"><tspan x="0" y="0">elapsed norm, episode progress</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="382" width="1456" height="72"/>
+  <line class="st13" x1="72" y1="382" x2="1528" y2="382"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 415)"><tspan x="0" y="0">대기행렬 정보</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 415)"><tspan x="0" y="0">current / next / total queue bin</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 415)"><tspan x="0" y="0">current / next / total queue pressure, phase load ratios,</tspan></text>
+    <text class="st6" transform="translate(820 439)"><tspan x="0" y="0">approach queue ratios</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="454" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="454" x2="1528" y2="454"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 487)"><tspan x="0" y="0">방향 불균형</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 487)"><tspan x="0" y="0">EW-NS balance, balance_shift</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 487)"><tspan x="0" y="0">EW/NS ratio, balance, balance shift, approach imbalance</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="510" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="510" x2="1528" y2="510"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 543)"><tspan x="0" y="0">변화 추세</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 543)"><tspan x="0" y="0">balance_shift</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 543)"><tspan x="0" y="0">queue delta, demand-balance shift</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="566" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="566" x2="1528" y2="566"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 599)"><tspan x="0" y="0">위험 및 압력 상태</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 599)"><tspan x="0" y="0">spillback</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 599)"><tspan x="0" y="0">spillback, max phase load, pressure gap</tspan></text>
+  </g>
+  <rect class="st0" x="72" y="656" width="1456" height="416" rx="14" ry="14"/>
+  <path class="st12" d="M77,656h1446c2.8,0,5,2.2,5,5h0c0,2.8-2.2,5-5,5H77c-2.8,0-5-2.2-5-5h0c0-2.8,2.2-5,5-5Z"/>
+  <text class="st9" transform="translate(96 696)"><tspan x="0" y="0">Action</tspan></text>
+  <g class="st5">
+    <text class="st8" transform="translate(96 722)"><tspan x="0" y="0">두 방식 모두 행동 선택 전에 Signal Controller가 최소/최대 녹색, 황색, 전적색 제약을 action masking으로 적용한다.</tspan></text>
+  </g>
+  <rect class="st16" x="72" y="742" width="1456" height="50"/>
+  <text class="st4" transform="translate(90 774)"><tspan x="0" y="0">구분</tspan></text>
+  <text class="st4" transform="translate(320 774)"><tspan x="0" y="0">Tabular Q-Learning</tspan></text>
+  <line class="st14" x1="302" y1="742" x2="302" y2="1072"/>
+  <text class="st4" transform="translate(820 774)"><tspan x="0" y="0">DQN</tspan></text>
+  <line class="st14" x1="802" y1="742" x2="802" y2="1072"/>
+  <rect class="st1" x="72" y="792" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="792" x2="1528" y2="792"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 825)"><tspan x="0" y="0">action mode</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 825)"><tspan x="0" y="0">next_phase</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 825)"><tspan x="0" y="0">phase_select</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="848" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="848" x2="1528" y2="848"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 881)"><tspan x="0" y="0">action 수</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 881)"><tspan x="0" y="0">2개</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 881)"><tspan x="0" y="0">5개</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="904" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="904" x2="1528" y2="904"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 937)"><tspan x="0" y="0">기본 행동</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 937)"><tspan x="0" y="0">현재 녹색 5초 연장 / 다음 현시 전환</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 937)"><tspan x="0" y="0">현재 녹색 5초 연장 / 목표 현시 요청</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="960" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="960" x2="1528" y2="960"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 993)"><tspan x="0" y="0">전환 방식</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 993)"><tspan x="0" y="0">고정 현시순서에 따라 다음 현시로 이동</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 993)"><tspan x="0" y="0">목표 현시를 요청하되 안전제약과 action masking 후 실행</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="1016" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1016" x2="1528" y2="1016"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1049)"><tspan x="0" y="0">공통 제약</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(320 1049)"><tspan x="0" y="0">최소녹색, 최대녹색, 황색, 전적색</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(820 1049)"><tspan x="0" y="0">동일</tspan></text>
+  </g>
+  <rect class="st0" x="72" y="1106" width="1456" height="656" rx="14" ry="14"/>
+  <path class="st11" d="M77,1106h1446c2.8,0,5,2.2,5,5h0c0,2.8-2.2,5-5,5H77c-2.8,0-5-2.2-5-5h0c0-2.8,2.2-5,5-5Z"/>
+  <text class="st9" transform="translate(96 1146)"><tspan x="0" y="0">Reward</tspan></text>
+  <g class="st5">
+    <text class="st8" transform="translate(96 1172)"><tspan x="0" y="0">Reward 계산 함수는 공유하지만, DQN은 phase pressure와 bad hold 등 전용 shaping 항목을 추가로 적용한다.</tspan></text>
+  </g>
+  <rect class="st16" x="72" y="1192" width="1456" height="50"/>
+  <text class="st4" transform="translate(90 1224)"><tspan x="0" y="0">항목</tspan></text>
+  <text class="st4" transform="translate(480 1224)"><tspan x="0" y="0">적용</tspan></text>
+  <line class="st14" x1="462" y1="1192" x2="462" y2="1762"/>
+  <text class="st4" transform="translate(780 1224)"><tspan x="0" y="0">방향</tspan></text>
+  <line class="st14" x1="762" y1="1192" x2="762" y2="1762"/>
+  <text class="st4" transform="translate(890 1224)"><tspan x="0" y="0">의미</tspan></text>
+  <line class="st14" x1="872" y1="1192" x2="872" y2="1762"/>
+  <rect class="st1" x="72" y="1242" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1242" x2="1528" y2="1242"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1275)"><tspan x="0" y="0">Queue cost</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1275)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1275)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1275)"><tspan x="0" y="0">전체 대기행렬 및 queue growth 억제</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="1298" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1298" x2="1528" y2="1298"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1331)"><tspan x="0" y="0">Delay cost</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1331)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1331)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1331)"><tspan x="0" y="0">평균 지체 감소 유도</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="1354" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1354" x2="1528" y2="1354"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1387)"><tspan x="0" y="0">Halt cost</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1387)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1387)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1387)"><tspan x="0" y="0">정지 차량 수 감소 유도</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="1410" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1410" x2="1528" y2="1410"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1443)"><tspan x="0" y="0">Spillback penalty</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1443)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1443)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1443)"><tspan x="0" y="0">포화 및 역류 위험 억제</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="1466" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1466" x2="1528" y2="1466"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1499)"><tspan x="0" y="0">Switch penalty</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1499)"><tspan x="0" y="0">공통, DQN weight 강화</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1499)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1499)"><tspan x="0" y="0">과도한 현시전환 억제</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="1522" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1522" x2="1528" y2="1522"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1555)"><tspan x="0" y="0">Throughput bonus</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1555)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1555)"><tspan x="0" y="0">+</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1555)"><tspan x="0" y="0">방출 차량 증가 유도</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="1578" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1578" x2="1528" y2="1578"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1611)"><tspan x="0" y="0">Queue recovery bonus</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1611)"><tspan x="0" y="0">공통</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1611)"><tspan x="0" y="0">+</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1611)"><tspan x="0" y="0">대기행렬 감소 상태 보상</tspan></text>
+  </g>
+  <rect class="st2" x="72" y="1634" width="1456" height="56"/>
+  <line class="st13" x1="72" y1="1634" x2="1528" y2="1634"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1667)"><tspan x="0" y="0">Phase pressure / fairness</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1667)"><tspan x="0" y="0">DQN 추가 shaping</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1667)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1667)"><tspan x="0" y="0">최대 현시 부하, 압력 차이, 접근로 불균형 억제</tspan></text>
+  </g>
+  <rect class="st1" x="72" y="1690" width="1456" height="72"/>
+  <line class="st13" x1="72" y1="1690" x2="1528" y2="1690"/>
+  <g class="st5">
+    <text class="st4" transform="translate(90 1723)"><tspan x="0" y="0">Bad hold / throughput</tspan></text>
+    <text class="st4" transform="translate(90 1747)"><tspan x="0" y="0">deficit</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(480 1723)"><tspan x="0" y="0">DQN 추가 shaping</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(780 1723)"><tspan x="0" y="0">-</tspan></text>
+  </g>
+  <g class="st5">
+    <text class="st6" transform="translate(890 1723)"><tspan x="0" y="0">불리한 녹색 유지와 방출량 부족 억제</tspan></text>
+  </g>
+</svg>

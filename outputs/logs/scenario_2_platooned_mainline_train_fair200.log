@@ -1,0 +1,3401 @@
+***Starting server on port 57553 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.81s
+ TraCI-Duration: 4.04s
+ Real time factor: 477.229
+ UPS: 144281.090290
+Vehicles:
+ Inserted: 5448 (Loaded: 5626)
+ Running: 371
+ Waiting: 178
+***Starting server on port 57570 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.27s
+ TraCI-Duration: 3.97s
+ Real time factor: 508.405
+ UPS: 134697.665981
+Vehicles:
+ Inserted: 5215 (Loaded: 5626)
+ Running: 342
+ Waiting: 411
+***Starting server on port 57582 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.86s
+ TraCI-Duration: 4.00s
+ Real time factor: 474.647
+ UPS: 139998.983625
+Vehicles:
+ Inserted: 5113 (Loaded: 5626)
+ Running: 346
+ Waiting: 513
+***Starting server on port 64199 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.21s
+ TraCI-Duration: 3.92s
+ Real time factor: 511.755
+ UPS: 141549.884273
+Vehicles:
+ Inserted: 5347 (Loaded: 5626)
+ Running: 365
+ Waiting: 279
+***Starting server on port 64209 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.01s
+ TraCI-Duration: 4.00s
+ Real time factor: 466.363
+ UPS: 139012.211368
+Vehicles:
+ Inserted: 5143 (Loaded: 5626)
+ Running: 361
+ Waiting: 483
+***Starting server on port 64228 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.07s
+ TraCI-Duration: 3.90s
+ Real time factor: 521.135
+ UPS: 137299.987604
+Vehicles:
+ Inserted: 5269 (Loaded: 5626)
+ Running: 328
+ Waiting: 357
+***Starting server on port 61457 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.63s
+ TraCI-Duration: 4.03s
+ Real time factor: 486.847
+ UPS: 139293.892687
+Vehicles:
+ Inserted: 5164 (Loaded: 5626)
+ Running: 324
+ Waiting: 462
+***Starting server on port 50744 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.37s
+ TraCI-Duration: 3.94s
+ Real time factor: 502.151
+ UPS: 138902.986858
+Vehicles:
+ Inserted: 5263 (Loaded: 5626)
+ Running: 325
+ Waiting: 363
+***Starting server on port 50756 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.42s
+ TraCI-Duration: 3.96s
+ Real time factor: 498.932
+ UPS: 129257.241216
+Vehicles:
+ Inserted: 5151 (Loaded: 5626)
+ Running: 315
+ Waiting: 475
+***Starting server on port 57739 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.73s
+ TraCI-Duration: 4.01s
+ Real time factor: 481.677
+ UPS: 136824.782410
+Vehicles:
+ Inserted: 5107 (Loaded: 5626)
+ Running: 307
+ Waiting: 519
+***Starting server on port 55057 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.82s
+ TraCI-Duration: 4.03s
+ Real time factor: 476.304
+ UPS: 147145.124717
+Vehicles:
+ Inserted: 5315 (Loaded: 5626)
+ Running: 371
+ Waiting: 311
+***Starting server on port 60024 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.15s
+ TraCI-Duration: 3.89s
+ Real time factor: 516.509
+ UPS: 140216.766908
+Vehicles:
+ Inserted: 5287 (Loaded: 5626)
+ Running: 340
+ Waiting: 339
+***Starting server on port 60036 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.21s
+ TraCI-Duration: 3.90s
+ Real time factor: 512.124
+ UPS: 136260.509321
+Vehicles:
+ Inserted: 5164 (Loaded: 5626)
+ Running: 322
+ Waiting: 462
+***Starting server on port 60052 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.61s
+ TraCI-Duration: 4.04s
+ Real time factor: 488.205
+ UPS: 141343.288786
+Vehicles:
+ Inserted: 5255 (Loaded: 5626)
+ Running: 359
+ Waiting: 371
+***Starting server on port 64080 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.54s
+ TraCI-Duration: 3.89s
+ Real time factor: 492.329
+ UPS: 136444.314323
+Vehicles:
+ Inserted: 5110 (Loaded: 5626)
+ Running: 323
+ Waiting: 516
+***Starting server on port 64092 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.09s
+ TraCI-Duration: 4.10s
+ Real time factor: 462.215
+ UPS: 136418.545815
+Vehicles:
+ Inserted: 4991 (Loaded: 5626)
+ Running: 332
+ Waiting: 635
+***Starting server on port 64106 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.49s
+ TraCI-Duration: 3.89s
+ Real time factor: 495.584
+ UPS: 136088.917678
+Vehicles:
+ Inserted: 5044 (Loaded: 5626)
+ Running: 338
+ Waiting: 582
+***Starting server on port 64120 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.72s
+ TraCI-Duration: 3.93s
+ Real time factor: 482.047
+ UPS: 137979.350694
+Vehicles:
+ Inserted: 5108 (Loaded: 5626)
+ Running: 331
+ Waiting: 518
+***Starting server on port 64134 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.48s
+ TraCI-Duration: 3.97s
+ Real time factor: 495.992
+ UPS: 135605.045980
+Vehicles:
+ Inserted: 5178 (Loaded: 5626)
+ Running: 321
+ Waiting: 448
+***Starting server on port 64155 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.91s
+ TraCI-Duration: 3.93s
+ Real time factor: 472.166
+ UPS: 143820.650954
+Vehicles:
+ Inserted: 5077 (Loaded: 5626)
+ Running: 340
+ Waiting: 549
+***Starting server on port 64167 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.30s
+ TraCI-Duration: 3.92s
+ Real time factor: 506.805
+ UPS: 129682.163074
+Vehicles:
+ Inserted: 5052 (Loaded: 5626)
+ Running: 315
+ Waiting: 574
+***Starting server on port 64180 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.43s
+ TraCI-Duration: 3.88s
+ Real time factor: 498.991
+ UPS: 139015.663937
+Vehicles:
+ Inserted: 5191 (Loaded: 5626)
+ Running: 309
+ Waiting: 435
+***Starting server on port 63210 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.51s
+ TraCI-Duration: 3.93s
+ Real time factor: 493.595
+ UPS: 137158.420496
+Vehicles:
+ Inserted: 5076 (Loaded: 5626)
+ Running: 346
+ Waiting: 550
+***Starting server on port 63227 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.47s
+ TraCI-Duration: 3.95s
+ Real time factor: 496.163
+ UPS: 133009.562035
+Vehicles:
+ Inserted: 5008 (Loaded: 5626)
+ Running: 318
+ Waiting: 618
+***Starting server on port 63241 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.80s
+ TraCI-Duration: 3.97s
+ Real time factor: 477.11
+ UPS: 131698.739066
+Vehicles:
+ Inserted: 4980 (Loaded: 5626)
+ Running: 307
+ Waiting: 646
+***Starting server on port 63252 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.84s
+ TraCI-Duration: 3.90s
+ Real time factor: 475.345
+ UPS: 142267.247229
+Vehicles:
+ Inserted: 5032 (Loaded: 5626)
+ Running: 341
+ Waiting: 594
+***Starting server on port 63267 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 3.92s
+ Real time factor: 480.11
+ UPS: 140628.600823
+Vehicles:
+ Inserted: 5102 (Loaded: 5626)
+ Running: 339
+ Waiting: 524
+***Starting server on port 63285 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.94s
+ TraCI-Duration: 4.00s
+ Real time factor: 470.193
+ UPS: 140363.829549
+Vehicles:
+ Inserted: 5087 (Loaded: 5626)
+ Running: 326
+ Waiting: 539
+***Starting server on port 63297 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.27s
+ TraCI-Duration: 3.96s
+ Real time factor: 508.226
+ UPS: 132708.565207
+Vehicles:
+ Inserted: 5069 (Loaded: 5626)
+ Running: 301
+ Waiting: 557
+***Starting server on port 63310 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.28s
+ TraCI-Duration: 3.95s
+ Real time factor: 507.67
+ UPS: 136588.356082
+Vehicles:
+ Inserted: 5060 (Loaded: 5626)
+ Running: 288
+ Waiting: 566
+***Starting server on port 63322 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.77s
+ TraCI-Duration: 3.93s
+ Real time factor: 479.411
+ UPS: 139457.511121
+Vehicles:
+ Inserted: 5124 (Loaded: 5626)
+ Running: 324
+ Waiting: 502
+***Starting server on port 63334 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.27s
+ TraCI-Duration: 4.03s
+ Real time factor: 453.702
+ UPS: 141475.285992
+Vehicles:
+ Inserted: 4939 (Loaded: 5626)
+ Running: 355
+ Waiting: 687
+***Starting server on port 63349 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.41s
+ TraCI-Duration: 3.85s
+ Real time factor: 499.643
+ UPS: 137279.919105
+Vehicles:
+ Inserted: 5073 (Loaded: 5626)
+ Running: 343
+ Waiting: 553
+***Starting server on port 63364 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.27s
+ TraCI-Duration: 3.88s
+ Real time factor: 508.224
+ UPS: 135147.919690
+Vehicles:
+ Inserted: 5101 (Loaded: 5626)
+ Running: 331
+ Waiting: 525
+***Starting server on port 63372 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.95s
+ TraCI-Duration: 4.01s
+ Real time factor: 469.727
+ UPS: 141887.176050
+Vehicles:
+ Inserted: 5035 (Loaded: 5626)
+ Running: 330
+ Waiting: 591
+***Starting server on port 63389 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.65s
+ TraCI-Duration: 3.98s
+ Real time factor: 486.134
+ UPS: 141724.751560
+Vehicles:
+ Inserted: 5141 (Loaded: 5626)
+ Running: 348
+ Waiting: 485
+***Starting server on port 63402 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.01s
+ TraCI-Duration: 3.95s
+ Real time factor: 466.2
+ UPS: 136335.886336
+Vehicles:
+ Inserted: 4960 (Loaded: 5626)
+ Running: 351
+ Waiting: 666
+***Starting server on port 63416 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.73s
+ TraCI-Duration: 3.95s
+ Real time factor: 481.045
+ UPS: 142712.060474
+Vehicles:
+ Inserted: 5193 (Loaded: 5626)
+ Running: 353
+ Waiting: 433
+***Starting server on port 63429 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.54s
+ TraCI-Duration: 4.00s
+ Real time factor: 491.865
+ UPS: 140386.281166
+Vehicles:
+ Inserted: 5153 (Loaded: 5626)
+ Running: 307
+ Waiting: 473
+***Starting server on port 63442 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.65s
+ TraCI-Duration: 3.96s
+ Real time factor: 486.005
+ UPS: 134644.691187
+Vehicles:
+ Inserted: 4964 (Loaded: 5626)
+ Running: 272
+ Waiting: 662
+***Starting server on port 63459 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.99s
+ TraCI-Duration: 3.92s
+ Real time factor: 468.114
+ UPS: 139500.834725
+Vehicles:
+ Inserted: 5041 (Loaded: 5626)
+ Running: 350
+ Waiting: 585
+***Starting server on port 63472 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.99s
+ TraCI-Duration: 3.97s
+ Real time factor: 467.749
+ UPS: 140172.486655
+Vehicles:
+ Inserted: 5088 (Loaded: 5626)
+ Running: 371
+ Waiting: 538
+***Starting server on port 62788 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.31s
+ TraCI-Duration: 4.15s
+ Real time factor: 451.322
+ UPS: 135542.983022
+Vehicles:
+ Inserted: 5042 (Loaded: 5626)
+ Running: 355
+ Waiting: 584
+***Starting server on port 62800 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.13s
+ TraCI-Duration: 3.97s
+ Real time factor: 460.611
+ UPS: 137914.210584
+Vehicles:
+ Inserted: 5039 (Loaded: 5626)
+ Running: 353
+ Waiting: 587
+***Starting server on port 62815 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 4.01s
+ Real time factor: 479.95
+ UPS: 138864.275106
+Vehicles:
+ Inserted: 5046 (Loaded: 5626)
+ Running: 313
+ Waiting: 580
+***Starting server on port 62828 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.33s
+ TraCI-Duration: 3.91s
+ Real time factor: 504.38
+ UPS: 138687.867515
+Vehicles:
+ Inserted: 5105 (Loaded: 5626)
+ Running: 313
+ Waiting: 521
+***Starting server on port 62840 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.56s
+ TraCI-Duration: 3.95s
+ Real time factor: 491.175
+ UPS: 133622.092344
+Vehicles:
+ Inserted: 5005 (Loaded: 5626)
+ Running: 317
+ Waiting: 621
+***Starting server on port 62854 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.53s
+ TraCI-Duration: 4.03s
+ Real time factor: 493.022
+ UPS: 136662.249326
+Vehicles:
+ Inserted: 5077 (Loaded: 5626)
+ Running: 327
+ Waiting: 549
+***Starting server on port 62867 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.67s
+ TraCI-Duration: 4.06s
+ Real time factor: 484.89
+ UPS: 137110.149942
+Vehicles:
+ Inserted: 5102 (Loaded: 5626)
+ Running: 337
+ Waiting: 524
+***Starting server on port 62882 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.34s
+ TraCI-Duration: 3.95s
+ Real time factor: 504.079
+ UPS: 138456.094050
+Vehicles:
+ Inserted: 5195 (Loaded: 5626)
+ Running: 346
+ Waiting: 431
+***Starting server on port 62895 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.96s
+ TraCI-Duration: 3.96s
+ Real time factor: 469.21
+ UPS: 143080.767515
+Vehicles:
+ Inserted: 4991 (Loaded: 5626)
+ Running: 357
+ Waiting: 635
+***Starting server on port 62907 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.53s
+ TraCI-Duration: 3.94s
+ Real time factor: 492.497
+ UPS: 137348.886284
+Vehicles:
+ Inserted: 5065 (Loaded: 5626)
+ Running: 326
+ Waiting: 561
+***Starting server on port 62928 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.59s
+ TraCI-Duration: 4.07s
+ Real time factor: 489.582
+ UPS: 131001.164009
+Vehicles:
+ Inserted: 5107 (Loaded: 5626)
+ Running: 273
+ Waiting: 519
+***Starting server on port 62945 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.44s
+ TraCI-Duration: 4.01s
+ Real time factor: 498.222
+ UPS: 134067.686107
+Vehicles:
+ Inserted: 5083 (Loaded: 5626)
+ Running: 333
+ Waiting: 543
+***Starting server on port 62961 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.87s
+ TraCI-Duration: 4.01s
+ Real time factor: 474.011
+ UPS: 144836.734694
+Vehicles:
+ Inserted: 5002 (Loaded: 5626)
+ Running: 372
+ Waiting: 624
+***Starting server on port 62984 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.56s
+ TraCI-Duration: 4.00s
+ Real time factor: 491.005
+ UPS: 143014.369159
+Vehicles:
+ Inserted: 5222 (Loaded: 5626)
+ Running: 373
+ Waiting: 404
+***Starting server on port 62996 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.38s
+ TraCI-Duration: 3.98s
+ Real time factor: 501.491
+ UPS: 132527.734701
+Vehicles:
+ Inserted: 5125 (Loaded: 5626)
+ Running: 339
+ Waiting: 501
+***Starting server on port 63010 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.90s
+ TraCI-Duration: 3.98s
+ Real time factor: 472.519
+ UPS: 143553.557379
+Vehicles:
+ Inserted: 4972 (Loaded: 5626)
+ Running: 387
+ Waiting: 654
+***Starting server on port 63025 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.74s
+ TraCI-Duration: 3.98s
+ Real time factor: 480.774
+ UPS: 143935.912108
+Vehicles:
+ Inserted: 5119 (Loaded: 5626)
+ Running: 375
+ Waiting: 507
+***Starting server on port 63037 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.58s
+ TraCI-Duration: 4.05s
+ Real time factor: 490.148
+ UPS: 132918.736155
+Vehicles:
+ Inserted: 4998 (Loaded: 5626)
+ Running: 349
+ Waiting: 628
+***Starting server on port 64933 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.62s
+ TraCI-Duration: 4.07s
+ Real time factor: 488.108
+ UPS: 132714.119968
+Vehicles:
+ Inserted: 5094 (Loaded: 5626)
+ Running: 364
+ Waiting: 532
+***Starting server on port 64954 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.21s
+ TraCI-Duration: 4.05s
+ Real time factor: 456.262
+ UPS: 148285.977860
+Vehicles:
+ Inserted: 5037 (Loaded: 5626)
+ Running: 371
+ Waiting: 589
+***Starting server on port 64966 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.87s
+ TraCI-Duration: 4.05s
+ Real time factor: 473.951
+ UPS: 143578.371673
+Vehicles:
+ Inserted: 5129 (Loaded: 5626)
+ Running: 372
+ Waiting: 497
+***Starting server on port 64979 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.88s
+ TraCI-Duration: 4.04s
+ Real time factor: 473.299
+ UPS: 146523.208653
+Vehicles:
+ Inserted: 5158 (Loaded: 5626)
+ Running: 384
+ Waiting: 468
+***Starting server on port 65000 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.78s
+ TraCI-Duration: 4.07s
+ Real time factor: 478.692
+ UPS: 142041.590702
+Vehicles:
+ Inserted: 5057 (Loaded: 5626)
+ Running: 378
+ Waiting: 569
+***Starting server on port 65013 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.45s
+ TraCI-Duration: 3.98s
+ Real time factor: 497.514
+ UPS: 134427.066067
+Vehicles:
+ Inserted: 5018 (Loaded: 5626)
+ Running: 295
+ Waiting: 608
+***Starting server on port 65033 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.59s
+ TraCI-Duration: 4.00s
+ Real time factor: 488.884
+ UPS: 139048.888372
+Vehicles:
+ Inserted: 5126 (Loaded: 5626)
+ Running: 346
+ Waiting: 500
+***Starting server on port 65045 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.70s
+ TraCI-Duration: 4.00s
+ Real time factor: 483.326
+ UPS: 143421.918123
+Vehicles:
+ Inserted: 5115 (Loaded: 5626)
+ Running: 387
+ Waiting: 511
+***Starting server on port 64418 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.99s
+ TraCI-Duration: 4.08s
+ Real time factor: 467.735
+ UPS: 139401.424121
+Vehicles:
+ Inserted: 5008 (Loaded: 5626)
+ Running: 387
+ Waiting: 618
+***Starting server on port 55064 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.51s
+ TraCI-Duration: 3.98s
+ Real time factor: 494.239
+ UPS: 137494.827181
+Vehicles:
+ Inserted: 5168 (Loaded: 5626)
+ Running: 357
+ Waiting: 458
+***Starting server on port 55078 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.68s
+ TraCI-Duration: 4.04s
+ Real time factor: 484.101
+ UPS: 146532.488479
+Vehicles:
+ Inserted: 5319 (Loaded: 5626)
+ Running: 379
+ Waiting: 307
+***Starting server on port 55093 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.94s
+ TraCI-Duration: 4.09s
+ Real time factor: 469.799
+ UPS: 141503.355705
+Vehicles:
+ Inserted: 5103 (Loaded: 5626)
+ Running: 382
+ Waiting: 523
+***Starting server on port 55112 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.99s
+ TraCI-Duration: 4.13s
+ Real time factor: 467.676
+ UPS: 143032.936464
+Vehicles:
+ Inserted: 5230 (Loaded: 5626)
+ Running: 383
+ Waiting: 396
+***Starting server on port 55131 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.68s
+ TraCI-Duration: 3.89s
+ Real time factor: 483.986
+ UPS: 146597.926267
+Vehicles:
+ Inserted: 5242 (Loaded: 5626)
+ Running: 380
+ Waiting: 384
+***Starting server on port 62155 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.95s
+ TraCI-Duration: 4.03s
+ Real time factor: 469.563
+ UPS: 142702.111024
+Vehicles:
+ Inserted: 5044 (Loaded: 5626)
+ Running: 376
+ Waiting: 582
+***Starting server on port 62167 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.49s
+ TraCI-Duration: 3.98s
+ Real time factor: 494.933
+ UPS: 143698.562338
+Vehicles:
+ Inserted: 5256 (Loaded: 5626)
+ Running: 381
+ Waiting: 370
+***Starting server on port 62184 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.19s
+ TraCI-Duration: 3.99s
+ Real time factor: 513.675
+ UPS: 143088.522589
+Vehicles:
+ Inserted: 5253 (Loaded: 5626)
+ Running: 358
+ Waiting: 373
+***Starting server on port 62200 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.37s
+ TraCI-Duration: 3.94s
+ Real time factor: 501.912
+ UPS: 146502.389486
+Vehicles:
+ Inserted: 5202 (Loaded: 5626)
+ Running: 381
+ Waiting: 424
+***Starting server on port 62213 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.47s
+ TraCI-Duration: 4.04s
+ Real time factor: 496.105
+ UPS: 135445.821530
+Vehicles:
+ Inserted: 5173 (Loaded: 5626)
+ Running: 375
+ Waiting: 453
+***Starting server on port 62234 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.79s
+ TraCI-Duration: 4.05s
+ Real time factor: 478.439
+ UPS: 139924.564797
+Vehicles:
+ Inserted: 5106 (Loaded: 5626)
+ Running: 381
+ Waiting: 520
+***Starting server on port 62247 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.40s
+ TraCI-Duration: 4.03s
+ Real time factor: 500.953
+ UPS: 137748.451644
+Vehicles:
+ Inserted: 5226 (Loaded: 5626)
+ Running: 311
+ Waiting: 400
+***Starting server on port 62265 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.64s
+ TraCI-Duration: 3.96s
+ Real time factor: 486.515
+ UPS: 134765.713624
+Vehicles:
+ Inserted: 5337 (Loaded: 5626)
+ Running: 345
+ Waiting: 289
+***Starting server on port 62285 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.18s
+ TraCI-Duration: 3.93s
+ Real time factor: 514.3
+ UPS: 126319.604009
+Vehicles:
+ Inserted: 5061 (Loaded: 5626)
+ Running: 275
+ Waiting: 565
+***Starting server on port 62298 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.59s
+ TraCI-Duration: 4.04s
+ Real time factor: 488.713
+ UPS: 135503.141727
+Vehicles:
+ Inserted: 5214 (Loaded: 5626)
+ Running: 343
+ Waiting: 412
+***Starting server on port 62318 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.65s
+ TraCI-Duration: 3.96s
+ Real time factor: 485.325
+ UPS: 138527.386180
+Vehicles:
+ Inserted: 5091 (Loaded: 5626)
+ Running: 360
+ Waiting: 535
+***Starting server on port 62332 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.71s
+ TraCI-Duration: 3.96s
+ Real time factor: 482.83
+ UPS: 138733.088320
+Vehicles:
+ Inserted: 5121 (Loaded: 5626)
+ Running: 394
+ Waiting: 505
+***Starting server on port 62345 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.62s
+ TraCI-Duration: 3.96s
+ Real time factor: 487.414
+ UPS: 142999.768008
+Vehicles:
+ Inserted: 5133 (Loaded: 5626)
+ Running: 375
+ Waiting: 493
+***Starting server on port 62358 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.82s
+ TraCI-Duration: 3.97s
+ Real time factor: 476.083
+ UPS: 141313.534346
+Vehicles:
+ Inserted: 4886 (Loaded: 5626)
+ Running: 392
+ Waiting: 740
+***Starting server on port 62371 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.87s
+ TraCI-Duration: 3.99s
+ Real time factor: 473.459
+ UPS: 147080.468838
+Vehicles:
+ Inserted: 5236 (Loaded: 5626)
+ Running: 355
+ Waiting: 390
+***Starting server on port 62386 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.16s
+ TraCI-Duration: 4.03s
+ Real time factor: 514.454
+ UPS: 136619.426752
+Vehicles:
+ Inserted: 5285 (Loaded: 5626)
+ Running: 236
+ Waiting: 341
+***Starting server on port 62397 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.28s
+ TraCI-Duration: 3.94s
+ Real time factor: 507.913
+ UPS: 140323.063912
+Vehicles:
+ Inserted: 5293 (Loaded: 5626)
+ Running: 263
+ Waiting: 333
+***Starting server on port 62409 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.41s
+ TraCI-Duration: 3.99s
+ Real time factor: 500.297
+ UPS: 140523.362264
+Vehicles:
+ Inserted: 5322 (Loaded: 5626)
+ Running: 298
+ Waiting: 304
+***Starting server on port 62426 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.45s
+ TraCI-Duration: 4.10s
+ Real time factor: 498.046
+ UPS: 137950.384843
+Vehicles:
+ Inserted: 5315 (Loaded: 5626)
+ Running: 297
+ Waiting: 311
+***Starting server on port 62436 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.43s
+ TraCI-Duration: 4.08s
+ Real time factor: 499.169
+ UPS: 138633.040589
+Vehicles:
+ Inserted: 5291 (Loaded: 5626)
+ Running: 273
+ Waiting: 335
+***Starting server on port 62449 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.16s
+ TraCI-Duration: 3.98s
+ Real time factor: 515.07
+ UPS: 138663.930409
+Vehicles:
+ Inserted: 5363 (Loaded: 5626)
+ Running: 277
+ Waiting: 263
+***Starting server on port 62462 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.98s
+ TraCI-Duration: 4.01s
+ Real time factor: 467.832
+ UPS: 143282.168299
+Vehicles:
+ Inserted: 5250 (Loaded: 5626)
+ Running: 337
+ Waiting: 376
+***Starting server on port 62475 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.01s
+ TraCI-Duration: 3.99s
+ Real time factor: 466.326
+ UPS: 140277.155220
+Vehicles:
+ Inserted: 5010 (Loaded: 5626)
+ Running: 370
+ Waiting: 616
+***Starting server on port 62488 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.67s
+ TraCI-Duration: 4.05s
+ Real time factor: 485.18
+ UPS: 132320.954907
+Vehicles:
+ Inserted: 5085 (Loaded: 5626)
+ Running: 320
+ Waiting: 541
+***Starting server on port 62500 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.16s
+ TraCI-Duration: 4.07s
+ Real time factor: 459.052
+ UPS: 137136.492684
+Vehicles:
+ Inserted: 5069 (Loaded: 5626)
+ Running: 344
+ Waiting: 557
+***Starting server on port 62515 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.71s
+ TraCI-Duration: 3.96s
+ Real time factor: 482.826
+ UPS: 139050.315910
+Vehicles:
+ Inserted: 5040 (Loaded: 5626)
+ Running: 343
+ Waiting: 586
+***Starting server on port 62530 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.94s
+ TraCI-Duration: 3.93s
+ Real time factor: 470.134
+ UPS: 145677.628635
+Vehicles:
+ Inserted: 5176 (Loaded: 5626)
+ Running: 340
+ Waiting: 450
+***Starting server on port 62542 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.86s
+ TraCI-Duration: 3.99s
+ Real time factor: 474.385
+ UPS: 138574.813812
+Vehicles:
+ Inserted: 5115 (Loaded: 5626)
+ Running: 333
+ Waiting: 511
+***Starting server on port 62556 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.40s
+ TraCI-Duration: 3.91s
+ Real time factor: 500.298
+ UPS: 137034.757767
+Vehicles:
+ Inserted: 5107 (Loaded: 5626)
+ Running: 313
+ Waiting: 519
+***Starting server on port 62569 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.57s
+ TraCI-Duration: 3.91s
+ Real time factor: 490.368
+ UPS: 140326.328079
+Vehicles:
+ Inserted: 5074 (Loaded: 5626)
+ Running: 310
+ Waiting: 552
+***Starting server on port 62581 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.21s
+ TraCI-Duration: 4.09s
+ Real time factor: 456.342
+ UPS: 137195.156386
+Vehicles:
+ Inserted: 5027 (Loaded: 5626)
+ Running: 336
+ Waiting: 599
+***Starting server on port 62598 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.07s
+ TraCI-Duration: 4.02s
+ Real time factor: 463.711
+ UPS: 137872.600927
+Vehicles:
+ Inserted: 5003 (Loaded: 5626)
+ Running: 340
+ Waiting: 623
+***Starting server on port 51145 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.06s
+ TraCI-Duration: 4.05s
+ Real time factor: 464.061
+ UPS: 142701.446395
+Vehicles:
+ Inserted: 5200 (Loaded: 5626)
+ Running: 357
+ Waiting: 426
+***Starting server on port 51160 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.03s
+ TraCI-Duration: 4.14s
+ Real time factor: 465.073
+ UPS: 141661.242112
+Vehicles:
+ Inserted: 5208 (Loaded: 5626)
+ Running: 335
+ Waiting: 418
+***Starting server on port 51181 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.23s
+ TraCI-Duration: 4.05s
+ Real time factor: 455.304
+ UPS: 142416.404811
+Vehicles:
+ Inserted: 5271 (Loaded: 5626)
+ Running: 340
+ Waiting: 355
+***Starting server on port 51194 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.90s
+ TraCI-Duration: 4.06s
+ Real time factor: 472.631
+ UPS: 141739.799933
+Vehicles:
+ Inserted: 5303 (Loaded: 5626)
+ Running: 335
+ Waiting: 323
+***Starting server on port 51212 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.97s
+ TraCI-Duration: 4.05s
+ Real time factor: 469.008
+ UPS: 137023.634337
+Vehicles:
+ Inserted: 5076 (Loaded: 5626)
+ Running: 329
+ Waiting: 550
+***Starting server on port 51226 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.07s
+ TraCI-Duration: 4.03s
+ Real time factor: 464.093
+ UPS: 139405.295091
+Vehicles:
+ Inserted: 5030 (Loaded: 5626)
+ Running: 328
+ Waiting: 596
+***Starting server on port 51241 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.84s
+ TraCI-Duration: 4.03s
+ Real time factor: 475.167
+ UPS: 137522.457292
+Vehicles:
+ Inserted: 4986 (Loaded: 5626)
+ Running: 353
+ Waiting: 640
+***Starting server on port 51255 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.03s
+ TraCI-Duration: 3.93s
+ Real time factor: 523.293
+ UPS: 133703.662182
+Vehicles:
+ Inserted: 5087 (Loaded: 5626)
+ Running: 273
+ Waiting: 539
+***Starting server on port 51266 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.53s
+ TraCI-Duration: 3.95s
+ Real time factor: 492.907
+ UPS: 130927.893071
+Vehicles:
+ Inserted: 5003 (Loaded: 5626)
+ Running: 320
+ Waiting: 623
+***Starting server on port 51279 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.68s
+ TraCI-Duration: 3.99s
+ Real time factor: 484.038
+ UPS: 137524.490031
+Vehicles:
+ Inserted: 5005 (Loaded: 5626)
+ Running: 359
+ Waiting: 621
+***Starting server on port 51303 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.09s
+ TraCI-Duration: 3.96s
+ Real time factor: 462.545
+ UPS: 140422.945771
+Vehicles:
+ Inserted: 5069 (Loaded: 5626)
+ Running: 342
+ Waiting: 557
+***Starting server on port 51317 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.73s
+ TraCI-Duration: 4.09s
+ Real time factor: 481.668
+ UPS: 130263.634280
+Vehicles:
+ Inserted: 4884 (Loaded: 5626)
+ Running: 277
+ Waiting: 742
+***Starting server on port 51334 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.88s
+ TraCI-Duration: 4.05s
+ Real time factor: 473.714
+ UPS: 139473.601261
+Vehicles:
+ Inserted: 4985 (Loaded: 5626)
+ Running: 380
+ Waiting: 641
+***Starting server on port 51350 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.84s
+ TraCI-Duration: 3.99s
+ Real time factor: 475.905
+ UPS: 140167.307692
+Vehicles:
+ Inserted: 5037 (Loaded: 5626)
+ Running: 368
+ Waiting: 589
+***Starting server on port 51363 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.95s
+ TraCI-Duration: 4.00s
+ Real time factor: 469.399
+ UPS: 140698.793835
+Vehicles:
+ Inserted: 5092 (Loaded: 5626)
+ Running: 343
+ Waiting: 534
+***Starting server on port 51376 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.79s
+ TraCI-Duration: 4.08s
+ Real time factor: 477.816
+ UPS: 139666.552901
+Vehicles:
+ Inserted: 5355 (Loaded: 5626)
+ Running: 357
+ Waiting: 271
+***Starting server on port 51388 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.49s
+ TraCI-Duration: 3.90s
+ Real time factor: 494.938
+ UPS: 141706.263245
+Vehicles:
+ Inserted: 5070 (Loaded: 5626)
+ Running: 300
+ Waiting: 556
+***Starting server on port 51401 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.67s
+ TraCI-Duration: 4.04s
+ Real time factor: 484.779
+ UPS: 138017.297048
+Vehicles:
+ Inserted: 5093 (Loaded: 5626)
+ Running: 267
+ Waiting: 533
+***Starting server on port 51414 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.97s
+ TraCI-Duration: 4.10s
+ Real time factor: 468.517
+ UPS: 140205.282514
+Vehicles:
+ Inserted: 4962 (Loaded: 5626)
+ Running: 371
+ Waiting: 664
+***Starting server on port 51427 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.53s
+ TraCI-Duration: 4.05s
+ Real time factor: 493.549
+ UPS: 139106.966925
+Vehicles:
+ Inserted: 5151 (Loaded: 5626)
+ Running: 317
+ Waiting: 475
+***Starting server on port 51440 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.87s
+ TraCI-Duration: 4.02s
+ Real time factor: 473.684
+ UPS: 139322.776964
+Vehicles:
+ Inserted: 5204 (Loaded: 5626)
+ Running: 362
+ Waiting: 422
+***Starting server on port 51454 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.07s
+ TraCI-Duration: 4.07s
+ Real time factor: 463.514
+ UPS: 146110.119048
+Vehicles:
+ Inserted: 5200 (Loaded: 5626)
+ Running: 386
+ Waiting: 426
+***Starting server on port 51468 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.63s
+ TraCI-Duration: 4.00s
+ Real time factor: 487.307
+ UPS: 144858.003941
+Vehicles:
+ Inserted: 5257 (Loaded: 5626)
+ Running: 385
+ Waiting: 369
+***Starting server on port 51481 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.50s
+ TraCI-Duration: 4.03s
+ Real time factor: 494.061
+ UPS: 143159.943549
+Vehicles:
+ Inserted: 5159 (Loaded: 5626)
+ Running: 374
+ Waiting: 467
+***Starting server on port 51495 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.65s
+ TraCI-Duration: 4.07s
+ Real time factor: 486.18
+ UPS: 143831.964843
+Vehicles:
+ Inserted: 5397 (Loaded: 5626)
+ Running: 385
+ Waiting: 229
+***Starting server on port 61889 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.44s
+ TraCI-Duration: 3.98s
+ Real time factor: 497.63
+ UPS: 144550.829384
+Vehicles:
+ Inserted: 5330 (Loaded: 5626)
+ Running: 339
+ Waiting: 296
+***Starting server on port 61902 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.62s
+ TraCI-Duration: 3.99s
+ Real time factor: 487.522
+ UPS: 144788.972722
+Vehicles:
+ Inserted: 5182 (Loaded: 5626)
+ Running: 355
+ Waiting: 444
+***Starting server on port 59407 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.15s
+ TraCI-Duration: 4.10s
+ Real time factor: 515.884
+ UPS: 136949.589108
+Vehicles:
+ Inserted: 5354 (Loaded: 5626)
+ Running: 341
+ Waiting: 272
+***Starting server on port 59425 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.29s
+ TraCI-Duration: 4.07s
+ Real time factor: 507.119
+ UPS: 134303.812741
+Vehicles:
+ Inserted: 5236 (Loaded: 5626)
+ Running: 239
+ Waiting: 390
+***Starting server on port 59437 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.37s
+ TraCI-Duration: 4.11s
+ Real time factor: 502.211
+ UPS: 143066.435655
+Vehicles:
+ Inserted: 5347 (Loaded: 5626)
+ Running: 292
+ Waiting: 279
+***Starting server on port 59451 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.49s
+ TraCI-Duration: 4.01s
+ Real time factor: 495.227
+ UPS: 138131.054803
+Vehicles:
+ Inserted: 5264 (Loaded: 5626)
+ Running: 243
+ Waiting: 362
+***Starting server on port 59464 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.56s
+ TraCI-Duration: 4.02s
+ Real time factor: 491.177
+ UPS: 144484.983055
+Vehicles:
+ Inserted: 5455 (Loaded: 5626)
+ Running: 380
+ Waiting: 171
+***Starting server on port 59474 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.71s
+ TraCI-Duration: 4.07s
+ Real time factor: 482.149
+ UPS: 142513.373895
+Vehicles:
+ Inserted: 5255 (Loaded: 5626)
+ Running: 355
+ Waiting: 371
+***Starting server on port 56044 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.83s
+ TraCI-Duration: 3.99s
+ Real time factor: 475.986
+ UPS: 145696.647032
+Vehicles:
+ Inserted: 5093 (Loaded: 5626)
+ Running: 373
+ Waiting: 533
+***Starting server on port 56061 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.70s
+ TraCI-Duration: 4.05s
+ Real time factor: 483.496
+ UPS: 141618.746406
+Vehicles:
+ Inserted: 5200 (Loaded: 5626)
+ Running: 368
+ Waiting: 426
+***Starting server on port 56071 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.39s
+ TraCI-Duration: 4.00s
+ Real time factor: 501.252
+ UPS: 140319.227560
+Vehicles:
+ Inserted: 5201 (Loaded: 5626)
+ Running: 320
+ Waiting: 425
+***Starting server on port 56086 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.99s
+ TraCI-Duration: 4.00s
+ Real time factor: 467.394
+ UPS: 146664.144224
+Vehicles:
+ Inserted: 5204 (Loaded: 5626)
+ Running: 325
+ Waiting: 422
+***Starting server on port 56099 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.77s
+ TraCI-Duration: 4.02s
+ Real time factor: 479.813
+ UPS: 128292.084854
+Vehicles:
+ Inserted: 4949 (Loaded: 5626)
+ Running: 284
+ Waiting: 677
+***Starting server on port 56116 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.70s
+ TraCI-Duration: 3.95s
+ Real time factor: 483.211
+ UPS: 140419.503220
+Vehicles:
+ Inserted: 5028 (Loaded: 5626)
+ Running: 317
+ Waiting: 598
+***Starting server on port 56129 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 4.01s
+ Real time factor: 480.914
+ UPS: 147410.057143
+Vehicles:
+ Inserted: 5169 (Loaded: 5626)
+ Running: 370
+ Waiting: 457
+***Starting server on port 56141 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.33s
+ TraCI-Duration: 4.03s
+ Real time factor: 504.38
+ UPS: 140170.886835
+Vehicles:
+ Inserted: 5305 (Loaded: 5626)
+ Running: 363
+ Waiting: 321
+***Starting server on port 56154 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 4.02s
+ Real time factor: 480.238
+ UPS: 143804.660727
+Vehicles:
+ Inserted: 5077 (Loaded: 5626)
+ Running: 386
+ Waiting: 549
+***Starting server on port 56167 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 3.99s
+ Real time factor: 480.238
+ UPS: 141408.955906
+Vehicles:
+ Inserted: 5014 (Loaded: 5626)
+ Running: 378
+ Waiting: 612
+***Starting server on port 56190 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 3.98s
+ Real time factor: 480.059
+ UPS: 143663.695578
+Vehicles:
+ Inserted: 5252 (Loaded: 5626)
+ Running: 381
+ Waiting: 374
+***Starting server on port 56203 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.97s
+ TraCI-Duration: 4.13s
+ Real time factor: 468.548
+ UPS: 141304.037475
+Vehicles:
+ Inserted: 5252 (Loaded: 5626)
+ Running: 336
+ Waiting: 374
+***Starting server on port 56216 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.62s
+ TraCI-Duration: 4.01s
+ Real time factor: 487.53
+ UPS: 144091.868693
+Vehicles:
+ Inserted: 5238 (Loaded: 5626)
+ Running: 376
+ Waiting: 388
+***Starting server on port 56231 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.22s
+ TraCI-Duration: 4.09s
+ Real time factor: 455.59
+ UPS: 144534.540722
+Vehicles:
+ Inserted: 4975 (Loaded: 5626)
+ Running: 390
+ Waiting: 651
+***Starting server on port 56248 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.07s
+ TraCI-Duration: 4.02s
+ Real time factor: 463.455
+ UPS: 140997.243964
+Vehicles:
+ Inserted: 4913 (Loaded: 5626)
+ Running: 371
+ Waiting: 713
+***Starting server on port 56261 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.47s
+ TraCI-Duration: 4.02s
+ Real time factor: 496.633
+ UPS: 144781.098641
+Vehicles:
+ Inserted: 5507 (Loaded: 5626)
+ Running: 350
+ Waiting: 119
+***Starting server on port 56274 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.31s
+ TraCI-Duration: 4.04s
+ Real time factor: 505.714
+ UPS: 141589.678816
+Vehicles:
+ Inserted: 5390 (Loaded: 5626)
+ Running: 294
+ Waiting: 236
+***Starting server on port 56286 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.41s
+ TraCI-Duration: 4.06s
+ Real time factor: 499.287
+ UPS: 135145.947231
+Vehicles:
+ Inserted: 5222 (Loaded: 5626)
+ Running: 204
+ Waiting: 404
+***Starting server on port 56303 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.41s
+ TraCI-Duration: 4.05s
+ Real time factor: 499.703
+ UPS: 136631.259665
+Vehicles:
+ Inserted: 5231 (Loaded: 5626)
+ Running: 233
+ Waiting: 395
+***Starting server on port 56316 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.50s
+ TraCI-Duration: 4.00s
+ Real time factor: 494.59
+ UPS: 138802.517055
+Vehicles:
+ Inserted: 5340 (Loaded: 5626)
+ Running: 349
+ Waiting: 286
+***Starting server on port 56328 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.96s
+ TraCI-Duration: 3.97s
+ Real time factor: 469.144
+ UPS: 142797.120857
+Vehicles:
+ Inserted: 5203 (Loaded: 5626)
+ Running: 343
+ Waiting: 423
+***Starting server on port 49592 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.69s
+ TraCI-Duration: 3.97s
+ Real time factor: 483.314
+ UPS: 143287.111623
+Vehicles:
+ Inserted: 5295 (Loaded: 5626)
+ Running: 333
+ Waiting: 331
+***Starting server on port 49608 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.16s
+ TraCI-Duration: 3.94s
+ Real time factor: 459.093
+ UPS: 142648.279629
+Vehicles:
+ Inserted: 5004 (Loaded: 5626)
+ Running: 349
+ Waiting: 622
+***Starting server on port 49622 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.13s
+ TraCI-Duration: 3.99s
+ Real time factor: 460.283
+ UPS: 137736.824806
+Vehicles:
+ Inserted: 5034 (Loaded: 5626)
+ Running: 341
+ Waiting: 592
+***Starting server on port 49636 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.51s
+ TraCI-Duration: 4.03s
+ Real time factor: 493.948
+ UPS: 132064.990011
+Vehicles:
+ Inserted: 5086 (Loaded: 5626)
+ Running: 379
+ Waiting: 540
+***Starting server on port 49648 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.97s
+ TraCI-Duration: 3.96s
+ Real time factor: 468.517
+ UPS: 146807.868049
+Vehicles:
+ Inserted: 5084 (Loaded: 5626)
+ Running: 377
+ Waiting: 542
+***Starting server on port 49662 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.02s
+ TraCI-Duration: 3.92s
+ Real time factor: 465.802
+ UPS: 146946.458264
+Vehicles:
+ Inserted: 5305 (Loaded: 5626)
+ Running: 367
+ Waiting: 321
+***Starting server on port 49682 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.79s
+ TraCI-Duration: 3.99s
+ Real time factor: 477.989
+ UPS: 141572.631100
+Vehicles:
+ Inserted: 5235 (Loaded: 5626)
+ Running: 354
+ Waiting: 391
+***Starting server on port 49711 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.96s
+ TraCI-Duration: 3.98s
+ Real time factor: 469.249
+ UPS: 150589.574729
+Vehicles:
+ Inserted: 5196 (Loaded: 5626)
+ Running: 370
+ Waiting: 430
+***Starting server on port 49729 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.74s
+ TraCI-Duration: 3.97s
+ Real time factor: 481.282
+ UPS: 144304.178592
+Vehicles:
+ Inserted: 5192 (Loaded: 5626)
+ Running: 361
+ Waiting: 434
+***Starting server on port 49743 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.83s
+ TraCI-Duration: 4.00s
+ Real time factor: 475.818
+ UPS: 146927.851399
+Vehicles:
+ Inserted: 5313 (Loaded: 5626)
+ Running: 372
+ Waiting: 313
+***Starting server on port 49766 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.58s
+ TraCI-Duration: 3.95s
+ Real time factor: 489.687
+ UPS: 138499.009439
+Vehicles:
+ Inserted: 5143 (Loaded: 5626)
+ Running: 297
+ Waiting: 483
+***Starting server on port 57444 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.08s
+ TraCI-Duration: 3.86s
+ Real time factor: 519.856
+ UPS: 130324.508227
+Vehicles:
+ Inserted: 5092 (Loaded: 5626)
+ Running: 285
+ Waiting: 534
+***Starting server on port 57454 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+episode=1/200 reward=-885.215 epsilon=0.9850
+episode=2/200 reward=-821.968 epsilon=0.9702
+episode=3/200 reward=-933.571 epsilon=0.9557
+episode=4/200 reward=-833.373 epsilon=0.9413
+episode=5/200 reward=-862.085 epsilon=0.9272
+episode=6/200 reward=-862.842 epsilon=0.9133
+episode=7/200 reward=-864.255 epsilon=0.8996
+episode=8/200 reward=-793.011 epsilon=0.8861
+episode=9/200 reward=-851.065 epsilon=0.8728
+episode=10/200 reward=-904.925 epsilon=0.8597
+episode=11/200 reward=-934.481 epsilon=0.8468
+episode=12/200 reward=-806.412 epsilon=0.8341
+episode=13/200 reward=-852.223 epsilon=0.8216
+episode=14/200 reward=-849.767 epsilon=0.8093
+episode=15/200 reward=-842.122 epsilon=0.7972
+episode=16/200 reward=-963.266 epsilon=0.7852
+episode=17/200 reward=-883.567 epsilon=0.7734
+episode=18/200 reward=-914.233 epsilon=0.7618
+episode=19/200 reward=-824.318 epsilon=0.7504
+episode=20/200 reward=-937.606 epsilon=0.7391
+episode=21/200 reward=-842.997 epsilon=0.7280
+episode=22/200 reward=-851.082 epsilon=0.7171
+episode=23/200 reward=-879.937 epsilon=0.7064
+episode=24/200 reward=-878.635 epsilon=0.6958
+episode=25/200 reward=-904.202 epsilon=0.6853
+episode=26/200 reward=-930.521 epsilon=0.6751
+episode=27/200 reward=-878.496 epsilon=0.6649
+episode=28/200 reward=-897.130 epsilon=0.6550
+episode=29/200 reward=-840.920 epsilon=0.6451
+episode=30/200 reward=-883.749 epsilon=0.6355
+episode=31/200 reward=-852.702 epsilon=0.6259
+episode=32/200 reward=-1000.708 epsilon=0.6165
+episode=33/200 reward=-861.635 epsilon=0.6073
+episode=34/200 reward=-825.281 epsilon=0.5982
+episode=35/200 reward=-963.714 epsilon=0.5892
+episode=36/200 reward=-907.105 epsilon=0.5804
+episode=37/200 reward=-922.664 epsilon=0.5717
+episode=38/200 reward=-902.667 epsilon=0.5631
+episode=39/200 reward=-906.940 epsilon=0.5546
+episode=40/200 reward=-908.970 epsilon=0.5463
+episode=41/200 reward=-878.634 epsilon=0.5381
+episode=42/200 reward=-969.684 epsilon=0.5301
+episode=43/200 reward=-974.500 epsilon=0.5221
+episode=44/200 reward=-969.593 epsilon=0.5143
+episode=45/200 reward=-898.697 epsilon=0.5066
+episode=46/200 reward=-874.557 epsilon=0.4990
+episode=47/200 reward=-880.619 epsilon=0.4915
+episode=48/200 reward=-888.102 epsilon=0.4841
+episode=49/200 reward=-935.227 epsilon=0.4768
+episode=50/200 reward=-951.080 epsilon=0.4697
+episode=51/200 reward=-1004.485 epsilon=0.4626
+episode=52/200 reward=-961.455 epsilon=0.4557
+episode=53/200 reward=-861.423 epsilon=0.4489
+episode=54/200 reward=-930.410 epsilon=0.4421
+episode=55/200 reward=-1085.801 epsilon=0.4355
+episode=56/200 reward=-953.936 epsilon=0.4290
+episode=57/200 reward=-901.026 epsilon=0.4225
+episode=58/200 reward=-1037.674 epsilon=0.4162
+episode=59/200 reward=-971.276 epsilon=0.4100
+episode=60/200 reward=-938.554 epsilon=0.4038
+episode=61/200 reward=-880.483 epsilon=0.3977
+episode=62/200 reward=-1114.481 epsilon=0.3918
+episode=63/200 reward=-1090.580 epsilon=0.3859
+episode=64/200 reward=-1048.869 epsilon=0.3801
+episode=65/200 reward=-964.105 epsilon=0.3744
+episode=66/200 reward=-905.818 epsilon=0.3688
+episode=67/200 reward=-908.357 epsilon=0.3633
+episode=68/200 reward=-1032.875 epsilon=0.3578
+episode=69/200 reward=-1001.631 epsilon=0.3525
+episode=70/200 reward=-857.573 epsilon=0.3472
+episode=71/200 reward=-974.606 epsilon=0.3420
+episode=72/200 reward=-963.069 epsilon=0.3368
+episode=73/200 reward=-1020.725 epsilon=0.3318
+episode=74/200 reward=-1001.625 epsilon=0.3268
+episode=75/200 reward=-993.096 epsilon=0.3219
+episode=76/200 reward=-1028.903 epsilon=0.3171
+episode=77/200 reward=-878.601 epsilon=0.3123
+episode=78/200 reward=-950.147 epsilon=0.3076
+episode=79/200 reward=-876.490 epsilon=0.3030
+episode=80/200 reward=-978.271 epsilon=0.2985
+episode=81/200 reward=-835.487 epsilon=0.2940
+episode=82/200 reward=-813.533 epsilon=0.2896
+episode=83/200 reward=-808.245 epsilon=0.2852
+episode=84/200 reward=-823.050 epsilon=0.2810
+episode=85/200 reward=-895.384 epsilon=0.2767
+episode=86/200 reward=-881.481 epsilon=0.2726
+episode=87/200 reward=-966.530 epsilon=0.2685
+episode=88/200 reward=-1041.228 epsilon=0.2645
+episode=89/200 reward=-980.294 epsilon=0.2605
+episode=90/200 reward=-848.907 epsilon=0.2566
+episode=91/200 reward=-856.260 epsilon=0.2528
+episode=92/200 reward=-936.378 epsilon=0.2490
+episode=93/200 reward=-856.371 epsilon=0.2452
+episode=94/200 reward=-860.352 epsilon=0.2415
+episode=95/200 reward=-823.314 epsilon=0.2379
+episode=96/200 reward=-880.948 epsilon=0.2344
+episode=97/200 reward=-870.948 epsilon=0.2308
+episode=98/200 reward=-793.980 epsilon=0.2274
+episode=99/200 reward=-876.036 epsilon=0.2240
+episode=100/200 reward=-861.201 epsilon=0.2206
+episode=101/200 reward=-886.476 epsilon=0.2173
+episode=102/200 reward=-840.474 epsilon=0.2140
+episode=103/200 reward=-821.123 epsilon=0.2108
+episode=104/200 reward=-836.604 epsilon=0.2077
+episode=105/200 reward=-883.580 epsilon=0.2046
+episode=106/200 reward=-883.188 epsilon=0.2015
+episode=107/200 reward=-906.647 epsilon=0.1985
+episode=108/200 reward=-925.252 epsilon=0.1955
+episode=109/200 reward=-947.737 epsilon=0.1926
+episode=110/200 reward=-886.557 epsilon=0.1897
+episode=111/200 reward=-868.278 epsilon=0.1868
+episode=112/200 reward=-882.920 epsilon=0.1840
+episode=113/200 reward=-886.790 epsilon=0.1813
+episode=114/200 reward=-823.506 epsilon=0.1785
+episode=115/200 reward=-849.007 epsilon=0.1759
+episode=116/200 reward=-885.771 epsilon=0.1732
+episode=117/200 reward=-893.168 epsilon=0.1706
+episode=118/200 reward=-913.568 epsilon=0.1681
+episode=119/200 reward=-947.183 epsilon=0.1655
+episode=120/200 reward=-904.655 epsilon=0.1631
+episode=121/200 reward=-896.572 epsilon=0.1606
+episode=122/200 reward=-911.833 epsilon=0.1582
+episode=123/200 reward=-842.870 epsilon=0.1558
+episode=124/200 reward=-896.145 epsilon=0.1535
+episode=125/200 reward=-957.673 epsilon=0.1512
+episode=126/200 reward=-864.999 epsilon=0.1489
+episode=127/200 reward=-945.280 epsilon=0.1467
+episode=128/200 reward=-1099.897 epsilon=0.1445
+episode=129/200 reward=-1009.567 epsilon=0.1423
+episode=130/200 reward=-1042.072 epsilon=0.1402
+episode=131/200 reward=-963.178 epsilon=0.1381
+episode=132/200 reward=-860.002 epsilon=0.1360
+episode=133/200 reward=-872.265 epsilon=0.1340
+episode=134/200 reward=-958.173 epsilon=0.1320
+episode=135/200 reward=-870.088 epsilon=0.1300
+episode=136/200 reward=-1034.066 epsilon=0.1280
+episode=137/200 reward=-877.112 epsilon=0.1261
+episode=138/200 reward=-981.968 epsilon=0.1242
+episode=139/200 reward=-922.298 epsilon=0.1224
+episode=140/200 reward=-1027.494 epsilon=0.1205
+episode=141/200 reward=-1021.024 epsilon=0.1187
+episode=142/200 reward=-973.224 epsilon=0.1169
+episode=143/200 reward=-958.389 epsilon=0.1152
+episode=144/200 reward=-847.256 epsilon=0.1135
+episode=145/200 reward=-925.482 epsilon=0.1118
+episode=146/200 reward=-1113.331 epsilon=0.1101
+episode=147/200 reward=-919.492 epsilon=0.1084
+episode=148/200 reward=-983.038 epsilon=0.1068
+episode=149/200 reward=-934.808 epsilon=0.1052
+episode=150/200 reward=-861.276 epsilon=0.1036
+episode=151/200 reward=-897.588 epsilon=0.1021
+episode=152/200 reward=-855.546 epsilon=0.1005
+episode=153/200 reward=-987.185 epsilon=0.0990
+episode=154/200 reward=-970.386 epsilon=0.0975
+episode=155/200 reward=-926.269 epsilon=0.0961
+episode=156/200 reward=-902.084 epsilon=0.0946
+episode=157/200 reward=-879.693 epsilon=0.0932
+episode=158/200 reward=-870.056 epsilon=0.0918
+episode=159/200 reward=-884.046 epsilon=0.0904
+episode=160/200 reward=-907.368 epsilon=0.0891
+episode=161/200 reward=-858.334 epsilon=0.0877
+episode=162/200 reward=-892.319 epsilon=0.0864
+episode=163/200 reward=-833.042 epsilon=0.0851
+episode=164/200 reward=-884.293 epsilon=0.0839
+episode=165/200 reward=-888.896 epsilon=0.0826
+episode=166/200 reward=-878.963 epsilon=0.0814
+episode=167/200 reward=-840.990 epsilon=0.0801
+episode=168/200 reward=-982.804 epsilon=0.0789
+episode=169/200 reward=-900.709 epsilon=0.0778
+episode=170/200 reward=-895.036 epsilon=0.0766
+episode=171/200 reward=-827.554 epsilon=0.0754
+episode=172/200 reward=-768.784 epsilon=0.0743
+episode=173/200 reward=-784.824 epsilon=0.0732Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.44s
+ TraCI-Duration: 3.94s
+ Real time factor: 497.631
+ UPS: 133081.714827
+Vehicles:
+ Inserted: 5139 (Loaded: 5626)
+ Running: 348
+ Waiting: 487
+***Starting server on port 57467 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.46s
+ TraCI-Duration: 3.90s
+ Real time factor: 496.396
+ UPS: 142561.975659
+Vehicles:
+ Inserted: 5232 (Loaded: 5626)
+ Running: 357
+ Waiting: 394
+***Starting server on port 57480 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.75s
+ TraCI-Duration: 3.95s
+ Real time factor: 480.91
+ UPS: 135955.989941
+Vehicles:
+ Inserted: 5155 (Loaded: 5626)
+ Running: 345
+ Waiting: 471
+***Starting server on port 57492 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.12s
+ TraCI-Duration: 3.97s
+ Real time factor: 461.555
+ UPS: 141554.349018
+Vehicles:
+ Inserted: 5102 (Loaded: 5626)
+ Running: 345
+ Waiting: 524
+***Starting server on port 57507 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (4ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.72s
+ TraCI-Duration: 3.92s
+ Real time factor: 481.774
+ UPS: 150835.511233
+Vehicles:
+ Inserted: 5339 (Loaded: 5626)
+ Running: 327
+ Waiting: 287
+***Starting server on port 57522 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.52s
+ TraCI-Duration: 3.96s
+ Real time factor: 493.136
+ UPS: 147005.631820
+Vehicles:
+ Inserted: 5356 (Loaded: 5626)
+ Running: 307
+ Waiting: 270
+***Starting server on port 57535 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.94s
+ TraCI-Duration: 3.97s
+ Real time factor: 470.522
+ UPS: 147876.160644
+Vehicles:
+ Inserted: 5122 (Loaded: 5626)
+ Running: 380
+ Waiting: 504
+***Starting server on port 57550 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.77s
+ TraCI-Duration: 3.93s
+ Real time factor: 479.416
+ UPS: 150885.163645
+Vehicles:
+ Inserted: 5254 (Loaded: 5626)
+ Running: 385
+ Waiting: 372
+***Starting server on port 57563 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.03s
+ TraCI-Duration: 3.98s
+ Real time factor: 465.603
+ UPS: 145535.061482
+Vehicles:
+ Inserted: 5292 (Loaded: 5626)
+ Running: 346
+ Waiting: 334
+***Starting server on port 57587 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.63s
+ TraCI-Duration: 3.94s
+ Real time factor: 486.912
+ UPS: 138309.821635
+Vehicles:
+ Inserted: 5137 (Loaded: 5626)
+ Running: 325
+ Waiting: 489
+***Starting server on port 57601 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4208.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.90s
+ TraCI-Duration: 3.99s
+ Real time factor: 472.862
+ UPS: 135769.524666
+Vehicles:
+ Inserted: 4966 (Loaded: 5626)
+ Running: 302
+ Waiting: 660
+***Starting server on port 57621 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.71s
+ TraCI-Duration: 4.00s
+ Real time factor: 482.213
+ UPS: 136123.823732
+Vehicles:
+ Inserted: 5052 (Loaded: 5626)
+ Running: 326
+ Waiting: 574
+***Starting server on port 57634 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.74s
+ TraCI-Duration: 4.00s
+ Real time factor: 481.011
+ UPS: 141161.747884
+Vehicles:
+ Inserted: 5100 (Loaded: 5626)
+ Running: 339
+ Waiting: 526
+***Starting server on port 57646 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.17s
+ TraCI-Duration: 4.04s
+ Real time factor: 458.024
+ UPS: 139165.721762
+Vehicles:
+ Inserted: 5040 (Loaded: 5626)
+ Running: 358
+ Waiting: 586
+***Starting server on port 57661 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.10s
+ TraCI-Duration: 4.00s
+ Real time factor: 461.919
+ UPS: 145872.183756
+Vehicles:
+ Inserted: 5036 (Loaded: 5626)
+ Running: 383
+ Waiting: 590
+***Starting server on port 57674 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4207.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 9.00s
+ TraCI-Duration: 4.02s
+ Real time factor: 467.289
+ UPS: 146330.778629
+Vehicles:
+ Inserted: 5271 (Loaded: 5626)
+ Running: 322
+ Waiting: 355
+***Starting server on port 57687 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.01s
+ TraCI-Duration: 3.80s
+ Real time factor: 524.719
+ UPS: 144813.857678
+Vehicles:
+ Inserted: 4966 (Loaded: 5626)
+ Running: 284
+ Waiting: 660
+***Starting server on port 57701 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.85s
+ TraCI-Duration: 3.56s
+ Real time factor: 535.15
+ UPS: 153804.763118
+Vehicles:
+ Inserted: 5067 (Loaded: 5626)
+ Running: 337
+ Waiting: 559
+***Starting server on port 57717 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.11s
+ TraCI-Duration: 3.50s
+ Real time factor: 518.441
+ UPS: 160160.355249
+Vehicles:
+ Inserted: 5060 (Loaded: 5626)
+ Running: 339
+ Waiting: 566
+***Starting server on port 57729 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4203.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.48s
+ TraCI-Duration: 3.69s
+ Real time factor: 562.049
+ UPS: 148339.261835
+Vehicles:
+ Inserted: 5072 (Loaded: 5626)
+ Running: 351
+ Waiting: 554
+***Starting server on port 57741 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.94s
+ TraCI-Duration: 3.61s
+ Real time factor: 529.59
+ UPS: 153640.141022
+Vehicles:
+ Inserted: 5071 (Loaded: 5626)
+ Running: 349
+ Waiting: 555
+***Starting server on port 57754 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4206.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.58s
+ TraCI-Duration: 3.69s
+ Real time factor: 554.662
+ UPS: 148943.294211
+Vehicles:
+ Inserted: 5029 (Loaded: 5626)
+ Running: 328
+ Waiting: 597
+***Starting server on port 57766 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4202.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.98s
+ TraCI-Duration: 3.57s
+ Real time factor: 526.698
+ UPS: 160307.345199
+Vehicles:
+ Inserted: 5084 (Loaded: 5626)
+ Running: 368
+ Waiting: 542
+***Starting server on port 57779 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.07s
+ TraCI-Duration: 3.69s
+ Real time factor: 520.699
+ UPS: 157145.389192
+Vehicles:
+ Inserted: 5061 (Loaded: 5626)
+ Running: 383
+ Waiting: 565
+***Starting server on port 57792 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (3ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.12s
+ TraCI-Duration: 3.94s
+ Real time factor: 517.56
+ UPS: 159995.686999
+Vehicles:
+ Inserted: 5159 (Loaded: 5626)
+ Running: 385
+ Waiting: 467
+***Starting server on port 57804 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.28s
+ TraCI-Duration: 3.89s
+ Real time factor: 507.49
+ UPS: 160032.374970
+Vehicles:
+ Inserted: 5262 (Loaded: 5626)
+ Running: 383
+ Waiting: 364
+***Starting server on port 57814 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4201.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 7.77s
+ TraCI-Duration: 3.99s
+ Real time factor: 540.878
+ UPS: 151449.980688
+Vehicles:
+ Inserted: 5365 (Loaded: 5626)
+ Running: 284
+ Waiting: 261
+***Starting server on port 62036 ***
+Loading net-file from 'scenarios\net/scenario1_high.net.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4204.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 8.12s
+ TraCI-Duration: 4.10s
+ Real time factor: 517.607
+ UPS: 150066.239842
+Vehicles:
+ Inserted: 5300 (Loaded: 5626)
+ Running: 401
+ Waiting: 326
+
+episode=174/200 reward=-779.039 epsilon=0.0721
+episode=175/200 reward=-784.581 epsilon=0.0710
+episode=176/200 reward=-800.858 epsilon=0.0699
+episode=177/200 reward=-867.457 epsilon=0.0689
+episode=178/200 reward=-868.760 epsilon=0.0679
+episode=179/200 reward=-947.464 epsilon=0.0668
+episode=180/200 reward=-891.314 epsilon=0.0658
+episode=181/200 reward=-871.829 epsilon=0.0649
+episode=182/200 reward=-883.989 epsilon=0.0639
+episode=183/200 reward=-871.828 epsilon=0.0629
+episode=184/200 reward=-859.867 epsilon=0.0620
+episode=185/200 reward=-859.462 epsilon=0.0611
+episode=186/200 reward=-874.683 epsilon=0.0601
+episode=187/200 reward=-1020.479 epsilon=0.0592
+episode=188/200 reward=-957.446 epsilon=0.0583
+episode=189/200 reward=-862.250 epsilon=0.0575
+episode=190/200 reward=-801.717 epsilon=0.0566
+episode=191/200 reward=-827.929 epsilon=0.0558
+episode=192/200 reward=-870.652 epsilon=0.0549
+episode=193/200 reward=-869.577 epsilon=0.0541
+episode=194/200 reward=-873.985 epsilon=0.0533
+episode=195/200 reward=-877.613 epsilon=0.0525
+episode=196/200 reward=-915.958 epsilon=0.0517
+episode=197/200 reward=-1042.482 epsilon=0.0509
+episode=198/200 reward=-1049.061 epsilon=0.0502
+episode=199/200 reward=-944.686 epsilon=0.0500
+episode=200/200 reward=-1001.405 epsilon=0.0500
+saved_model=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\models\scenario_2_platooned_mainline_q_table_fair200_v2.json

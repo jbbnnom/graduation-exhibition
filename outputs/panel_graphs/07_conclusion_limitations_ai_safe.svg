@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 1800 1280" role="img" aria-label="Conclusion limitations and future work infographic" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" preserveAspectRatio="xMidYMid meet">
+<rect width="1800" height="1280" fill="#F6F8FA"/>
+<text x="70" y="72" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="46" font-weight="900" fill="#1F2933">Conclusion &amp; Limitations</text>
+<text x="70" y="112" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="23" font-weight="500" fill="#5D6A78">공정 seed 재평가 이후의 핵심 결론, 해석, 한계, 향후 개선 방향</text>
+<rect x="1390" y="54" width="330" height="38" rx="19" fill="#1F2933" stroke="#1F2933" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="1555" y="80" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="18" font-weight="850" fill="#FFFFFF">Scenario-based SUMO Study</text>
+<rect x="70" y="150" width="1660" height="116" rx="26" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="110" y="202" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="26" font-weight="900" fill="#159A74">핵심 결론</text>
+<text x="260" y="192" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="25" font-weight="750" fill="#1F2933">강화학습 제어가 항상 우수하다는 결론이 아니라,</text>
+<text x="260" y="226" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="25" font-weight="750" fill="#1F2933">동일 seed 평가 조건에서 수요 패턴과 교통량 수준별로 적합한 제어전략이 달라짐을 확인했다.</text>
+<rect x="70" y="308" width="520" height="210" rx="24" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="70" y="308" width="520" height="12" rx="6" fill="#159A74" stroke="#159A74" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<circle cx="124" cy="378" r="34" fill="#159A74" stroke="#FFFFFF" stroke-width="4"/>
+<text x="124" y="390" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="36" font-weight="900" fill="#FFFFFF">1</text>
+<text x="175" y="366" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="26" font-weight="850" fill="#1F2933">조건별 최적 전략 분리</text>
+<text x="175" y="402" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S1-S4: Full-actuated 우세</text>
+<text x="175" y="430" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S5: Tuned DQN 최저 지체</text>
+<text x="175" y="458" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S6: Fixed-time 최저 지체</text>
+<rect x="640" y="308" width="520" height="210" rx="24" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="640" y="308" width="520" height="12" rx="6" fill="#2F6FDB" stroke="#2F6FDB" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<circle cx="694" cy="378" r="34" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="4"/>
+<text x="694" y="390" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="36" font-weight="900" fill="#FFFFFF">2</text>
+<text x="745" y="366" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="26" font-weight="850" fill="#1F2933">Tuned DQN의 유효 구간</text>
+<text x="745" y="402" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S1-S5에서 Tabular 대비 지체 개선</text>
+<text x="745" y="430" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S5에서 76.882s와 최고 throughput</text>
+<text x="745" y="458" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">S6에서는 Tabular·Fixed보다 불리</text>
+<rect x="1210" y="308" width="520" height="210" rx="24" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="1210" y="308" width="520" height="12" rx="6" fill="#D95F35" stroke="#D95F35" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<circle cx="1264" cy="378" r="34" fill="#D95F35" stroke="#FFFFFF" stroke-width="4"/>
+<text x="1264" y="390" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="36" font-weight="900" fill="#FFFFFF">3</text>
+<text x="1315" y="366" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="26" font-weight="850" fill="#1F2933">Demand swap 적응성</text>
+<text x="1315" y="402" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">회복시간: Full 0s, Tuned DQN 10s</text>
+<text x="1315" y="430" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">Tabular 140s, Fixed-time 540s</text>
+<text x="1315" y="458" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#53606D">방향 전환과 queue 억제를 함께 해석</text>
+<rect x="70" y="560" width="1060" height="250" rx="26" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="110" y="610" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="27" font-weight="900" fill="#1F2933">성능 차이가 발생한 원인</text>
+<text x="110" y="642" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="19" font-weight="500" fill="#5D6A78">전환 손실뿐 아니라 수요 수준에 맞는 녹색시간 배분과 유지시간 조절이 결과를 좌우함</text>
+<rect x="150" y="668" width="170" height="84" rx="20" fill="#FFF8F4" stroke="#159A74" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="235" y="718" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="850" fill="#1F2933">수요 패턴·교통량</text>
+<line x1="328" y1="710" x2="352" y2="710" stroke="#1F2933" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="352,696 352,724 380,710" fill="#1F2933"/>
+<rect x="390" y="668" width="170" height="84" rx="20" fill="#FFF8F4" stroke="#2F6FDB" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="475" y="718" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="850" fill="#1F2933">녹색시간 배분</text>
+<line x1="568" y1="710" x2="612" y2="710" stroke="#1F2933" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="612,696 612,724 640,710" fill="#1F2933"/>
+<rect x="650" y="668" width="170" height="84" rx="20" fill="#F4F6F8" stroke="#F2A03D" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="735" y="718" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="850" fill="#1F2933">전환·유지시간</text>
+<line x1="828" y1="710" x2="872" y2="710" stroke="#1F2933" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<polygon points="872,696 872,724 900,710" fill="#1F2933"/>
+<rect x="910" y="668" width="170" height="84" rx="20" fill="#FFF8F4" stroke="#D95F35" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="995" y="718" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="850" fill="#1F2933">지체·queue 변화</text>
+<rect x="1180" y="560" width="550" height="250" rx="26" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="1220" y="610" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="27" font-weight="900" fill="#1F2933">연구 범위와 한계</text>
+<circle cx="1234" cy="667" r="9" fill="#7A869A"/>
+<text x="1254" y="674" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">통제 시뮬레이션</text>
+<text x="1254" y="704" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="18" font-weight="500" fill="#53606D">현장 교통량 보정 실증 연구는 아님</text>
+<circle cx="1234" cy="737" r="9" fill="#7A869A"/>
+<text x="1254" y="744" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">단일 독립교차로</text>
+<text x="1254" y="774" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="18" font-weight="500" fill="#53606D">연동, offset, 네트워크 혼잡 전파 미반영</text>
+<circle cx="1234" cy="807" r="9" fill="#7A869A"/>
+<text x="1254" y="814" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">학습 seed 민감도</text>
+<text x="1254" y="844" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="18" font-weight="500" fill="#53606D">평가 seed는 통제, 학습 반복성은 별도 검증 필요</text>
+<rect x="70" y="854" width="1660" height="330" rx="26" fill="#EEF3F8" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<text x="110" y="908" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="30" font-weight="900" fill="#1F2933">향후 개선 방향</text>
+<text x="110" y="940" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="20" font-weight="500" fill="#5D6A78">학습 정책의 안정성과 일반화 가능성을 높이기 위한 다음 단계</text>
+<rect x="110" y="990" width="370" height="118" rx="22" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="132" y="1015" width="44" height="44" rx="22" fill="#D95F35" stroke="#D95F35" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="154" y="1046" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">01</text>
+<text x="194" y="1034" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">전환·유지 reward</text>
+<text x="194" y="1066" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="17" font-weight="500" fill="#53606D">yellow/all-red와 short hold 비용 반영</text>
+<rect x="515" y="990" width="370" height="118" rx="22" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="537" y="1015" width="44" height="44" rx="22" fill="#2F6FDB" stroke="#2F6FDB" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="559" y="1046" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">02</text>
+<text x="599" y="1034" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">행동공간 개선</text>
+<text x="599" y="1066" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="17" font-weight="500" fill="#53606D">목표 녹색시간 또는 hold-duration 행동 추가</text>
+<rect x="920" y="990" width="370" height="118" rx="22" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="942" y="1015" width="44" height="44" rx="22" fill="#159A74" stroke="#159A74" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="964" y="1046" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">03</text>
+<text x="1004" y="1034" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">검지기형 feature</text>
+<text x="1004" y="1066" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="17" font-weight="500" fill="#53606D">도착률·방출률·녹색 유지 효과 반영</text>
+<rect x="1325" y="990" width="365" height="118" rx="22" fill="#FFFFFF" stroke="#D7E0EA" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<rect x="1347" y="1015" width="44" height="44" rx="22" fill="#8A5CF6" stroke="#8A5CF6" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text x="1369" y="1046" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">04</text>
+<text x="1409" y="1034" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="21" font-weight="850" fill="#1F2933">일반화 검증</text>
+<text x="1409" y="1066" text-anchor="start" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="17" font-weight="500" fill="#53606D">학습 seed·수요 전환 시점 민감도 분석</text>
+<text x="900" y="1238" text-anchor="middle" font-family="'나눔스퀘어 OTF', 'NanumSquareOTF', 'NanumSquare OTF', Pretendard, 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-size="22" font-weight="850" fill="#1F2933">요약: S1-S4는 Full-actuated, S5는 Tuned DQN, S6는 Fixed-time이 유리하며 핵심은 조건부 전략 선택과 일반화 검증</text>
+</svg>

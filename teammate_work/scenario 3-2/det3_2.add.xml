@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-07T23:05:12.059818+09:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Detectors -->
+    <inductionLoop id="e1_0" lane="W-in_2" pos="-15.00" period="300.00" file="e1_0.xml"/>
+    <inductionLoop id="e1_1" lane="W-in_1" pos="-15.00" period="300.00" file="e1_1.xml"/>
+    <inductionLoop id="e1_10" lane="N-in_1" pos="-15.00" period="300.00" file="e1_10.xml"/>
+    <inductionLoop id="e1_11" lane="N-in_0" pos="-15.00" period="300.00" file="e1_11.xml"/>
+    <inductionLoop id="e1_2" lane="W-in_0" pos="-15.00" period="300.00" file="e1_2.xml"/>
+    <inductionLoop id="e1_3" lane="S-in_2" pos="-15.00" period="300.00" file="e1_3.xml"/>
+    <inductionLoop id="e1_4" lane="S-in_1" pos="-15.00" period="300.00" file="e1_4.xml"/>
+    <inductionLoop id="e1_5" lane="S-in_0" pos="-15.00" period="300.00" file="e1_5.xml"/>
+    <inductionLoop id="e1_6" lane="E-in_2" pos="-15.00" period="300.00" file="e1_6.xml"/>
+    <inductionLoop id="e1_7" lane="E-in_1" pos="-15.00" period="300.00" file="e1_7.xml"/>
+    <inductionLoop id="e1_8" lane="E-in_0" pos="-15.00" period="300.00" file="e1_8.xml"/>
+    <inductionLoop id="e1_9" lane="N-in_2" pos="-15.00" period="300.00" file="e1_9.xml"/>
+</additional>

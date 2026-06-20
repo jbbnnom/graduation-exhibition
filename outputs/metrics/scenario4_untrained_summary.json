@@ -1,0 +1,41 @@
+{
+  "policy": "untrained",
+  "steps": 720,
+  "total_reward": -1317.7523545683255,
+  "avg_reward": -1.8302116035671188,
+  "avg_total_queue": 0.555471643518519,
+  "max_total_queue": 0.7333333333333334,
+  "avg_delay": 0.9739581089017343,
+  "extend_count": 522,
+  "switch_count": 198,
+  "phase_green_seconds": {
+    "0": 725,
+    "1": 1150,
+    "2": 725,
+    "3": 1000
+  },
+  "avg_queue_length_m": 206.81961683417086,
+  "max_queue_length_m": 286.3,
+  "p95_queue_length_m": 283.56,
+  "throughput_vehicles": 2236,
+  "avg_delay_seconds": 685.8988355654762,
+  "avg_travel_time_seconds": 738.1919642857143,
+  "avg_waiting_count_per_vehicle": 14.316964285714286,
+  "total_co2_mg": 2974628392.5899963,
+  "total_fuel_ml": 964352532.7900016,
+  "avg_co2_mg_per_vehicle": 1106632.5865290165,
+  "avg_fuel_ml_per_vehicle": 358762.10297247086,
+  "intersection_los": "F",
+  "approach_avg_delay_seconds": {
+    "eb": 0.0,
+    "wb": 0.0,
+    "nb": 0.0,
+    "sb": 0.0
+  },
+  "approach_los": {
+    "eb": "A",
+    "wb": "A",
+    "nb": "A",
+    "sb": "A"
+  }
+}

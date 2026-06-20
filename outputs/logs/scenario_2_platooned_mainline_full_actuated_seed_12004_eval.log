@@ -1,0 +1,41 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/baselines/scenario_2_platooned_mainline_full_actuated.sumocfg --policy full_actuated --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\scenario_2_platooned_mainline_full_actuated_seed_12004.json --seed 12004
+
+***Starting server on port 50275 ***
+Loading net-file from 'scenarios\baselines\../net/scenario1_high_congested_actuated.net.xml' ... done (7ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\scenarios\baselines\full_actuated_detectors.add.xml' ... done (1ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\artifacts\scenario_2_platooned_mainline_full_actuated_seed_12004_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\baselines\../routes/scenario_2_platooned_mainline.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 16.61s
+ TraCI-Duration: 11.24s
+ Real time factor: 252.814
+ UPS: 51206.886173
+Vehicles:
+ Inserted: 5625 (Loaded: 5647)
+ Running: 175
+ Waiting: 22
+
+=== Evaluation Summary ===
+policy=full_actuated
+steps=3600
+avg_total_queue=0.222
+max_total_queue=0.381
+avg_delay=0.724
+avg_delay_seconds=95.774
+avg_time_loss_seconds=92.035
+avg_queue_length_m=89.254
+max_queue_length_m=286.300
+p95_queue_length_m=246.030
+avg_waiting_time_seconds=72.668
+avg_waiting_count_per_vehicle=1.346
+throughput_vehicles=5511
+completed_vehicles=5450
+avg_travel_time_seconds=151.236
+intersection_los=F
+switch_count=111
+phase_green_seconds={0: 534, 1: 1221, 2: 385, 3: 905}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\seeded_full_actuated_runs\scenario_2_platooned_mainline_full_actuated_seed_12004.json

@@ -1,0 +1,61 @@
+{
+  "policy": "full_actuated",
+  "steps": 3600,
+  "total_reward": null,
+  "avg_reward": null,
+  "reward_available": false,
+  "avg_total_queue": 0.3882864583333341,
+  "max_total_queue": 0.5645833333333333,
+  "avg_delay": 0.8226074208046784,
+  "switch_count": 103,
+  "phase_green_seconds": {
+    "0": 543,
+    "1": 1240,
+    "2": 399,
+    "3": 903
+  },
+  "avg_queue_length_m": 140.5265480489353,
+  "max_queue_length_m": 286.3,
+  "p95_queue_length_m": 283.54,
+  "completed_vehicles": 5377,
+  "avg_delay_seconds": 153.63119067522382,
+  "avg_time_loss_seconds": 150.9144629402488,
+  "avg_travel_time_seconds": 208.9982477659015,
+  "total_waiting_time_seconds": 705110.0,
+  "avg_waiting_time_seconds": 123.55177851760995,
+  "avg_waiting_count_per_vehicle": 2.095847205186613,
+  "intersection_los": "F",
+  "approach_avg_delay_seconds": {
+    "eb": 128.12548909131007,
+    "wb": 132.5637410825341,
+    "nb": 188.89329856052822,
+    "sb": 182.35269499259465
+  },
+  "approach_los": {
+    "eb": "F",
+    "wb": "F",
+    "nb": "F",
+    "sb": "F"
+  },
+  "total_co2_mg": 2098816144.2500017,
+  "avg_co2_mg_per_vehicle": 367761.7214385845,
+  "total_co_mg": 4598146.359999993,
+  "avg_co_mg_per_vehicle": 805.7028841773248,
+  "total_hc_mg": 30672.22000000005,
+  "avg_hc_mg_per_vehicle": 5.3744909759944015,
+  "total_nox_mg": 781422.7799999997,
+  "avg_nox_mg_per_vehicle": 136.92356404415625,
+  "total_pmx_mg": 90437.28999999956,
+  "avg_pmx_mg_per_vehicle": 15.846730331172166,
+  "total_fuel_ml": 680416691.900003,
+  "avg_fuel_ml_per_vehicle": 119224.9328719122,
+  "total_electricity_wh": 0.0,
+  "avg_electricity_wh_per_vehicle": 0.0,
+  "throughput_vehicles": 5441,
+  "throughput_by_outbound_edge": {
+    "east_out_edge": 1407,
+    "north_out_edge": 1280,
+    "south_out_edge": 1332,
+    "west_out_edge": 1422
+  }
+}

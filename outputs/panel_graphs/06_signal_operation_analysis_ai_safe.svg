@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" version="1.1">
+<rect x="0" y="0" width="1800" height="1180" fill="#FFFFFF" />
+<text x="72" y="72" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="40" font-weight="900" text-anchor="start">신호운영 분석: 녹색시간 배분 · 전환 · 유지시간</text>
+<text x="72" y="110" fill="#5B6673" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">대표 시나리오 2개에서 제어방식별 현시 운영 특성과 성능 차이의 원인을 비교</text>
+<rect x="1390" y="48" width="338" height="32" rx="16" fill="#1F2933" stroke="#1F2933" stroke-width="1" />
+<text x="1559.0" y="71" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="14" font-weight="850" text-anchor="middle">Signal-operation analysis</text>
+<rect x="72" y="145" width="1656" height="70" rx="8" fill="#F6F8FA" stroke="#D7E0EA" stroke-width="1.6" />
+<text x="104" y="188" fill="#26313D" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="19" font-weight="900" text-anchor="start">Phase</text>
+<rect x="190" y="166" width="26" height="22" rx="5" fill="#6F7D8C" />
+<text x="226" y="184" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">EW 좌</text>
+<rect x="340" y="166" width="26" height="22" rx="5" fill="#2F6FDB" />
+<text x="376" y="184" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">EW 직</text>
+<rect x="490" y="166" width="26" height="22" rx="5" fill="#E8B34F" />
+<text x="526" y="184" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">NS 좌</text>
+<rect x="640" y="166" width="26" height="22" rx="5" fill="#159A74" />
+<text x="676" y="184" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">NS 직</text>
+<text x="890" y="185" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">전환 = switch count</text>
+<text x="1090" y="185" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">연장 = 동일 현시 유지/연장 횟수</text>
+<text x="1378" y="185" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="17" font-weight="850" text-anchor="start">평균 유지 = 총 green / switch</text>
+<rect x="72" y="250" width="1656" height="365" rx="8" fill="#F8FAFC" stroke="#CFD8E3" stroke-width="2" />
+<rect x="72" y="250" width="1656" height="9" rx="4" fill="#D95F35" />
+<text x="100" y="293" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="25" font-weight="900" text-anchor="start">S3 수요축 전환</text>
+<text x="100" y="322" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="start">Demand swap: EW 중심 수요가 NS 중심 수요로 전환</text>
+<text x="102" y="360" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">제어 방식</text>
+<text x="292" y="360" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">현시별 녹색시간 배분</text>
+<text x="942" y="360" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">전환 횟수</text>
+<text x="1132" y="360" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">연장 횟수</text>
+<text x="1322" y="360" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">평균 유지</text>
+<line x1="98" y1="376" x2="1702" y2="376" stroke="#D7E0EA" stroke-width="1.6" stroke-linecap="round" />
+<rect x="102" y="392" width="10" height="32" rx="5" fill="#6F7D8C" />
+<text x="124" y="407" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">고정시간</text>
+<text x="124" y="429" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Fixed</text>
+<rect x="292" y="394" width="113.93388429752066" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="348.9669421487603" y="418" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">19%</text>
+<rect x="405.93388429752065" y="394" width="232.9090909090909" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="522.3884297520661" y="418" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">38%</text>
+<rect x="638.8429752066115" y="394" width="87.71900826446281" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="682.702479338843" y="418" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">14%</text>
+<rect x="726.5619834710743" y="394" width="175.4380165289257" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="814.2809917355371" y="418" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">29%</text>
+<rect x="942" y="399" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="399" width="58.58250276854928" height="18" rx="9" fill="#6F7D8C" />
+<text x="1048" y="415" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">115</text>
+<rect x="1132" y="399" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="399" width="87.63608087091758" height="18" rx="9" fill="#6F7D8C" />
+<text x="1238" y="415" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">490</text>
+<rect x="1322" y="399" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="399" width="80.61438755670771" height="18" rx="9" fill="#6F7D8C" />
+<text x="1428" y="415" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">26.3s</text>
+<rect x="92" y="450" width="1616" height="56" rx="8" fill="#FFFFFF" stroke="#E5ECF3" stroke-width="1.0" />
+<rect x="102" y="464" width="10" height="32" rx="5" fill="#159A74" />
+<text x="124" y="479" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">완전 감응식</text>
+<text x="124" y="501" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Actuated</text>
+<rect x="292" y="466" width="103.43199158116285" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="343.7159957905814" y="490" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">17%</text>
+<rect x="395.43199158116283" y="466" width="218.82004735595893" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="504.8420152591423" y="490" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">36%</text>
+<rect x="614.2520389371218" y="466" width="83.73257037621678" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="656.1183241252302" y="490" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">14%</text>
+<rect x="697.9846093133386" y="466" width="204.01539068666136" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="799.9923046566694" y="490" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">33%</text>
+<rect x="942" y="471" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="471" width="56.85049833887043" height="18" rx="9" fill="#159A74" />
+<text x="1048" y="487" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">112</text>
+<text x="1178" y="487" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">-</text>
+<rect x="1322" y="471" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="471" width="83.50426971616528" height="18" rx="9" fill="#159A74" />
+<text x="1428" y="487" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">27.2s</text>
+<rect x="102" y="536" width="10" height="32" rx="5" fill="#D95F35" />
+<text x="124" y="551" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">Tabular Q</text>
+<text x="124" y="573" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Q-table</text>
+<rect x="292" y="538" width="127.93931310436813" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="355.96965655218406" y="562" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">21%</text>
+<rect x="419.9393131043681" y="538" width="216.6222074024675" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="528.2504168056018" y="562" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">36%</text>
+<rect x="636.5615205068357" y="538" width="82.98766255418472" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="678.055351783928" y="562" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">14%</text>
+<rect x="719.5491830610204" y="538" width="182.45081693897964" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="810.7745915305102" y="562" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">30%</text>
+<rect x="942" y="543" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="543" width="61.23145071982281" height="18" rx="9" fill="#D95F35" />
+<text x="1048" y="559" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">120</text>
+<rect x="1132" y="543" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="543" width="85.77604976671851" height="18" rx="9" fill="#D95F35" />
+<text x="1238" y="559" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">480</text>
+<rect x="1322" y="543" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="543" width="76.4640009144405" height="18" rx="9" fill="#D95F35" />
+<text x="1428" y="559" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">25.0s</text>
+<rect x="92" y="594" width="1616" height="56" rx="8" fill="#FFFFFF" stroke="#E5ECF3" stroke-width="1.0" />
+<rect x="102" y="608" width="10" height="32" rx="5" fill="#2F6FDB" />
+<text x="124" y="623" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">Tuned DQN</text>
+<text x="124" y="645" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Deep RL</text>
+<rect x="292" y="610" width="94.25418060200668" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="339.12709030100336" y="634" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">15%</text>
+<rect x="386.25418060200667" y="610" width="215.438127090301" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="493.9732441471572" y="634" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">35%</text>
+<rect x="601.6923076923076" y="610" width="94.66220735785953" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="649.0234113712374" y="634" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">16%</text>
+<rect x="696.3545150501672" y="610" width="205.64548494983285" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="799.1772575250836" y="634" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">34%</text>
+<rect x="942" y="615" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="615" width="62.35215946843854" height="18" rx="9" fill="#2F6FDB" />
+<text x="1048" y="631" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">122</text>
+<rect x="1132" y="615" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="615" width="85.06065318818041" height="18" rx="9" fill="#2F6FDB" />
+<text x="1238" y="631" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">476</text>
+<rect x="1322" y="615" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="615" width="74.86430389827134" height="18" rx="9" fill="#2F6FDB" />
+<text x="1428" y="631" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">24.4s</text>
+<rect x="72" y="650" width="1656" height="365" rx="8" fill="#F8FAFC" stroke="#CFD8E3" stroke-width="2" />
+<rect x="72" y="650" width="1656" height="9" rx="4" fill="#159A74" />
+<text x="100" y="693" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="25" font-weight="900" text-anchor="start">S6 저교통량</text>
+<text x="100" y="722" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="start">Light traffic: 낮은 수요에서 불필요한 잦은 전환 여부 확인</text>
+<text x="102" y="760" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">제어 방식</text>
+<text x="292" y="760" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">현시별 녹색시간 배분</text>
+<text x="942" y="760" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">전환 횟수</text>
+<text x="1132" y="760" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">연장 횟수</text>
+<text x="1322" y="760" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="900" text-anchor="start">평균 유지</text>
+<line x1="98" y1="776" x2="1702" y2="776" stroke="#D7E0EA" stroke-width="1.6" stroke-linecap="round" />
+<rect x="102" y="792" width="10" height="32" rx="5" fill="#6F7D8C" />
+<text x="124" y="807" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">고정시간</text>
+<text x="124" y="829" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Fixed</text>
+<rect x="292" y="794" width="113.93388429752066" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="348.9669421487603" y="818" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">19%</text>
+<rect x="405.93388429752065" y="794" width="232.9090909090909" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="522.3884297520661" y="818" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">38%</text>
+<rect x="638.8429752066115" y="794" width="87.71900826446281" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="682.702479338843" y="818" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">14%</text>
+<rect x="726.5619834710743" y="794" width="175.4380165289257" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="814.2809917355371" y="818" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">29%</text>
+<rect x="942" y="799" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="799" width="58.58250276854928" height="18" rx="9" fill="#6F7D8C" />
+<text x="1048" y="815" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">115</text>
+<rect x="1132" y="799" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="799" width="87.63608087091758" height="18" rx="9" fill="#6F7D8C" />
+<text x="1238" y="815" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">490</text>
+<rect x="1322" y="799" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="799" width="80.61438755670771" height="18" rx="9" fill="#6F7D8C" />
+<text x="1428" y="815" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">26.3s</text>
+<rect x="92" y="850" width="1616" height="56" rx="8" fill="#FFFFFF" stroke="#E5ECF3" stroke-width="1.0" />
+<rect x="102" y="864" width="10" height="32" rx="5" fill="#159A74" />
+<text x="124" y="879" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">완전 감응식</text>
+<text x="124" y="901" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Actuated</text>
+<rect x="292" y="866" width="111.9540059347181" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="347.97700296735906" y="890" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">18%</text>
+<rect x="403.9540059347181" y="866" width="237.80044510385756" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="522.8542284866469" y="890" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">39%</text>
+<rect x="641.7544510385757" y="866" width="86.2959940652819" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="684.9024480712167" y="890" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">14%</text>
+<rect x="728.0504451038576" y="866" width="173.94955489614244" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="815.0252225519288" y="890" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">29%</text>
+<rect x="942" y="871" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="871" width="92.0" height="18" rx="9" fill="#159A74" />
+<text x="1048" y="887" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">181</text>
+<text x="1178" y="887" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="middle">-</text>
+<rect x="1322" y="871" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="871" width="45.74958534560036" height="18" rx="9" fill="#159A74" />
+<text x="1428" y="887" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">14.9s</text>
+<rect x="102" y="936" width="10" height="32" rx="5" fill="#D95F35" />
+<text x="124" y="951" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">Tabular Q</text>
+<text x="124" y="973" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Q-table</text>
+<rect x="292" y="938" width="125.67624386825509" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="354.83812193412757" y="962" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">21%</text>
+<rect x="417.6762438682551" y="938" width="219.29222144358795" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="527.322354590049" y="962" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">36%</text>
+<rect x="636.968465311843" y="938" width="105.58514365802382" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="689.7610371408549" y="962" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">17%</text>
+<rect x="742.5536089698669" y="938" width="159.4463910301331" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="822.2768044849335" y="962" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">26%</text>
+<rect x="942" y="943" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="943" width="76.10631229235881" height="18" rx="9" fill="#D95F35" />
+<text x="1048" y="959" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">149</text>
+<rect x="1132" y="943" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="943" width="75.36702954898911" height="18" rx="9" fill="#D95F35" />
+<text x="1238" y="959" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">421</text>
+<rect x="1322" y="943" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="943" width="58.54480874459168" height="18" rx="9" fill="#D95F35" />
+<text x="1428" y="959" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">19.1s</text>
+<rect x="92" y="994" width="1616" height="56" rx="8" fill="#FFFFFF" stroke="#E5ECF3" stroke-width="1.0" />
+<rect x="102" y="1008" width="10" height="32" rx="5" fill="#2F6FDB" />
+<text x="124" y="1023" fill="#1F2933" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="18" font-weight="900" text-anchor="start">Tuned DQN</text>
+<text x="124" y="1045" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Deep RL</text>
+<rect x="292" y="1010" width="101.20544394037589" height="32" rx="6" fill="#6F7D8C" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="342.60272197018793" y="1034" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">17%</text>
+<rect x="393.20544394037586" y="1010" width="281.47764095917046" height="32" rx="0" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="533.9442644199611" y="1034" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">46%</text>
+<rect x="674.6830848995463" y="1010" width="65.2300712896954" height="32" rx="0" fill="#E8B34F" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="707.298120544394" y="1034" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">11%</text>
+<rect x="739.9131561892417" y="1010" width="162.0868438107583" height="32" rx="6" fill="#159A74" stroke="#FFFFFF" stroke-width="1.2" />
+<text x="820.9565780946209" y="1034" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="13" font-weight="900" text-anchor="middle">27%</text>
+<rect x="942" y="1015" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="942" y="1015" width="52.36766334440753" height="18" rx="9" fill="#2F6FDB" />
+<text x="1048" y="1031" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">103</text>
+<rect x="1132" y="1015" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1132" y="1015" width="92.0" height="18" rx="9" fill="#2F6FDB" />
+<text x="1238" y="1031" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">514</text>
+<rect x="1322" y="1015" width="92" height="18" rx="9" fill="#E7EDF4" />
+<rect x="1322" y="1015" width="92.0" height="18" rx="9" fill="#2F6FDB" />
+<text x="1428" y="1031" fill="#344250" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="900" text-anchor="start">30.0s</text>
+<rect x="72" y="1045" width="1656" height="82" rx="8" fill="#26313D" />
+<text x="104" y="1079" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="20" font-weight="900" text-anchor="start">결과 해석</text>
+<text x="250" y="1076" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="start">S3에서는 Full-actuated가 평균 유지 27.2s와 NS 직진 녹색비율 33.4%를 유지해 수요축 전환 후 가장 안정적인 운영을 보였다.</text>
+<text x="250" y="1106" fill="#FFFFFF" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="16" font-weight="750" text-anchor="start">S6에서는 Fixed-time이 최저 지체를 보였고, Full-actuated는 180.6회 전환과 14.9s 유지로 낮은 수요에서 과도한 전환의 한계를 드러냈다.</text>
+<text x="72" y="1160" fill="#657282" font-family="&#x27;나눔스퀘어 OTF&#x27;, &#x27;NanumSquareOTF&#x27;, &#x27;NanumSquare OTF&#x27;, Pretendard, &#x27;Noto Sans KR&#x27;, &#x27;Malgun Gothic&#x27;, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="start">주: Full-actuated는 SUMO 감응식 제어 결과이므로 연장 횟수 값이 별도로 산출되지 않음</text>
+</svg>

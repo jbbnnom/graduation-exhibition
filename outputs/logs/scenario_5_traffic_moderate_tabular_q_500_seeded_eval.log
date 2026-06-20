@@ -1,0 +1,111 @@
+command=C:\Users\jbbnn\Documents\Graduation Exhibition\.venv\Scripts\python.exe scripts/run_evaluate.py --sumocfg scenarios/scenario_5_traffic_moderate.sumocfg --policy trained --model-path outputs/models/scenario_5_traffic_moderate_tabular_q_500_current.json --summary-path C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_tabular_q_500_eval_current.json --runs 5 --seed 12001
+
+***Starting server on port 62334 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_tabular_q_500_eval_current_run1_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.58s
+ TraCI-Duration: 5.80s
+ Real time factor: 309.187
+ UPS: 83912.617786
+Vehicles:
+ Inserted: 4847 (Loaded: 5127)
+ Running: 367
+ Waiting: 280
+***Starting server on port 62775 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_tabular_q_500_eval_current_run2_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.97s
+ TraCI-Duration: 5.88s
+ Real time factor: 300.666
+ UPS: 86464.170664
+Vehicles:
+ Inserted: 4956 (Loaded: 5165)
+ Running: 357
+ Waiting: 209
+***Starting server on port 63239 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (2ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_tabular_q_500_eval_current_run3_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4205.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.51s
+ TraCI-Duration: 5.80s
+ Real time factor: 311.251
+ UPS: 83469.800148
+Vehicles:
+ Inserted: 4873 (Loaded: 5034)
+ Running: 349
+ Waiting: 161
+***Starting server on port 63708 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (3ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_tabular_q_500_eval_current_run4_edgedata_add.xml' ... done (1ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 14.35s
+ TraCI-Duration: 5.92s
+ Real time factor: 292.601
+ UPS: 81082.834053
+Vehicles:
+ Inserted: 4684 (Loaded: 4967)
+ Running: 324
+ Waiting: 283
+***Starting server on port 61840 ***
+Loading net-file from 'scenarios\net/scenario1_high_moderate_static.net.xml' ... done (4ms).
+Loading additional-files from 'C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\artifacts\scenario_5_traffic_moderate_tabular_q_500_eval_current_run5_edgedata_add.xml' ... done (2ms).
+Loading route-files incrementally from 'scenarios\routes/scenario_5_traffic_moderate.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 13.60s
+ TraCI-Duration: 5.86s
+ Real time factor: 308.869
+ UPS: 85301.662009
+Vehicles:
+ Inserted: 4809 (Loaded: 5022)
+ Running: 285
+ Waiting: 213
+
+=== Evaluation Summary ===
+policy=trained
+steps=583.4
+total_reward=-539.588
+avg_reward=-0.925
+avg_total_queue=0.378
+max_total_queue=0.552
+avg_delay=0.841
+avg_delay_seconds=184.722
+avg_time_loss_seconds=182.668
+avg_queue_length_m=142.518
+max_queue_length_m=286.300
+p95_queue_length_m=283.540
+avg_waiting_time_seconds=141.796
+avg_waiting_count_per_vehicle=3.354
+throughput_vehicles=4542.2
+completed_vehicles=4497.4
+avg_travel_time_seconds=239.994
+intersection_los=F
+extend_count=446.6
+switch_count=136.8
+phase_green_seconds={0: 689.0, 1: 1011.0, 2: 489.0, 3: 728.0}
+saved_summary=C:\Users\jbbnn\Documents\Graduation Exhibition\outputs\metrics\scenario_5_traffic_moderate_tabular_q_500_eval_current.json
